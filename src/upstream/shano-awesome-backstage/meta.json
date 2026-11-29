@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/shano/awesome-backstage",
+  "commit": "0980f5e03e105183b8b090a21499c80be2dab61e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "backstage-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "1d34130ebb6e29ea69443dc8804f86199e8edb09",
+    "CONTRIBUTING.md": "72f0cbe777de6f511e12facf9d417488769db062",
+    "backstage-logo.svg": "2cd4fad4e59c49648a8274574c3f7539c3e38f43"
+  }
+}

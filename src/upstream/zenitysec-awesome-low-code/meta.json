@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/zenitysec/awesome-low-code",
+  "commit": "14807b9b580e32d6c9224cb048b4afbdb55dd5fa",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/repo_logo.png",
+    "media/zenity_logo.svg"
+  ],
+  "files": {
+    "license": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+    "readme.md": "cd28a84d2304eccb3a4e26268183fe3fff907b8c",
+    "media/repo_logo.png": "6703c6da28c7898e1f28518b3fb15e2d1ce98d28",
+    "contributing.md": "bae08c97ed21b2c797d622ef120093c5337ed90d",
+    "media/zenity_logo.svg": "63dc4aabc6e66f436d53d2b116bb2826980b8c54"
+  }
+}

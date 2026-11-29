@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/jakoch/awesome-composer",
+  "commit": "72d1b2d41dc633f0aef0768149d0961d50a9a2d3",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "a34200ec5db423fe31305ea23d4eeebdece29f0f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/substrate-developer-hub/awesome-substrate",
+  "commit": "e76e8cf8a7bffa6ce1e71c0222f5a3d75a2b6537",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Unlicense",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "cf1ab25da0349f84a3fdd40032f0ce99db813b8b",
+    "README.md": "ba21acbc6848bbf06537af581fef5657901b7359"
+  }
+}

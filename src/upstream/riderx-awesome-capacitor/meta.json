@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/riderx/awesome-capacitor",
+  "commit": "7c28a96e7a6d0b4f44b63f3483aa01c542a821b1",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "licence"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome_capacitor.png"
+  ],
+  "files": {
+    "licence": "9ab28a0b42224629dba01af87b9333bb5ac63b2d",
+    "readme.md": "ad49eb303b65b536a9b84ed8ba5f4d4ce2afe9ba",
+    "contributing.md": "c9e3a4a0607c570c31daae5672c19925860eda55",
+    "awesome_capacitor.png": "a1600466f7f9ca1e782e90e77ca8eff71e9e1446"
+  }
+}

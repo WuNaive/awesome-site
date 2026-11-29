@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/dstdev/awesome-hpc",
+  "commit": "e4a7e9c85a5fba70a86b31c191213caf5425f953",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "9d591a11ecf51da7f1306a81926abae3d2881b9f",
+    "contributing.md": "580a8e53b718bdd44e2f91ef0c26883f448147d6"
+  }
+}

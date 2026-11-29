@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/tyaga001/awesome-neon",
+  "commit": "b3079789c65df35ed33e95212f67ad2bf8efa770",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "6713ca03e8ebd4fe92c799b66f07cc4a30d7d100",
+    "CONTRIBUTING.md": "f7c110db632e3794edab5854851598c93fe642e2"
+  }
+}

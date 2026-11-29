@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/PanXProject/awesome-certificates",
+  "commit": "d0432f0074cbcef9a08a7581e85025e8ef2c31be",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/awesome-certificates.png",
+    "media/sponsors/genbounty.png",
+    "media/sponsors/promoat.png"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "2c9d3deffaefba2727ae2ad04d3e44bfea6a92cd",
+    "media/awesome-certificates.png": "326ff99e1b300357297bc508ba75476d31c71d47",
+    "media/sponsors/genbounty.png": "8cf4ecf0511e7cf2380e4524c293ba6fa2f0960f",
+    "media/sponsors/promoat.png": "88880e8376dfd87d2e4044c7db5353d3707dbaed"
+  }
+}

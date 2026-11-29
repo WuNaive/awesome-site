@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/sindresorhus/amas",
+  "commit": "47eef7c55d9733e343c89b424b9d9893df5cbbdd",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "create-ama.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "9889c66f4fadd2984135137da71f16a97baf691c",
+    "create-ama.md": "714a2e50bd74ff14e61500186970cfb1d32ef6b2"
+  }
+}

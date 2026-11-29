@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/heynickc/awesome-ddd",
+  "commit": "9dca80e243dbea9378dbe2409f61ae4a9329ad3b",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "e4b5e2410f5f9f043239dc9f952449aab60bd78e"
+  }
+}

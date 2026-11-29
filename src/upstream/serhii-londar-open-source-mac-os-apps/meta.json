@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+  "commit": "9cedf95aa7bc8aff6215a3fdb80d20e543a87411",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "icons/icon.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "82ecb2608362e15441188c71efa55b4eb0501401",
+    "icons/icon.png": "68326f44fefd9b8075871430ebca765d0ccf51da",
+    "CONTRIBUTING.md": "b42b9a3deba5ece390731ebd4dc3579b331ded2e"
+  }
+}

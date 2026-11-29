@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/zachflower/awesome-open-source-supporters",
+  "commit": "d9adb036ceb703ea3bf3be3c9f762a32c69588c4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    ".github/CONTRIBUTING.md",
+    ".github/CODE-OF-CONDUCT.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "1384d1e92e6055da384963199c400b50486253c3",
+    "README.md": "2689892d75efa395423a93eca25fe8674268cfbe",
+    ".github/CONTRIBUTING.md": "a3c9cd29804e72bc77624057dcb8f16dcc2afbdd",
+    ".github/CODE-OF-CONDUCT.md": "ddae298168dbb470aa9506d994e388e602296f09"
+  }
+}

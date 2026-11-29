@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/mgramin/awesome-db-tools",
+  "commit": "46bd34905beb607e2ed2094d834966a866757248",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "99baa909b9c3fe7b66e4aa843424216f3f38a9ff",
+    "contributing.md": "6e288790f0520208be13a49037fc1a515086723b"
+  }
+}

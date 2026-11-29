@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/joho/awesome-code-review",
+  "commit": "1887c2a5c78650474c1d13193ea3d38f23d98212",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "fc6637aa9d818fdfbeca26a65593e043d7bfe3ee",
+    "contributing.md": "92958f1070d83d717a557bd00f16f1ed9408f066"
+  }
+}

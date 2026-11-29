@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/veelenga/awesome-crystal",
+  "commit": "23a2be79079f9bfaff7ad0f4ba280373a9c78b82",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo/logotype_horizontal.jpg"
+  ],
+  "files": {
+    "LICENSE": "1dff18eb5864ee241ac5ab774bea42aea51cae06",
+    "README.md": "c83e8479681ba2e5d5a56191d1ed52f94d4e53dd",
+    "logo/logotype_horizontal.jpg": "4c5f4dacb81c308c8c4c6a5389a223193e422839"
+  }
+}

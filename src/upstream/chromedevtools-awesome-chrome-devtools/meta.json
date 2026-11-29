@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ChromeDevTools/awesome-chrome-devtools",
+  "commit": "83087609da1783b309831c71cb120d6c36fb7742",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "0dc317ef65edb1b97979e638f35e91dee2ba5f78"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/preactjs/awesome-preact",
+  "commit": "335206f2947c95b8e0508e90a466ab94de52bf57",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "4e49233c4de8a91a1fbe2d716a65abd8df5f610f",
+    "contributing.md": "9b43c7668d8bafd99573a6e787d8125f16854747"
+  }
+}

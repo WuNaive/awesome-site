@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/gaerae/awesome-algorithms-education",
+  "commit": "9d4fe7b0176e382825dab5de50d94ff088b0b1e3",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "README.ko.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "b1fce9ae368cf2f7f209a963294728b8eca0cc2d",
+    "CONTRIBUTING.md": "80fd86c85016d0c1c23e184af4179dcffe6c70cd",
+    "README.ko.md": "73438faaeaa8873a02bc7721d210dbb7d8da4230"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/vaticle/typedb-awesome",
+  "commit": "b77667a0cf31d71d6ae7c89241c9606c3333cfa6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "99b624ae20df5b4a8b15a68b08845ceaef835921"
+  }
+}

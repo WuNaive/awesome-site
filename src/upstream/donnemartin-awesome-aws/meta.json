@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/donnemartin/awesome-aws",
+  "commit": "5a49af5f118cef44bd91cdcb7aafe045ef31ad60",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "5a04d642d61db37868f7485fa0fbcc96d8916919",
+    "README.md": "06066c1c9fcd0f9df3b2ddb79541d12dc125e006"
+  }
+}

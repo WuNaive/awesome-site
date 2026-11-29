@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "reviewedBy": "ORBIS 编辑（M1 样例复核）",
+  "reviewedAt": "2026-11-27",
+  "records": [
+    {
+      "folder": "sindresorhus-awesome-nodejs",
+      "file": "readme.md",
+      "sections": {
+        "up-logging": ["日志库", "日志记录", "结构化日志", "logging"],
+        "up-command-line-apps": ["命令行工具", "CLI"],
+        "up-packages": ["npm 包", "包"],
+        "up-testing": ["测试"],
+        "up-web-frameworks": ["Web 框架", "后端框架"]
+      }
+    },
+    {
+      "folder": "allthingssmitty-css-protips",
+      "file": "README.md",
+      "sections": {
+        "up-css-protips": ["CSS 技巧", "CSS 实用技巧"]
+      }
+    }
+  ]
+}

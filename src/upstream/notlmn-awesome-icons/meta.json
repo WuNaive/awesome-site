@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/notlmn/awesome-icons",
+  "commit": "ada49832602b1109aa2441598d3740a44d80e001",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "media/banner.png"
+  ],
+  "files": {
+    "license": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "de04850d390effdc5dbe376bee162d73ffd3d4f2",
+    "media/banner.png": "9125152329085e06cf46d6d5ce65bf84e5c1770a"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/dribdat/awesome-hackathon",
+  "commit": "ecf0b1f4a4aa449541eeca6559253bdc92dce05c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "62e0ea09e3128d90aad0bd7954f3c9db2737a4fa",
+    "contributing.md": "22f80b0d3c8deb422bf7524e5322e249c7e4468a"
+  }
+}

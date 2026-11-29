@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/LewisJEllis/awesome-lua",
+  "commit": "5cda10f263190f2c926d95652044a17ef937d6f8",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "5b00b47e078d69b939477aa15316df9f7ece81b0",
+    "contributing.md": "227b58a61bbe042808bf95f10d25820d86c574a3"
+  }
+}

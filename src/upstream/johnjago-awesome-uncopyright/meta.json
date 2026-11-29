@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/johnjago/awesome-uncopyright",
+  "commit": "0051e16ee7a8444ce2cae617d3a79bae6989c958",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "c9e3fe5b62cf4956480caf518e1a57ec8584d2e9",
+    "README.md": "6c98f97ab5a218ec194f768a6b082d15a34177b3"
+  }
+}

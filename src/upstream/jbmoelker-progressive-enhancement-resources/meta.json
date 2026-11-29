@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/jbmoelker/progressive-enhancement-resources",
+  "commit": "4c1943e38554b0d155c15b72b7edcae7c854195a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "4e3502ed582ace6bfec06a874e6580283f2fadc8",
+    "README.md": "c7847c3529541bf4a763ad055a919410bcd13bdc"
+  }
+}

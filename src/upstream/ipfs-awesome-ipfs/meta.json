@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/ipfs/awesome-ipfs",
+  "commit": "04fcfef57e6f233fa164cf7020e8e5f588a78675",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "stale.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+    "README.md": "19480be7b9d628bfb38a8c73c806660312c1cd59",
+    "stale.md": "2acfa369256d42eff6fb30cc2548f5988f626f60",
+    "CONTRIBUTING.md": "10d669d00868bf082de2eaaa4147694092321f5d"
+  }
+}

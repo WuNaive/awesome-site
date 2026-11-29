@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/rossant/awesome-math",
+  "commit": "8f244919a79af38182b1e2b898824c342bd7d416",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "9c65e0a0ef7a4d7c1a46729eea9624f5330436ea",
+    "CONTRIBUTING.md": "ad56ac6cb8286a70f815ffff9c19c7ebca156a1f"
+  }
+}

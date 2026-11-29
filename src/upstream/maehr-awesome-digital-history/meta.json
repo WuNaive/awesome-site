@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/maehr/awesome-digital-history",
+  "commit": "f36140f25bb8637aa905dcd0de80d485249e3f90",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE-AGPL-3.0",
+    "LICENSE-CC0-1.0"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE-AGPL-3.0": "162676cbef614cc119c0469097f6868178019f95",
+    "LICENSE-CC0-1.0": "825be72fe5d17578579c766afad632dd8d8fad71",
+    "README.md": "041254a4aa1b764f6e9ce8434b4ddeeb6fc93d1c"
+  }
+}

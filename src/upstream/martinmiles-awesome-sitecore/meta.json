@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/MartinMiles/Awesome-Sitecore",
+  "commit": "43875b6ed81227a65fe6b08f91a54f60b30c718b",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "sitecore-logo.png"
+  ],
+  "files": {
+    "license": "0037cde32b55deaaf16acd7252de5d283e54c3d6",
+    "readme.md": "36849e63004b755c97e3c8c290ae75d43cbcefdd",
+    "sitecore-logo.png": "1934da81656c2da688b92277e8a2834f2ac17249"
+  }
+}

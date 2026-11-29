@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/dotintent/awesome-ble",
+  "commit": "0536bd4a0a1a7257ecd5aa457b8a85f0614eba33",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    ".github/CONTRIBUTING.md"
+  ],
+  "images": [
+    ".github/awesome-ble.png"
+  ],
+  "files": {
+    "LICENSE.md": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "a8b6b4b1537f1abc053d8a496554d687cccb4f77",
+    ".github/awesome-ble.png": "c4cf8981179dc26e966e15ce4053be20b9c8394b",
+    ".github/CONTRIBUTING.md": "3cc3e56162450001053404e57d44b85e1d1979c8"
+  }
+}

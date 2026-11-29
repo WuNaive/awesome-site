@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/deanhume/typography",
+  "commit": "c7bd5921e6053a0b457355143609b611011fdbfc",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "images/device-wall-small.jpg"
+  ],
+  "files": {
+    "README.md": "78955a18189a70e21f385a3a34e39523e7801621",
+    "images/device-wall-small.jpg": "7ec8f62f93e626c1ba080372d1e0a49ba11526d5"
+  }
+}

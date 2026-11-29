@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/cristianoliveira/awesome4girls",
+  "commit": "175d5f64f953f8c808b95a8c1d62262c452b34e4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.txt": "6ca207ef004cb69d03041e7e5c288a2be4968045",
+    "README.md": "eb5055ed06cea9e60d626d2e58dac20dce040e27"
+  }
+}

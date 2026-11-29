@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/ucg8j/awesome-dash",
+  "commit": "506ef0c006bbd56d94c0d275c7311426049eb211",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.webp"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "b54f1d8b443e03f86d2eba3e5ba39d46a31e42e9",
+    "logo.webp": "65e510962a6b024d03024729acd88702af6e9d6a"
+  }
+}

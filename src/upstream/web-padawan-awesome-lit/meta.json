@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/web-padawan/awesome-lit",
+  "commit": "c636e09b9e70ebf6339ef55353aba0435da7a2d3",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "b8f2ddd4c48aad87f8e78854c16765037f70bd47"
+  }
+}

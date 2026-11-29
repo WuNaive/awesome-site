@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+  "commit": "34cdc9ffa1e1108accbcaff891aea8e32efe393a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "_static/awesome.png"
+  ],
+  "files": {
+    "LICENSE": "2ba9425992f65e8556cbbd2702bf92e0fbb9aadc",
+    "README.md": "e191d7a7d7ac19417b2299ab1b217812efd4f245",
+    "_static/awesome.png": "91954b94d4b15cd4a17216ba5d97a87598a101a5"
+  }
+}

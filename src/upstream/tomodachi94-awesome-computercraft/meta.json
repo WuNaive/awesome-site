@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/tomodachi94/awesome-computercraft",
+  "commit": "bdefad4c76cb2be7dd88389a67045dab5c60b5d8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "FAQ.md"
+  ],
+  "images": [
+    "assets/cc-tweaked-logo.png"
+  ],
+  "files": {
+    "LICENSE.md": "ed27bacf1d23b75d92b9a1423d188c83140bc6cd",
+    "README.md": "40a89141c5ef43b62a98169fc856a91e402b7916",
+    "assets/cc-tweaked-logo.png": "41b06aacfe03113c880bcfdb577304a3f3ef1334",
+    "CONTRIBUTING.md": "f26afa8d96d0febfeecd71ff8f7cace10c28cb24",
+    "FAQ.md": "1f7377dc5d2d7b2cbc690ee54bf0e336db986b2f"
+  }
+}

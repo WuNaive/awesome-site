@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/domenicosolazzo/awesome-okr",
+  "commit": "6dcd52108f0e49153366dd91da99c1ce9e4db588",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "8cec94b2f45db966f0d7ded42d82ed779f2fa0be"
+  }
+}

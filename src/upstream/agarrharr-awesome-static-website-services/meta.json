@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/agarrharr/awesome-static-website-services",
+  "commit": "65bf71cdf20d27fa0ddae93579742bdc4d4ad711",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "readme.md": "abc071187944bd381fb74e701a2945af55cd38c6"
+  }
+}

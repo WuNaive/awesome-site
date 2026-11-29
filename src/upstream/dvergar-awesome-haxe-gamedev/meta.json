@@ -1,0 +1,39 @@
+{
+  "url": "https://github.com/Dvergar/awesome-haxe-gamedev",
+  "commit": "6731f6ebc91caa68bc3d104efd49f6cdc1e79ec7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "images/haxe-logo.png",
+    "images/darksburg.jpg",
+    "images/defenders-quest-2.jpg",
+    "images/defenders-quest.jpg",
+    "images/dicey-dungeons.jpg",
+    "images/northgard.jpg",
+    "images/papers-please.jpg",
+    "images/pocket-kingdom.jpg",
+    "images/rymdkapsel.jpg",
+    "images/westport-independent.jpg"
+  ],
+  "files": {
+    "LICENSE.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "ab99cff65413400f64ca1ede9e8d132ad0853b5e",
+    "images/haxe-logo.png": "d4d388be349ea8050338977b92ed8233c6e56e6b",
+    "images/darksburg.jpg": "34036dafd4a6a1c7fee29913028bf350ea177383",
+    "images/defenders-quest-2.jpg": "663e851c57e5ee77de1eb3e9d48eb2a65e106a59",
+    "images/defenders-quest.jpg": "9663c0438f0206317451c1c61f5ef3ceb65f34b9",
+    "images/dicey-dungeons.jpg": "6e777ad25346eb888efe7daad8fdc4621e090b6f",
+    "images/northgard.jpg": "91690eb005f5e0bf65e16beaff57c696263746c9",
+    "images/papers-please.jpg": "e390a2d4b9c9e0942db162bcdc9484a343f0af38",
+    "images/pocket-kingdom.jpg": "79bc43c8a632cbd4dfbd01655eb7ad09ded41c15",
+    "images/rymdkapsel.jpg": "d6862eb9ff9cf0f5824c13aa79218c3f321b392c",
+    "images/westport-independent.jpg": "e7b0fa5f2a852c69b7065bb39b0d77b4158ab7db"
+  }
+}

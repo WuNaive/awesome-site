@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/dreamingechoes/awesome-mental-health",
+  "commit": "ea3f653ade8ab55f1a597e2a08387db57ae43c21",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/logo.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "485319963ce35c0bf60881969f1e94bcc63c8a0b",
+    "media/logo.png": "0ca75dbd195d66c52ff7017ad27dd29840453ac2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/msmolyakov/awesome-waves",
+  "commit": "ab33db79cfb0b5a50c9576d674b7647240f77b8b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "logo.svg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "640b39fd76b30cf6d7c6bddedabac45cf28d0021",
+    "CONTRIBUTING.md": "5f8616a5391388405ed911e0acbeb2168b2ea3f9",
+    "logo.svg": "ac75e55a79a92dfe8ef3f7d439c11682bf7c4299"
+  }
+}

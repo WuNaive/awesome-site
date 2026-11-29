@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/weblancaster/awesome-IoT-hybrid",
+  "commit": "b1da62e199b5c3534aa327623d2225be5bb47731",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "ae8edf4044133f272276549397a64d9ae16eb625",
+    "README.md": "19c26b54f6eb883c87277e8ff851b650bc1b5f08"
+  }
+}

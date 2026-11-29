@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/eug/awesome-opengl",
+  "commit": "4d252a8d95c5c905d7d2a03d70cf78eab01e9db6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "c9ca34230f99a18653ef545529ee320ac7e74ca5"
+  }
+}

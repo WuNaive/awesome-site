@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/burningtree/awesome-json",
+  "commit": "e8efe3cf3b25bd9d23d857a24c41d21d69b9ea38",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "f3ede1fc3318f8d794e2cb51924186c62f02f71a",
+    "README.md": "b8352e37a732ceb150f207a6744d0d803215ad3d",
+    "CONTRIBUTING.md": "aba8ad4b4533072f829443e5ad75dedee1678d99"
+  }
+}

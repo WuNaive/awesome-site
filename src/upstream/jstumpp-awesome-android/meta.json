@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/JStumpp/awesome-android",
+  "commit": "664b3d499f135b5200c0c786b945701c0309acda",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome-android.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "69c6478f5a719697c4d1932d0c1918bccce96b6c",
+    "contributing.md": "2f1ba0392fdb49191756e2f784bb3f7af5d533f8",
+    "awesome-android.png": "66b8af794d87a661b53a71ef15a0d222ab2447ab"
+  }
+}

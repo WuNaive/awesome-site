@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/igorbarinov/awesome-data-engineering",
+  "commit": "90a3f60e687b028dd4b87fde70ff8ffeee872af6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "b25539642577a5307bb0971d69e22c055745ca1e"
+  }
+}

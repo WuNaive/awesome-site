@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/choojs/awesome-choo",
+  "commit": "54063c8ef9f9e85d37fead79d59e26a20165304c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "786c210f202f054c391938e60ab0daa69b404179"
+  }
+}

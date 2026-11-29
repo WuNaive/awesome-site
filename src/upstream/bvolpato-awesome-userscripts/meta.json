@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/bvolpato/awesome-userscripts",
+  "commit": "1a5a93e0858f059870edf784ca05997d9f9556a7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "67884b42bd4a7fa337fa97a251976a1185c11198",
+    "README.md": "5d19586a616acd47b592bbc19dfbb7bbc95f7f3f"
+  }
+}

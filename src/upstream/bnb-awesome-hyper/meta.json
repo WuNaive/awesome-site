@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/bnb/awesome-hyper",
+  "commit": "6b9f209da885e047f4dafa35e21f51655e388d91",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "hyper-3-color-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "6f2ddaa1161209f44a4540f6ef256b41cb8dc09a",
+    "CONTRIBUTING.md": "4eb749a5909f19ba4fe6c0411fafd351228e22b1",
+    "hyper-3-color-logo.svg": "8cc65241a81c4262831c1c0114c03d61d252da33"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/arbox/machine-learning-with-ruby",
+  "commit": "c8c2503b579653487516920a8b955591fbc3336f",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "header.png",
+    "ruby.jpg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "7f9e60fe708dbc1f1ff614244b9b302d17f6f3e9",
+    "header.png": "2de2aec21c5783ad81e96ffe55b3757658b969cc",
+    "ruby.jpg": "2608e03b256642216adfc478c37b8978dbe74be7",
+    "contributing.md": "3a04fd304edc50e29fdb1fe4c001773573fa5291"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/matiassingers/awesome-readme",
+  "commit": "d880e2b01a01e42d4253396113dcccd478bebf11",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "icon.png"
+  ],
+  "files": {
+    "readme.md": "77798b9815ecc421791fd83ed772de5dda4cb85a",
+    "icon.png": "7ed6ae6a65558716a07ea0737214eda5c17ffade",
+    "contributing.md": "832cb69226db4ef4cf9784ad304655eb1a173e43"
+  }
+}

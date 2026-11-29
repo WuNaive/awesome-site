@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/javierluraschi/awesome-dataviz",
+  "commit": "bb6bea6ed98d1bf60aff3f5380c231e0a83befa0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "03cd2389ba232de74e8f007e8dce04aef3abee3a",
+    "README.md": "57c7fb7a0d671437a1706fef9487daf2f040b0b0",
+    "CONTRIBUTING.md": "8524e409cdad50f141c8688a3d3cc7c9ab26094d"
+  }
+}

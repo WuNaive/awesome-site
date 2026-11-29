@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/n2cholas/awesome-jax",
+  "commit": "ccc12842b71f0d61ce555ec147244a6c303557ce",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "1ca73d5d6c2bb511b55e49347628b6efbd57c09b"
+  }
+}

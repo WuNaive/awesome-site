@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/lutzh/awesome-event-driven-architecture",
+  "commit": "6dfa43e22fbc157eb4c27f4055b0684127a916ab",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "c820746c9248e3ff7f739272c42dfc13bfff881b"
+  }
+}

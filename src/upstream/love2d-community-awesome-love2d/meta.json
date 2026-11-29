@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/love2d-community/awesome-love2d",
+  "commit": "8477dcd8d4bb07e20868dd44251cbe241708a64f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "LICENSE.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "58d151d7dd8720b8ecb6ada09922cbcc77d08c17",
+    "logo.png": "183be9225749ea95997d3779f98a376f46b1731a"
+  }
+}

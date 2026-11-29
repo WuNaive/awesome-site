@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/AllThingsSmitty/must-watch-css",
+  "commit": "826e88d0d496f38f00d05e06108de344e9e321ec",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "1fb87a7ee7c6cf07e2020d287e1f77f401d056b9"
+  }
+}

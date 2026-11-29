@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/agarrharr/awesome-cli-apps",
+  "commit": "1f85964177eefd08469005b0c47d09c7c729cfd6",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "4989f8135b44b523f66631cc035433d82d8f17ae"
+  }
+}

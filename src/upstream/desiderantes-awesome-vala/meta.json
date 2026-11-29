@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/desiderantes/awesome-vala",
+  "commit": "97e0138da559958aaed0c9de2eac530dbd2f9de5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "vala.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "26cbbe3bb5bbba442c60c4d15dd4a5caa903e60a",
+    "vala.svg": "36f9a10f4c92472a95c3328eb5a0aec39616ff27"
+  }
+}

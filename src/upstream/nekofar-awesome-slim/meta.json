@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/nekofar/awesome-slim",
+  "commit": "7f89a118c886049ed179a28443e3f133f32b970d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/slim-logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "b81c721f2fcc2c19eb6c772322233a5e5e16cb2c",
+    "assets/slim-logo.png": "713dd0d25ee70d7a25785976416326302822114f",
+    "CONTRIBUTING.md": "8ffa5462b2c235e950942c4d9435417edf202a24"
+  }
+}

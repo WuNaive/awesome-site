@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/brabadu/awesome-fonts",
+  "commit": "d5a04e54970178fe29f78983783b7fcb0fb7d188",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "db3299819a78f63ddbea6d0d4f1c35960eaf9af8",
+    "CONTRIBUTING.md": "17827ae4df6f83672c10444dc8376e1faa4ab127"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/AllThingsSmitty/jquery-tips-everyone-should-know",
+  "commit": "f54990999a702137c41040c079a1f25237ca8faa",
+  "primary": "README.md",
+  "chinese": "translations/zh-CN/README.md",
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "translations/zh-CN/README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "b8bd5839a050ec474799529d2f0f0ab9820ce444",
+    "translations/zh-CN/README.md": "be7f1ad7f1fd9638b576f7c7115b26b75fae3c47",
+    "CONTRIBUTING.md": "09c3083b7e6aac811aeffcaffdd185ca7a7dd4fa"
+  }
+}

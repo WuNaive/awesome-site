@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/friedger/awesome-stacks-chain",
+  "commit": "fd4cbc5fa6116652e62b3b29ecf2f266e447e090",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "img/awesome-stacks.png"
+  ],
+  "files": {
+    "LICENSE": "ab0a873eb986ea7c4a9aa7d3c7d46fd54b2661b6",
+    "README.md": "aa3a3b7efa38bcb1f201787f6bbd6fcf6436d43b",
+    "img/awesome-stacks.png": "303c97597c8c6addb087112975f81ba621b037b7",
+    "contributing.md": "f931b39adcdd2c2298c80193d906165ce561e9f5"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/klaufel/awesome-design-systems",
+  "commit": "dc4d0202e58884000bd4b03f871260bd38a4b03c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "media/awesome-design-systems-cover.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "2f434e476714f260d9733939e6821ffbf4a6f2a3",
+    "CONTRIBUTING.md": "ba6181d327c19c9ea6950e2134906ebd3c1f8af9",
+    "media/awesome-design-systems-cover.svg": "a81a0cd04db05a1b052039ceb39635de9998f4f0"
+  }
+}

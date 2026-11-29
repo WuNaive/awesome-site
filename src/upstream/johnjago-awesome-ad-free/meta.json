@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/johnjago/awesome-ad-free",
+  "commit": "1fb08d2b1d8e4234ee464ebe0db6de3fa899f92c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "c9e3fe5b62cf4956480caf518e1a57ec8584d2e9",
+    "README.md": "2a5f863329149ae5d9bb241658609478f9439333"
+  }
+}

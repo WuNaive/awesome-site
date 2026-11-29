@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/CodyReichert/awesome-cl",
+  "commit": "3a9a1d82fbe3163d2d10016763dcd7ce8557695d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "GFDL-1.3",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2f7e03ca51654a99576dccda67fdfd77bfa58760",
+    "README.md": "fa28e05bb1a63dc088250c5e38aeebc34c6c4b03"
+  }
+}

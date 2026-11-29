@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/sitepoint-editors/awesome-symfony",
+  "commit": "754cb6f0d024103dae16e3dc1ca1074806f87d13",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "f7fb9feb399fd84c75fb21c78bfb288a4618a5a7"
+  }
+}

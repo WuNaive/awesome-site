@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/readthedocs-examples/awesome-read-the-docs",
+  "commit": "7f77aef23e000ca349c3d2bb6c019adb996dbef1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "readthedocs-logo.svg"
+  ],
+  "files": {
+    "license": "61a6eeab23f294344f7d8fb44fcbd04cb3cc7848",
+    "README.md": "4197474e4507115fc6f99059f0db40e7b5343be5",
+    "contributing.md": "b8b5910b8a1342fde6afa6eae2b99c5ae3bcf8f6",
+    "readthedocs-logo.svg": "e86241d5c52bdc88089cd7523fd3235802d61c24"
+  }
+}

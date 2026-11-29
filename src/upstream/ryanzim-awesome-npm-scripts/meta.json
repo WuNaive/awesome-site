@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/RyanZim/awesome-npm-scripts",
+  "commit": "33b464282adae38076e41a94e8d8dbbc55ba4597",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "npm-logo.png"
+  ],
+  "files": {
+    "LICENSE": "64133204ffe68bb641b3a21ebbc9ed9c092bde6e",
+    "readme.md": "362d6348762861bb6d52fd91d81b96f9a63ed5ed",
+    "npm-logo.png": "b3791e32f60859764e60fcaea3fc08349f09de24"
+  }
+}

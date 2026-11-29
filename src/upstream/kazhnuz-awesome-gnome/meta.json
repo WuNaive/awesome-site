@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Kazhnuz/awesome-gnome",
+  "commit": "0924daf769d8fb08492b84e76b8d92a8f7e58dcf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "d659100bd0fd7f6ebb8e9485242ccc5a6aedc37c"
+  }
+}

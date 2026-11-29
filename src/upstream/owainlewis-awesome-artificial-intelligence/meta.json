@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/owainlewis/awesome-artificial-intelligence",
+  "commit": "ab1c3cceef8ab906586505a7a7a293f434280862",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CURATION.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "ab6e8efa3d282a29f8addef8701635d66f28167e",
+    "README.md": "63de0e4d7d24c040c0a8f0e23c7efd0f090cdc17",
+    "CURATION.md": "0fd4fbdf6aecf85acfc290256ca75296f7b1510d",
+    "CONTRIBUTING.md": "924f48d93587e4c2d6ee41b02a744b4825e92df3"
+  }
+}

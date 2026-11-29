@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/dustinspecker/awesome-eslint",
+  "commit": "10b414ae7256da9bb63e5ff1745e62d961445367",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "readme.md": "1aa8b3ce8060705ac433261b22d3d8f6d5e14ffd",
+    "contributing.md": "dfc54f9ce3af1478d45b01099d85dbf20b283483"
+  }
+}

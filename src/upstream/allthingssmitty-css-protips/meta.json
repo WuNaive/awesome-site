@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/AllThingsSmitty/css-protips",
+  "commit": "f84d588897b99ad517ffd60c80ca7f8ca42e3c5a",
+  "primary": "README.md",
+  "chinese": "translations/zh-CN/README.md",
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "translations/zh-CN/README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    ".github/assets/banner.png"
+  ],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "ea7e0ec85be2bab95da8fe7bcd062de68e496fbe",
+    "translations/zh-CN/README.md": "dc70654fae5a14bf286f6263035496a100d2340d",
+    ".github/assets/banner.png": "d0fce6addd40883370f5125d36a850a0ebfffc5c",
+    "CONTRIBUTING.md": "7e011f42eb577d2918c8d3f1c62761f616d52547"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/nix-community/awesome-nix",
+  "commit": "ecbb552376aef2bcf1614c0879dcd4268f59da6b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "6ca207ef004cb69d03041e7e5c288a2be4968045",
+    "README.md": "3034076e09e53fed0236a4085d665efb39460450",
+    "CONTRIBUTING.md": "8f7e87ef01976f5bbbb1debf69a21ab3515b206b"
+  }
+}

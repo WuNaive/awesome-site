@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/stoeffel/awesome-fp-js",
+  "commit": "f70c4c7906c1cad07bc143d899fee3f782bfcba7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "d52263490540c427da67f187511d017bf9cec83a",
+    "contributing.md": "750b4ae0d186426e1611a85576d1a0fa9c3d39f4"
+  }
+}

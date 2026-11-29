@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/compscilauren/awesome-git-hooks",
+  "commit": "417f78654fc5064afbfb14ce92fe8c281c33f3c9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "bash-icon.png",
+    "create-new-file.gif",
+    "perl-icon.png",
+    "python-icon.png",
+    "git-logo.png"
+  ],
+  "files": {
+    "LICENSE": "092e92bd5f310d67a76f5bd8eb2a79577eb2eefc",
+    "README.md": "ef7f98132b061767cfb157f0686d59b1195e0e74",
+    "bash-icon.png": "e51406021e8d00bcafe2a8792a421e83cab2d280",
+    "create-new-file.gif": "781d76d8195a1bcbac7612c677a880119fcf06b4",
+    "perl-icon.png": "6d96966f7f234f5f9151f9cffc6b662e11cd9edd",
+    "python-icon.png": "09e7b6b7f208e769e258d6acb8dd839a6a0c9dc6",
+    "CONTRIBUTING.md": "e1164d119e20bb304ce2e044dad0f7dbd5032c64",
+    "git-logo.png": "18c5b29d788326339b39df657ad2c9134de2ac45"
+  }
+}

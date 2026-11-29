@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mourarthur/awesome-credit-modeling",
+  "commit": "28329c527eb5e0508661651dc7cc79f262b4fd78",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "7f92fa4c9ac264b51fbdcfe7102e759fb0e8039d"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://github.com/ossu/computer-science",
+  "commit": "8f8272b1d378d31494240aa1d667aa6b045c6552",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CURRICULAR_GUIDELINES.md",
+    "extras/courses.md",
+    "extras/readings.md",
+    "CONTRIBUTING.md",
+    "HELP.md",
+    "FAQ.md",
+    "coursepages/intro-cs/README.md",
+    "coursepages/spd/README.md",
+    "coursepages/class-based/README.md"
+  ],
+  "images": [
+    "images/keep-learning.webp",
+    "images/ossu-logo.webp",
+    "coursepages/spd/change-dr-racket-notation.png"
+  ],
+  "files": {
+    "LICENSE": "7c561549df21a30027d111316235e44670292b94",
+    "README.md": "3136a04b5f84536561b2cbca0e98f63a4cc41c1f",
+    "images/keep-learning.webp": "7d29fa7008070400aefc69030cbc5b31ab4b6e27",
+    "images/ossu-logo.webp": "b82ca71924c1eb105167e38a36b5e3ce89ca2c65",
+    "CURRICULAR_GUIDELINES.md": "5448a350e5e6b7915dc120e2db203a2846f4dbe9",
+    "extras/courses.md": "b28792a88feea38412f1a8b1be1a812f4017a02e",
+    "extras/readings.md": "0d46d89661fe992c9f2848f297e23273bea66aa4",
+    "CONTRIBUTING.md": "07f658427f6c54dabc4d2d5e2be3635393170dae",
+    "HELP.md": "f45250e1f9e272a3320c04553077f3a84fb58cbd",
+    "FAQ.md": "850475bcc7c9060b7e8cbb798ac04f3175a2fc0d",
+    "coursepages/intro-cs/README.md": "c90e635f7eb56487ef34e02a055060fef6f765bc",
+    "coursepages/spd/README.md": "fd47cdedeef3d1a0f6397e004e999962bc4df953",
+    "coursepages/class-based/README.md": "2f5dbb27a18487b5b2ea07a384a7ff96faf76d04",
+    "coursepages/spd/change-dr-racket-notation.png": "65d8ccbe208385b2079c042a45a79862982e6585"
+  }
+}

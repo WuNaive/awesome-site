@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/webpro/awesome-dotfiles",
+  "commit": "a6bf526494f0923adc30f9d4bf631019091155f6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "b7865f56795750aae81cdbc5733d0453bb03b3f5"
+  }
+}

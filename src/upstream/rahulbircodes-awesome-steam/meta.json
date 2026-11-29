@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/RahulBirCodes/awesome-steam",
+  "commit": "c0fd109bbdf3abc15a1929fb87baeb918d20ad9d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "83afb9a363ea62dab20d3d07db1857d1031c2784"
+  }
+}

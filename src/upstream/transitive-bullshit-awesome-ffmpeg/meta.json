@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/transitive-bullshit/awesome-ffmpeg",
+  "commit": "33040eb357067054268e9af5a39b72ab1017e0a1",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "8edddf1c270e4120c5f4ccc807cd5ace4ec6d247",
+    "contributing.md": "df1fc739e057c038b7bdb9c5b36aca1f89044129"
+  }
+}

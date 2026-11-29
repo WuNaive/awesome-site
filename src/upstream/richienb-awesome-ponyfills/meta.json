@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/Richienb/awesome-ponyfills",
+  "commit": "303996852d98f5ae70c64ed91598671680691ef0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/Title.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "5c0fc1f689e1f58b1a5b5cae19a5a0f3cf78f0ab",
+    "media/Title.svg": "1eeb540feb572dcd7fa7a1d9e8240043268c2fc9"
+  }
+}

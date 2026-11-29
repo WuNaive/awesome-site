@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/rickstaa/awesome-adsb",
+  "commit": "b646ba795c16a22cbb2d4939da967eedabe98201",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "78361ec0515ed497bc6afdf425a00499a6864ed9"
+  }
+}

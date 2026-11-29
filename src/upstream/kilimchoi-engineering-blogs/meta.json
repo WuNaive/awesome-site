@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/kilimchoi/engineering-blogs",
+  "commit": "50eab27eb2833dbf910ed4c79651bc1213c8a743",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "d521de3574f58ce579e7bd989c1ba4998ad3ddac",
+    "contributing.md": "4f9bfd0be431e29263eea78db438cc60204c35ca"
+  }
+}

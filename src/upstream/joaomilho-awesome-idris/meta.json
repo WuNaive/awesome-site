@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/joaomilho/awesome-idris",
+  "commit": "0938a73785ad94c49e41516a6647f81027e9eafe",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "29c6f2e59d13e2fc938086a4c595f393017aef91"
+  }
+}

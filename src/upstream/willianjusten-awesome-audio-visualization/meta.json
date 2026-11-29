@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/willianjusten/awesome-audio-visualization",
+  "commit": "feabb60432a5a5f3a5714428705a3848138608eb",
+  "primary": "Readme.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "Readme.md",
+    "Contributing.md"
+  ],
+  "images": [
+    "logo-aav.gif"
+  ],
+  "files": {
+    "Readme.md": "65b889da840faf4e26cefc61c38b1f2e43c957f2",
+    "logo-aav.gif": "c42362458bfe92f99b51f396de4a6e86de25aa12",
+    "Contributing.md": "eea0e4fde9247fd1ac1a12e102b1630564c9e4e7"
+  }
+}

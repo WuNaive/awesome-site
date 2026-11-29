@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/friendsofcake/awesome-cakephp",
+  "commit": "76b86f0dbf0dd1f06684121108723c32b4b095dc",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "WTFPL",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "a68bcd3515a1a879dfb7b1ef65c4ad4300af617b",
+    "README.md": "68367533a565ab889c9ba2ad9e78b878de8e72fa"
+  }
+}

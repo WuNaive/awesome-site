@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/iJackUA/awesome-vagrant",
+  "commit": "969258654304bac6e72e17681cbaeef543a67abe",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "326b4958008a9d4eed4d8438032187842a904e2b"
+  }
+}

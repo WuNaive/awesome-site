@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/ironcev/awesome-roslyn",
+  "commit": "7eb315eec6bd3fbaf44bb5c08e42e78d4b248f37",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "images/awesome-roslyn-logo.png"
+  ],
+  "files": {
+    "readme.md": "860affb21a64d8a82a3cd42b2d1910a378c2a393",
+    "contributing.md": "4c0d75ba17e89ed10e70e83b3013b36b4f1be784",
+    "images/awesome-roslyn-logo.png": "b1a22929c5d78b5d1dd8eb1340867495b0062d20"
+  }
+}

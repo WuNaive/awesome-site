@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/TheComputerM/awesome-svelte",
+  "commit": "bae696431d487115a4d9f9c2662731f3d8284b89",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "awesome-svelte.svg"
+  ],
+  "files": {
+    "LICENSE": "354f1e04f1247b3ddcbfc83b7519594d0f1ba261",
+    "README.md": "fc8f77e124e189558736e439a2b2ee8f978564e6",
+    "awesome-svelte.svg": "deba70361ae5d2de6b8c092baede8a9d2b45e5c5"
+  }
+}

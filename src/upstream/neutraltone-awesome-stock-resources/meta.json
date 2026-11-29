@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/neutraltone/awesome-stock-resources",
+  "commit": "3600069a00c1ca8947a60eab2a8a13e82ef962e1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "img/splash.jpg"
+  ],
+  "files": {
+    "LICENSE": "4594fb738451be2147f68c09954732d7a306727e",
+    "README.md": "9b768506ff82ecc4aca43f9d5bdaa48d227061ca",
+    "img/splash.jpg": "d378761a72c02b4ae46c71c92c66933427ef3bfa",
+    "CONTRIBUTING.md": "7f8316471cb3724ca2a4073469017ba86b484ce5"
+  }
+}

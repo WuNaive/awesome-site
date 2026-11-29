@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/sdassow/awesome-veganism",
+  "commit": "c15ff025fa8fa1a4175c717843cc5f706f9d1868",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "597fe18396a48e44d46ffaa7cead6d894429ab48",
+    "README.md": "a7b523b07da5cefc0d4215510ba956961ff6e1a7",
+    "CONTRIBUTING.md": "8ddec75ec09802929ac7094e8478e8c8aae592fa",
+    "CODE_OF_CONDUCT.md": "90272fed6719d489c0801781fcb5f8df2350f1aa"
+  }
+}

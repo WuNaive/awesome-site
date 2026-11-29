@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sger/ElixirBooks",
+  "commit": "3f607b9e8a7eacfbd746205d475019dfd18693e9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "fa36959be200a816cc5959f40e71bf5796464c49",
+    "README.md": "164124767b8513bef11162aa637b86c31f50c237"
+  }
+}

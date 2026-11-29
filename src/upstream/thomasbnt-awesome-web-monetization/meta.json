@@ -1,0 +1,45 @@
+{
+  "url": "https://github.com/thomasbnt/awesome-web-monetization",
+  "commit": "60fed5405a66153c97602d98b0e4e485bcffddfe",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "assets/small_icons/11ty.png",
+    "assets/small_icons/angular.png",
+    "assets/small_icons/dart.png",
+    "assets/small_icons/electron.png",
+    "assets/small_icons/go.png",
+    "assets/small_icons/gridsome.png",
+    "assets/small_icons/javascript.png",
+    "assets/small_icons/jekyll.png",
+    "assets/small_icons/react.png",
+    "assets/small_icons/typescript.png",
+    "assets/small_icons/vuejs.png",
+    "assets/small_icons/wordpress.png"
+  ],
+  "files": {
+    "LICENSE": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "readme.md": "b0507b7303183fbc9226df7e2b4b7089d032a9ec",
+    "assets/small_icons/11ty.png": "e6a216b09feb63abd67765a6d9daf87642bdaa1e",
+    "assets/small_icons/angular.png": "04c69691e07a2777a392cfec5659335d27dd089c",
+    "assets/small_icons/dart.png": "c3be6aff673e2bf1463e570335db6bc89b2d1119",
+    "assets/small_icons/electron.png": "988df66fdeb99f91fb8bf8a112baf11d189a4a42",
+    "assets/small_icons/go.png": "d0c1aaab63b514c0031a177a084dee7f48ced587",
+    "assets/small_icons/gridsome.png": "e9d9623ab75a497d6005c7caa006524f99dfb433",
+    "assets/small_icons/javascript.png": "458601a354539eaa3dea2997bdd80be2ad9f55f3",
+    "assets/small_icons/jekyll.png": "9173044e0cc1ed03aef3faff6524497b410ccef9",
+    "assets/small_icons/react.png": "d9538aa7c0edaf69bd193efbdd65b78d304e94c7",
+    "assets/small_icons/typescript.png": "a68ec41c784d3c713bced9aacfb07697596d8ba0",
+    "assets/small_icons/vuejs.png": "9a06f50fd54536daa6e6a736b088b3454a37f78d",
+    "assets/small_icons/wordpress.png": "def36b1dfecf77363a5aa563fb6fee08ff619dd0",
+    "contributing.md": "da191189c8e929456c4213b5aa0b7ba93a1e0ca2"
+  }
+}

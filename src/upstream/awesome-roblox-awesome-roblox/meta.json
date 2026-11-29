@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/awesome-roblox/awesome-roblox",
+  "commit": "f353ab1b66ae178f702cf6798ff2b878248cdfea",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/logo.png"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "3433ad1897ba22da05c9037e4de313a8f6c34c54",
+    "media/logo.png": "2f94efdd24b6b8202ff7283859b9e9a4ceb93a56",
+    "contributing.md": "a1dcb0c271e070e9d988a95318d3101ede95f8f8"
+  }
+}

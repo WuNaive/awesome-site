@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/seed-rs/awesome-seed-rs",
+  "commit": "3f593f25ad8052807021776cbcc3617794bb35ac",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "8518a23c70bbc0ad372e08491aab7382ca7b0c21",
+    "contributing.md": "51af68496f759916a63d30a6896d3f33c3f2232f"
+  }
+}

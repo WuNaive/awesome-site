@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/ttumiel/Awesome-Ethereum",
+  "commit": "5a20b7dc70e68086c6bea69d5dd1ded4f8252469",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "License.md"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "project_logo.jpg"
+  ],
+  "files": {
+    "License.md": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+    "readme.md": "74eb1df89d4d238ace2bf5114a0ee41d8a39349e",
+    "project_logo.jpg": "54547a5803dddd4d0388a23e45885cd049d5b199",
+    "contributing.md": "c67d59ec81b7c3bdfb882570071e4caa6725db04"
+  }
+}

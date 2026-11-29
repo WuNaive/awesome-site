@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/cenoura/awesome-ads",
+  "commit": "f2094aba922d09e784d98286bcc6a2469b33f401",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+    "README.md": "2dd648cda0f38cf78fad162f06fb7d77651d1bba"
+  }
+}

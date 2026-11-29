@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/chainstack/awesome-corda",
+  "commit": "7fad26c618a1676dc40d3409bdf682d7e18f3828",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "project_logo.png"
+  ],
+  "files": {
+    "LICENSE.md": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "c1151aa11601967af4b1633bc59992a523026efc",
+    "project_logo.png": "d264d39c75331a403b9047103aa9be35876a0b62",
+    "CONTRIBUTING.md": "3b25df1d1a93a362537131e0f2c8ede320f03cb4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sadcitizen/awesome-backbone",
+  "commit": "9835a75a2f491e23b6c038bf12631838d7d6d146",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Unlicense",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "a84c3956623012f5422a2c395fec0f32123d8910",
+    "README.md": "2cb4a34c349938a8ceaf1d0677ac7c312c7fd5a3"
+  }
+}

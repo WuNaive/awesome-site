@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/lnishan/awesome-competitive-programming",
+  "commit": "2026f375a1136d70199361f047ed81f28bc0373f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "33beb41ebf07ddbfbb85b350b850f4e3c2019997",
+    "README.md": "c05bf870c9abb80a9e08c209bf09a66295281a70",
+    "CONTRIBUTING.md": "40e881e18da58dce0ba87d399860d245cf507526"
+  }
+}

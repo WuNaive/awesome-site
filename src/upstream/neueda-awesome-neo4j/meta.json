@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/neueda/awesome-neo4j",
+  "commit": "5d0900623269f17976f31e00fac2c92b4699e862",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "8eb63e2ce307ec74f54dbf072966107858e62d13"
+  }
+}

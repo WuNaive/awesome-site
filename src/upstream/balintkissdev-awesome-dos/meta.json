@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/balintkissdev/awesome-dos",
+  "commit": "4cdad6f20d5b71b2481eeb30fef00a582bc902de",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "logo.svg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "b683e2b4b91b0f4c78a2a36303ca84d7b1e2baae",
+    "logo.svg": "3635ac77276446677fa837c85366cd053a1cd7c5"
+  }
+}

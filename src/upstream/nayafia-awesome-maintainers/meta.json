@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/nayafia/awesome-maintainers",
+  "commit": "bb996d66445fc441175ab5ae84d471a246a7cfaf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "ec46d1aff19aaf64c1c74f5d3bb997b0801ae94c",
+    "CONTRIBUTING.md": "57dc24458774707fa9cc22a66b9ec0c321d6d5f9"
+  }
+}

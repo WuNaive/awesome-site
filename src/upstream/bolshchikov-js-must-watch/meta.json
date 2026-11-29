@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/bolshchikov/js-must-watch",
+  "commit": "480035c87b5342efb0656cdd87f5e6b48066cc6e",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "45feefd2eadcf7cf7b495f9f76309325ad374e44"
+  }
+}

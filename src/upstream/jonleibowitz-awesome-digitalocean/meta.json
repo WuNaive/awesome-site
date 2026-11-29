@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/jonleibowitz/awesome-digitalocean",
+  "commit": "0e9ae3b9b5ac78b5bd1561e7a022c36fe689745c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/DO_Logo.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "06bf25afb1ca3adf97ff8fb8a36c52320e5713d9",
+    "media/DO_Logo.png": "78198376d7767e9a660f32e6c0f4f9f3eab89edf"
+  }
+}

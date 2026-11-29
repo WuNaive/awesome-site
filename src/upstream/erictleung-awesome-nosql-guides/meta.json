@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/erictleung/awesome-nosql-guides",
+  "commit": "4f1503cd464435a8615d6906f7a390a711c69ded",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "4df5c74b3540d82a4ee74e8e611fce8dbebcbae2"
+  }
+}

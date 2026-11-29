@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/lyqht/awesome-supabase",
+  "commit": "3a79ee561590264254c375b14b83550747105859",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "0b03945da78e6255f303df943007b2ba314c4544",
+    "CONTRIBUTING.md": "7b4c500e54e0cd06aa603e9c4f9d504295a4638c"
+  }
+}

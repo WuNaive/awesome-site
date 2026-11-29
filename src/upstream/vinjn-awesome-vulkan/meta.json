@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/vinjn/awesome-vulkan",
+  "commit": "6b4fb31552e35432eaf0a737badda5e0cee64c5b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "ae8096fc92282bac005d2775c5f5f6246f08fea1"
+  }
+}

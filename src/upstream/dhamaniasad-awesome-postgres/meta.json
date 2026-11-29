@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/dhamaniasad/awesome-postgres",
+  "commit": "6d2c271b4d921dbf6d06b8cebf7e073a0f2aa8a1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "559d749f374ed4edc3971287fdc2eb57c3adc600",
+    "CONTRIBUTING.md": "096a0106092ebd4146d29d352f4e3cdf148d5d30"
+  }
+}

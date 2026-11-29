@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/yissachar/awesome-dart",
+  "commit": "116107d93b8bd5afe467728ee1f59f0b79e94d87",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "eb79ffd33de4de33d6bc6699d90dea66e46f008f",
+    "CONTRIBUTING.md": "b33804a595db24fd2f951d3cd3c389ac1423391a"
+  }
+}

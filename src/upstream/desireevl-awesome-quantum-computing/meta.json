@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/desireevl/awesome-quantum-computing",
+  "commit": "a6911a0393250e62a55ee09d11ca06e1764c357e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "LICENSE": "9bb3ef7e0470d9858b2588be12a1cf6268d5ba39",
+    "README.md": "a82e4edfebcaf9350e1d8648e1bb633c58992190",
+    "logo.png": "1c98c540ec16d58687ab1291032cf03f02bb82e4"
+  }
+}

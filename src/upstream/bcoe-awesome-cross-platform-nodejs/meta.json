@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/bcoe/awesome-cross-platform-nodejs",
+  "commit": "231a6aca87a5ed6884ed9bdd169e0ee20b6dc8fe",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "readme.md",
+    "CODE_OF_CONDUCT.md",
+    "contributing.md"
+  ],
+  "images": [
+    "logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "117cd8deb832af9af6811ca78f20b84e636c04ca",
+    "readme.md": "31d78b9d23879e6eef12e68c0a01cf62bbdf2167",
+    "CODE_OF_CONDUCT.md": "d638fb3cbc93d56768d671a0e7124d4595edb93a",
+    "contributing.md": "c6139615baa1b45be9f6e3a7376e3bff3c869edf",
+    "logo.svg": "4b832e70a9a95896beba4c048fccdb784db2bfdc"
+  }
+}

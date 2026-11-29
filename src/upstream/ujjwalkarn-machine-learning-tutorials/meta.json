@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials",
+  "commit": "fb7329248217ebcea5b79e17dd5275e001fd982f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "07c9532fde15f3d57b4e45443d9be6ff0f01545f"
+  }
+}

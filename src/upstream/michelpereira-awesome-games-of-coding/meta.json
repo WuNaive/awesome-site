@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/michelpereira/awesome-games-of-coding",
+  "commit": "9e409040c0a7fe0c951d38061ccf7261ab73607c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "7de9e46ea99579d58fffebd01965b1cbfaedceb3",
+    "contributing.md": "6ba13a32957259a9f8a4d93d14bd30c32ff13838"
+  }
+}

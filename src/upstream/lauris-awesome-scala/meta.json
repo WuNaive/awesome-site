@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/lauris/awesome-scala",
+  "commit": "9d66edf433d83df34ee40eea6520d0d308e11ff2",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Apache-2.0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "ad410e11302107da9aa47ce3d46bd5ad011c4c43",
+    "README.md": "896006896691a1e66f0fa9785779bec96a636e12"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/diegocard/awesome-html5",
+  "commit": "be41277e616e82dc6672b5ec358b10f3265b77f2",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "ad2791ddc1aa5943a03bb25544d80be61beecc14",
+    "README.md": "89871d369d464713679376a9f03a458bd843d047"
+  }
+}

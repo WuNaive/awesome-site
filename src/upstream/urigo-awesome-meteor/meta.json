@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Urigo/awesome-meteor",
+  "commit": "070dad0cb587e98ad40d252a9659d8bdcab68772",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "4035d5e5a4c5b84c0508742b23ca7b2965d67817",
+    "README.md": "067db07efd3be1b24753d418fe886864f3160722"
+  }
+}

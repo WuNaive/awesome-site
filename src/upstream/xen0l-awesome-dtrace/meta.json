@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/xen0l/awesome-dtrace",
+  "commit": "a987734e7ca5ddc247f6711f1e66aeeaca5a9899",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "38003bd3315dd12382f22c35d80a926c9129815a",
+    "README.md": "f38c982d099b25f185a55de623f4ff29bc7e00a9"
+  }
+}

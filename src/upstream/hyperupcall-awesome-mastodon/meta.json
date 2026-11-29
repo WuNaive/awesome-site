@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/hyperupcall/awesome-mastodon",
+  "commit": "abe8c18d5090f4cd8fd41ece94632c66ada43224",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/mastodon-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "a2a648957a7ec8b4cdc47523e7476195cd320e4d",
+    "assets/mastodon-logo.svg": "4b72b3ac8bfd21e792f6cd5f4a7ab39d3f56e461"
+  }
+}

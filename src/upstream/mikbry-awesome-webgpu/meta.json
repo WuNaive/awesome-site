@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/mikbry/awesome-webgpu",
+  "commit": "a51bb94d33dc26ac6753c9fb6db789cd008f36c0",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "93ebc975da48884d954f2a740ea5c1f031626ce9",
+    "contributing.md": "494aec727765b6c4d23988713be06f57f28a82a2"
+  }
+}

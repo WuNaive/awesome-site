@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/idematos/awesome-webassembly",
+  "commit": "ce650166fac2b6d3ae6f720415aa75009b075eb3",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "media/wasm-logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "e5a665274bd7be7ac0bb99670569d128d1983b82",
+    "media/wasm-logo.png": "f90377212a8ddf873051bab0e2966162d74ec34b"
+  }
+}

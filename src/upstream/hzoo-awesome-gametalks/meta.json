@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/hzoo/awesome-gametalks",
+  "commit": "733d0328293686894a2025a1d321778e7322b468",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "025cadc9a68393b42296c1a198b7b1a3c1003e9a",
+    "README.md": "4270593f0271ba1b5725bfdd90b76f02bb37c6f9",
+    "CONTRIBUTING.md": "eb53c875383a71420e0bb46447c64577193077e6"
+  }
+}

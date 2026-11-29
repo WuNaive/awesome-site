@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/jorgebucaran/awsm.fish",
+  "commit": "5796153ce93f2de1e0b346abd86a21954ab111cf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "cf834aa6a0e0b8c613296748ce8ff9e13e7793f4"
+  }
+}

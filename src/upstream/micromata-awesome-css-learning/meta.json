@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/micromata/awesome-css-learning",
+  "commit": "ef9b6c56b3f8dc6c878a80181385ff7ac79aa8cd",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.MD"
+  ],
+  "docs": [
+    "readme.md",
+    ".github/contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.MD": "6cfebc88c5ff7a918041ae6ee3bbd739fcb98579",
+    "readme.md": "ff49813f596a00192fd1055d486a726e5b185e7e",
+    ".github/contributing.md": "32b307cc4be0701933d79ec48a733ec08dcc60f7"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/secretGeek/awesomeCSV",
+  "commit": "adff7b0766abe06c9987cf4703b3918ce5bb9074",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md",
+    "code-of-conduct.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "28289e8791ef4399c5706334ff56262cd04e4292",
+    "README.md": "e613cfe1a89de3d879382f2aeb684a0279b5a777",
+    "code-of-conduct.md": "647934ec8c18deed606be32ec200299a7b700692",
+    "contributing.md": "08d4484e982eaef8a5b1f096396b4521238fed2b"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/Siddharth11/Colorful",
+  "commit": "3af5997a081170eae9f745c2203a41f9fef316d1",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "color-palette.gif"
+  ],
+  "files": {
+    "license": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+    "readme.md": "9406c5beeab8e1e9cd228846d4031900730e1508",
+    "color-palette.gif": "e3f6cba0a1373df2bd843c083b08f733bdff56ea",
+    "contributing.md": "388c5d581ffc5ef38278098fcb06e8cbcbb8b34f"
+  }
+}

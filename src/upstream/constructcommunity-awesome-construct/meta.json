@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ConstructCommunity/awesome-construct",
+  "commit": "1e52782f6766d328851556e70111d009a8ac8a15",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "85688f3f2fa973fa3bc323b6f069d557924c77b2"
+  }
+}

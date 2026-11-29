@@ -1,0 +1,26 @@
+{
+  "url": "https://github.com/tiimgreen/github-cheat-sheet",
+  "commit": "746af1b42356973f66627319bbaf4ac5157c5308",
+  "primary": "README.md",
+  "chinese": "README.zh-cn.md",
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "README.zh-cn.md",
+    "README.zh-tw.md",
+    "README.ko.md",
+    "README.ja.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3279a496f8beb75f70fe8c9bfc764194246f6923",
+    "README.md": "6b8c9aed4c80832d9b8ea59a6778b461c911f1e8",
+    "README.zh-cn.md": "9a28341b3ad18eb63a1c241f531c01b1390da5a8",
+    "README.zh-tw.md": "cfc43c29b6a1f22aaac3ebc474740dbe061d07ec",
+    "README.ko.md": "0116ba3e8282478fa5f2f2051dfb535ab66da230",
+    "README.ja.md": "050c8630ad51c7c8719bdac3e0984e3d72e6ee9e"
+  }
+}

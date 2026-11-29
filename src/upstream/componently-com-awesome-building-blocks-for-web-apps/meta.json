@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/componently-com/awesome-building-blocks-for-web-apps",
+  "commit": "bf85125d091a31ef46b9b78e71dff3900256bd9d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "1380195b2a0faab50372df71b984809523aec2fa"
+  }
+}

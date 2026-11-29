@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/notthetup/awesome-webaudio",
+  "commit": "12ac1ad452301fc20bb6747ea3fbfcfd74ff6bcc",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "d6d0da3a1a6b826e1b22f76b8f8139feb3fff493"
+  }
+}

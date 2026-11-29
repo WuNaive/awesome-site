@@ -1,0 +1,26 @@
+{
+  "url": "https://github.com/ildoc/awesome-italy-events",
+  "commit": "6a5ace4266532a2e20da5855c6639b2d24d21167",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md",
+    "archive/2019.md",
+    "archive/2020.md",
+    "2022.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+    "README.md": "eb0b825161be08fb195bbd7aa11a2e586408aa95",
+    "contributing.md": "8d3d34dfe76ff655396fa1690aabc0593a52e16b",
+    "archive/2019.md": "c0765d03ba69280b440eaec98b52fc2b0f38ebd3",
+    "archive/2020.md": "94d862044a34cd24d008ecc290a592ac556665f1",
+    "2022.md": "6cbd4bc579401040e4b19e105aea0a274740f9b8"
+  }
+}

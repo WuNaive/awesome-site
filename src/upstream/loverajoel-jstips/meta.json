@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/loverajoel/jstips",
+  "commit": "44a1df45df9635bef6d33eeae49fd181b5632205",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "GPL",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "30ace6a87310f143f38bc99a5b22a0f6ae231718",
+    "README.md": "799379b618c7bb7f0e15334b9a9ad215b5834249"
+  }
+}

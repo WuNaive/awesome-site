@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/sorrycc/awesome-javascript",
+  "commit": "c3547cb3b9bc15e46fbca233aa18931c2d80d3e9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "bada03e906208fff8dd34ef9bf5218842fcefdb0"
+  }
+}

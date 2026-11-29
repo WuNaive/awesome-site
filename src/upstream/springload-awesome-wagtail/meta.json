@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/springload/awesome-wagtail",
+  "commit": "f3d07748cb5df71b246615f19e0bfe7bd4bbea4f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "eb3049f452684aea7c2ec23d55a100f7e15bf421"
+  }
+}

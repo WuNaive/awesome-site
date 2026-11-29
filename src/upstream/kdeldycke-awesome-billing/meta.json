@@ -1,0 +1,27 @@
+{
+  "url": "https://github.com/kdeldycke/awesome-billing",
+  "commit": "d0d2dc8c20587baa95c1e2203da5e5ed427a1d53",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    ".github/contributing.md"
+  ],
+  "images": [
+    "assets/cloud-software-stack-billing.jpg",
+    "assets/awesome-billing-header.jpg",
+    "assets/whop-logo-light-background.svg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "5052c729be0493ee3810ba970616533ab376ba5a",
+    "assets/cloud-software-stack-billing.jpg": "70ca2679570831ed4d13a9bdecc5554c78bff382",
+    ".github/contributing.md": "569a2405110070e9744e592cc07fc1a5ef9504e9",
+    "assets/awesome-billing-header.jpg": "f1b36fdafc51d391c7da3e5873d7f92a3afacc07",
+    "assets/whop-logo-light-background.svg": "82461a2240512bdd354e26e76520e900e869922c"
+  }
+}

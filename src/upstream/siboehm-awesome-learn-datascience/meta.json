@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/siboehm/awesome-learn-datascience",
+  "commit": "d3ef677e72f39b96f7d176e6d71a218756d94cb9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "7aa5bf65ded7b2f6c71a8dbd70cec986f4312420",
+    "contributing.md": "0aa96dc46cfad2cd6e015680bb0b718442e36f5c"
+  }
+}

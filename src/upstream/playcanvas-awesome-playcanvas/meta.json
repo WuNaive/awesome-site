@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/playcanvas/awesome-playcanvas",
+  "commit": "53ec1db2de7fdbacd89a7fd6cdd643411154ecba",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "playcanvas-logo.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "7fa8406a88b63bcfe9ed62b8e415854a3552ed79",
+    "playcanvas-logo.png": "70a5560d98901fedbaffef34af6ac1d138aa4018"
+  }
+}

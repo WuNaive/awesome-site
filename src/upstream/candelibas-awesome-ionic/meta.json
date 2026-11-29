@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/candelibas/awesome-ionic",
+  "commit": "47ae25686ae95c4dbde7017d01517398076206bd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "1c64fd4de5e4038df7d1be8eacc71c63ca811951",
+    "CONTRIBUTING.md": "161312d0221f1294e503e7f6ad1489b74a277b04"
+  }
+}

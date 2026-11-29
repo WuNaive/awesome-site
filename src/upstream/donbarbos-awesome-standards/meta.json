@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/donBarbos/awesome-standards",
+  "commit": "67f5107d84bdaf3d4d1ee6a681f1097fb10a12b8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "images/scrn_step_2.jpg",
+    "images/scrn_step_3.jpg",
+    "images/scrn_step_4.jpg",
+    "images/scrn_step_5.jpg",
+    "images/scrn_step_6.jpg"
+  ],
+  "files": {
+    "LICENSE": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "6fdcdd0eebfc08645769b43ac640efdca97fbd83",
+    "CONTRIBUTING.md": "641277acc6de49655094843303deb9c52d1e3568",
+    "images/scrn_step_2.jpg": "eb1be94d126b2a6e56032207b3299424727fa737",
+    "images/scrn_step_3.jpg": "0dc567540dbc7be72fe7b5224861db384b8f7083",
+    "images/scrn_step_4.jpg": "6639224c78a8b30b527dcc6c5d7d7bd30c9cc3be",
+    "images/scrn_step_5.jpg": "98ccf5e2c12750823d372d38456b902ba85e89a6",
+    "images/scrn_step_6.jpg": "8c223d52d30e9d3e709f711d506b67fee56b141d"
+  }
+}

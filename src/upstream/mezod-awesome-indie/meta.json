@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mezod/awesome-indie",
+  "commit": "de8dab3f6668fab08a169d8904e3fca447c56f1d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "d9b4a9e28eb37731df90d44dc07d6b927c24bf30",
+    "README.md": "da026337f404d29cd1cc4a1dea3f941e518d864b"
+  }
+}

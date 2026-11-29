@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/automata/awesome-jamstack",
+  "commit": "7aa9241bf3d718c24d6bfd687070d14ce320b131",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/jamstack-full-logo.svg"
+  ],
+  "files": {
+    "README.md": "366afa891eb0fbfe11026efe31743f572df67bd1",
+    "contributing.md": "e29c8e594235478ebb5154e0ac988226040bceda",
+    "media/jamstack-full-logo.svg": "b469050aa7b3e3fb8b6ef88bee9c9d7dd4357f39"
+  }
+}

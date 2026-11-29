@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/deephacks/awesome-jvm",
+  "commit": "c202eed1aadd11c5cc88bf9968300e24b8f75577",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "readme.md": "220a66cb9a4e706b73bb447fbd17aacac90dd76b"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/aleixmorgadas/awesome-engineering-strategy",
+  "commit": "9bac5527a4199c5f94367dd440aa934acc4384cd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+    "README.md": "cce55c1fbe902f0776711342ce4c6260e04b0211"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/make-github-pseudonymous-again/awesome-qr-code",
+  "commit": "d04e5493dc6ac5060031779777e2490e6dcbe5fe",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "repo-link.svg"
+  ],
+  "files": {
+    "LICENSE": "63322d16a3270918015f96acb94b8ecf76f202ef",
+    "README.md": "9626075b7d7875be4c55d2ea2befc395c5821b70",
+    "repo-link.svg": "41be1e14d4c9bde1c6d67fb74bd2d6bd8532228f"
+  }
+}

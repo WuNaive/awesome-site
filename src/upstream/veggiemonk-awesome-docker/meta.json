@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/veggiemonk/awesome-docker",
+  "commit": "e7834b33fd062879b95a4dd2290df313716a1f0a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Apache-2.0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "f49a4e16e68b128803cc2dcea614603632b04eac",
+    "README.md": "c789e8dffdbde6a247044d604258502192bd08ce"
+  }
+}

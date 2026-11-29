@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mjhea0/awesome-flask",
+  "commit": "2dee78cedfc1a2bdac588143105068dcc2bdebd8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "d671da6be282e6046a5dd96fb8afba33e3b228fb"
+  }
+}

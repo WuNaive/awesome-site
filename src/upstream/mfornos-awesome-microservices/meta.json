@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mfornos/awesome-microservices",
+  "commit": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "cd473eee4a99bc36009c84ffb99d60e823199800"
+  }
+}

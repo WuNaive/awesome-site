@@ -1,0 +1,63 @@
+{
+  "url": "https://github.com/folkswhocode/awesome-diversity",
+  "commit": "505e459b656210f8e2eedf24ff21d3ea65e8bedc",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "FIGURES.md",
+    ".github/CONTRIBUTING.md",
+    "CONTRIBUTORS.md"
+  ],
+  "images": [
+    "images/figures/alan_turing.jpg",
+    "images/figures/audrey_tang.jpg",
+    "images/figures/christopher_strachey.jpg",
+    "images/figures/edith_windsor.jpg",
+    "images/figures/elizabeth_feinler.jpg",
+    "images/figures/frank_greene.jpg",
+    "images/figures/gerald_lawson.png",
+    "images/figures/grace_hopper.jpg",
+    "images/figures/guion_bluford.jpg",
+    "images/figures/hedy_lamarr.jpg",
+    "images/figures/hidden_figures.jpeg",
+    "images/figures/john_thompson.png",
+    "images/figures/jon_maddog_hall.jpg",
+    "images/figures/kimberly_bryant.jpg",
+    "images/figures/lester_lyles.jpg",
+    "images/figures/mark_dean.jpg",
+    "images/figures/mary_ann_horton.jpg",
+    "images/figures/peter_landin.png",
+    "images/figures/philip_emeagwali.jpg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "7e32d796b734ed9a88bd806ed616205ddc7f3f39",
+    "FIGURES.md": "af2a89f9af49f7b53fb5dec97bd96defde517a80",
+    ".github/CONTRIBUTING.md": "c2ac0e1bc1414a432554f20092108e898275ac7e",
+    "CONTRIBUTORS.md": "46869ca34ba02a3a43f5e3bbe6e85c74f4e5c694",
+    "images/figures/alan_turing.jpg": "6ef254faefb0ad2da59bb4bc50f9ae7a14b4c50d",
+    "images/figures/audrey_tang.jpg": "aa34e7da09692f4d1813924eaf0aaf9748de3611",
+    "images/figures/christopher_strachey.jpg": "52c1d2e1184b5f51636677a5b42ed6b409a5c053",
+    "images/figures/edith_windsor.jpg": "4543b179623bb77dc7312701e582b3cff3b5828b",
+    "images/figures/elizabeth_feinler.jpg": "c19d04cf91f12e7679f6d98ff496e4710fbccc8c",
+    "images/figures/frank_greene.jpg": "c3b78d5965a1dddc150e15c8be9da1a6a7468e49",
+    "images/figures/gerald_lawson.png": "c14a1a6f812546b1b18897f59c8893df864d47e7",
+    "images/figures/grace_hopper.jpg": "d6b22638c68103ca581cb0899ed9538cc6271bdb",
+    "images/figures/guion_bluford.jpg": "c992f8de1c18e40278f2b165b55c44ab2803f0bf",
+    "images/figures/hedy_lamarr.jpg": "7d0d60b0eb554bd107ec91ddec99b5c437f1a2c5",
+    "images/figures/hidden_figures.jpeg": "4de9940bdf48078a1ccfdd2b96e2cdbc0c6ed116",
+    "images/figures/john_thompson.png": "5cb876d053c8a8cbd7091927be4696ec594dd6d1",
+    "images/figures/jon_maddog_hall.jpg": "ab4766ce1759a555c147efc84a187edd25d2fa19",
+    "images/figures/kimberly_bryant.jpg": "7eb17058c2fe5ee69cd7ed503f71fa684ab0c982",
+    "images/figures/lester_lyles.jpg": "ec4a6272db6ebd0886edaedec91578a049ff24b1",
+    "images/figures/mark_dean.jpg": "6d78a5367aa71db5a9ba7cdb8027513c0b5f30a3",
+    "images/figures/mary_ann_horton.jpg": "69d7639cb057464ec8b8bafb2dbe790f26ff016a",
+    "images/figures/peter_landin.png": "5fe68a45caed98be8d3e9f0dac08730f6dbf4d4e",
+    "images/figures/philip_emeagwali.jpg": "9c051fe05775a2574418662531757c0f7accc521"
+  }
+}

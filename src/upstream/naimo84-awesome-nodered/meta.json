@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/naimo84/awesome-nodered",
+  "commit": "b3cc9962da3b212e0a4daa39b4f48ad0b4b4f2f4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "eecc2daf6e641af9f92300bc01c437ffebf253d7",
+    "contributing.md": "c2107814f9132bcd461019920b335db9509ebf9c"
+  }
+}

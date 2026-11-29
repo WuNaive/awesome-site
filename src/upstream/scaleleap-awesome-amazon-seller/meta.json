@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/ScaleLeap/awesome-amazon-seller",
+  "commit": "7f025db0e001e0ce5ed3a19b4503a3309ab18543",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "01c13844f93c06323e8296fc04228f04424c8005",
+    "contributing.md": "175e9ae4a1bbb642fc7792a30922428fb50517d5"
+  }
+}

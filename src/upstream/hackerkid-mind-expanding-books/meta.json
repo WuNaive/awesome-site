@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/hackerkid/Mind-Expanding-Books",
+  "commit": "2844c5ad5e1f4da8a637c74503763a2cb56f5550",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "2949d5039520d27ea958f005b39f4658ce00bc3c",
+    "CONTRIBUTING.md": "7e6df92c3d9051947255ef19885c5c3b7b4f8594"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/MobilityData/awesome-transit",
+  "commit": "a530d01e8611548b3093514bda339fb361726e47",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "2660d3e82bac083d68c1ad225a3dee718f7af4b5",
+    "README.md": "3cca447813e3b3a2a559689f2f6dcd2d24d5eed9"
+  }
+}

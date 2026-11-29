@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/uralbash/awesome-pyramid",
+  "commit": "b27d8b3ca5d8d5e0a0b9237da79e5fdbb262d542",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "41ab8cc52edaf935ada0df69bdcaca85bb7b7d1e"
+  }
+}

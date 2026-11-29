@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/coderabbitai/awesome-coderabbit",
+  "commit": "60b891c087d17372d95c6a1fe06e3e219cfd91c6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "configs/pre-mergechecks/README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "3793a23ad0ed97c7f067a7632f3dfefda54fbf8b",
+    "configs/pre-mergechecks/README.md": "42a612545f3fb521f7774f45e681acdea58db3e6"
+  }
+}

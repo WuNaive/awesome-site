@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/DanailMinchev/awesome-eosio",
+  "commit": "2daa91a1752f78a6addc63c3eccbff997cec96da",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "eos-logo.png"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "4434b8f2a4d004838deb5a3d9f2c8e272dde71c4",
+    "eos-logo.png": "7716ef074ea30e3dc22fef1115e83ea1d232afa7"
+  }
+}

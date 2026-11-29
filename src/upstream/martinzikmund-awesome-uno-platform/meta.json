@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/MartinZikmund/awesome-uno-platform",
+  "commit": "cf6e7d7250cddba2e9ef39c877adb507284a9ad9",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "a79de20845ecc62f654725c644c791e9871103ac",
+    "media/logo.png": "562ffe3cd60ab71551fe71486439d597b0324e40",
+    "contributing.md": "32bd9027446d8f3f76cad6ff21d402015fa2a54c"
+  }
+}

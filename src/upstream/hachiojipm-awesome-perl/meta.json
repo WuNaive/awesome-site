@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/hachiojipm/awesome-perl",
+  "commit": "34a3ed10e9c8918b6e62b96cff914f5d7396438d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2ea84de10e76e4e34552d279dbb29d4b27cf6c1a",
+    "README.md": "3b5dccdec45d7c1919878112ce80f26771d4f6b0",
+    "CONTRIBUTING.md": "5551427053a50c979dfd3a33b2a478f4671f4df6"
+  }
+}

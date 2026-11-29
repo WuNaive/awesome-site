@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/slevithan/awesome-regex",
+  "commit": "77599a167bfa1e2beea355065bff4d52fc7de64e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "media/awesome-regex-banner.svg"
+  ],
+  "files": {
+    "LICENSE": "d6148e0c0ab840eb15691b1d427004237ad1608b",
+    "README.md": "590592611ab4fad7fa6b01eae880438bad354d94",
+    "CONTRIBUTING.md": "3798f52ed91ba7fe95a8c53fcc20dc3827f906a1",
+    "media/awesome-regex-banner.svg": "d1b72ca18d343229e4f3500ce5826c59299cdac6"
+  }
+}

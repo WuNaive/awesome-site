@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/tobiasbueschel/awesome-pokemon",
+  "commit": "0b70b83c476f85696577b07c7083eb21f04d2dc8",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "readme.md": "4e46b2bfedbe81b64d7afb1ecea577dd31716cd7",
+    "logo.png": "06a4442677945db37c8cb3f8d05ac02b54e654c1"
+  }
+}

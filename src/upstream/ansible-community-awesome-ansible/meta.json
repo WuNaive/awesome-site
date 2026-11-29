@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/ansible-community/awesome-ansible",
+  "commit": "59f47de6cccf3b8c41be3b96bf01fbc25a8cd415",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "ansible_logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "89c816ba16582491a811fc54645bbd59ec1a4e12",
+    "ansible_logo.svg": "2f25933529c35064b2d70384773f0b36b3cb4ac4"
+  }
+}

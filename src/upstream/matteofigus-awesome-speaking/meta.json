@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/matteofigus/awesome-speaking",
+  "commit": "809240aaa28c2f536b52922d97c330f229ce0a84",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md",
+    "LICENSE.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "423bc78be9b1b91e85845b4b89a77d2e19321dc1",
+    "README.md": "93afeb909f411aa05153f105bf9a23cfcd95cfa2",
+    "contributing.md": "3950dfe5fb979b5fba1d416faa1cacc9afdc82be"
+  }
+}

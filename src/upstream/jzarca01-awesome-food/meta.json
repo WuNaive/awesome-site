@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/jzarca01/awesome-food",
+  "commit": "7793028a0cb3e55aabeaac4ef120a9dd015cb618",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome_food.png"
+  ],
+  "files": {
+    "readme.md": "4913a8be44bd3b7d33e050fb51b11117391c2d2b",
+    "awesome_food.png": "51f89aeffccfb018d93b291811effcb4e6e3295e",
+    "contributing.md": "494aec727765b6c4d23988713be06f57f28a82a2"
+  }
+}

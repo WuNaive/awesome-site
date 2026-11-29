@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sadcitizen/awesome-marionette",
+  "commit": "d70b479fa89652fcbdab8bba70dba1dcdc68aedf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Unlicense",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "a84c3956623012f5422a2c395fec0f32123d8910",
+    "README.md": "344fd5259765f1f92b0f28f483e4370beb4b999f"
+  }
+}

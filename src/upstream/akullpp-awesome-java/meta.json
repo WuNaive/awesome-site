@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/akullpp/awesome-java",
+  "commit": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "795087c264ddd3059b2ab3945a74d11930e7c10e",
+    "README.md": "7678928926ed2042f3634d252945326a1a14e132",
+    "CONTRIBUTING.md": "309b4c131783c79d39359d5a7b6af0333c7f7a6c"
+  }
+}

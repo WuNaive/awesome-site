@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/agamm/awesome-developer-first",
+  "commit": "99d83f6019aa04a47b5d7afc5e93c7a0cfd35bc6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "81901d37c3942e47506e20cdebbaf531615e43de",
+    "README.md": "6e6c922aec626c49e7df5e00f424bf763cb02ed3"
+  }
+}

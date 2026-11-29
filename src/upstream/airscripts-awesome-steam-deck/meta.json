@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/airscripts/awesome-steam-deck",
+  "commit": "cd9de69d184ebcd938f46cf0ea17a26042ce118d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/images/steam-deck-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "3cb434785d950da01de0734f2d1503f1d9a19b9a",
+    "assets/images/steam-deck-logo.svg": "29601018eb894ea6b126b9933713200b1d986d20"
+  }
+}

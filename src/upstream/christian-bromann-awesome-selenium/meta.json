@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/christian-bromann/awesome-selenium",
+  "commit": "91b2d41011916aed3a443a263affe6fa40940c96",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "d2033a901e16a45d682bfc6a802821ce122b7bde"
+  }
+}

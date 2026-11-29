@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/master-co/awesome-master-css",
+  "commit": "26a22357e70565f56dfbddf8b10b17576366f982",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "0f6750d69f5a98aa330ce606829350d21c39856a",
+    "contributing.md": "6e38439ab3f8ce7e794094548b73146ae15ff28a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/vert-x3/vertx-awesome",
+  "commit": "6978ef828da5cec96fad20e0f146b06ad35d45d9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Apache-2.0",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "vertx-favicon.svg",
+    "vertx-logo.svg"
+  ],
+  "files": {
+    "LICENSE.txt": "8dada3edaf50dbc082c9a125058f25def75e625a",
+    "README.md": "19c4c4de8f9340f2fd3b99c8301401af4d4b38df",
+    "CONTRIBUTING.md": "e7c938bed94c3cdf079dc6490369d332b09ed4c9",
+    "vertx-favicon.svg": "d7b69cecb436b2a1b6e31e710c0cfedd64a0a636",
+    "vertx-logo.svg": "cd1a6d7d5291347425bd6e12d90f658c25a246a9"
+  }
+}

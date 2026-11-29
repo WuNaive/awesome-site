@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/erwanlemerrer/awesome-audit-algorithms",
+  "commit": "38bafeaadfede7016b3a97ce21687647f48316a7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "resources/audit.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "518dc3ddd6d1bf281a66a7302384e26d0f9a8c25",
+    "resources/audit.png": "162c4d1731bdb09965752d368004a58107de9bb3"
+  }
+}

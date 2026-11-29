@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/30-seconds/30-seconds-of-code",
+  "commit": "bd756f8b2283a38560efe83cb30af38324d4e9e9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "LICENSE": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+    "README.md": "ee297cc3bdced7bb73ee3ee24bc90a4a2b4d1a5a",
+    "logo.png": "188589a775f9086e0970e64d0ee5b0f2534ef400"
+  }
+}

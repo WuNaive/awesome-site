@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/fffaraz/awesome-cpp",
+  "commit": "486cbf79e7ead4478bd1132c9fbaf40b4f0df350",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "5c34c8d99f0c3a39f05186a88367ba6c183ddefc",
+    "README.md": "1678b8da650c83d589871906cc65d8112ba14b00"
+  }
+}

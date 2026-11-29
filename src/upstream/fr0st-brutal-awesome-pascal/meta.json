@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Fr0sT-Brutal/awesome-pascal",
+  "commit": "9a5495fb7ace9942a32f83966ce5c8cdbb065939",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "12b9a708080a01f170af122bed4a579a3e61772d"
+  }
+}

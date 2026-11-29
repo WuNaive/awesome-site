@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/andrewda/awesome-frc",
+  "commit": "0b79f85d2146776563a1160357d485c50795057f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/first.svg"
+  ],
+  "files": {
+    "LICENSE": "1a16e05564d2aaa880bbe9e506a0a0226d8742cc",
+    "README.md": "2b8eb8cf43304aaeced726185c3b87a081a67876",
+    "media/first.svg": "7e21571a350d18076517ed361148ef13fd8ed5d4"
+  }
+}

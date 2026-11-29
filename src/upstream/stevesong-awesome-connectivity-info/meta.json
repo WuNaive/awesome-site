@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/stevesong/awesome-connectivity-info",
+  "commit": "6caaee1a5e97fc67040c2f0e74f14c8972175c8c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "images/awesome-connectivity-logo.svg"
+  ],
+  "files": {
+    "README.md": "5955b1cf06018a0cb569d4955aa020d19935be81",
+    "images/awesome-connectivity-logo.svg": "18951291e0f310a1c1f48a1b1320e4fabdfbbc61"
+  }
+}

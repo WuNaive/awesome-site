@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "reviewedBy": "ORBIS 编辑（M1 样例复核）",
+  "reviewedAt": "2026-11-27",
+  "records": [
+    {"detailPath": "/l/sindresorhus-awesome-nodejs/", "aliases": ["nodejs", "node"]},
+    {"detailPath": "/l/sorrycc-awesome-javascript/", "aliases": ["js"]},
+    {"detailPath": "/l/awesome-css-group-awesome-css/", "aliases": ["样式表", "层叠样式表"]},
+    {"detailPath": "/l/josephmisiti-awesome-machine-learning/", "aliases": ["机器学习", "ML"]},
+    {"detailPath": "/l/christoschristofidis-awesome-deep-learning/", "aliases": ["深度学习"]},
+    {"detailPath": "/l/academic-awesome-datascience/", "aliases": ["数据科学"]},
+    {"detailPath": "/l/ebookfoundation-free-programming-books/", "aliases": ["免费编程书", "编程书"]},
+    {"detailPath": "/l/veggiemonk-awesome-docker/", "aliases": ["容器"]},
+    {"detailPath": "/l/ramitsurana-awesome-kubernetes/", "aliases": ["K8s"]},
+    {"detailPath": "/l/bubuanabelas-awesome-markdown/", "aliases": ["md", "标记语言"]},
+    {"detailPath": "/l/brabadu-awesome-fonts/", "aliases": ["字体"]},
+    {"detailPath": "/l/numetriclabz-awesome-db/", "aliases": ["数据库"]},
+    {"detailPath": "/l/sbilly-awesome-security/", "aliases": ["安全", "网络安全"]},
+    {"detailPath": "/l/thejambo-awesome-testing/", "aliases": ["测试"]},
+    {"detailPath": "/l/arslanbilal-git-cheat-sheet/", "aliases": ["Git 速查表", "版本控制"]}
+  ]
+}

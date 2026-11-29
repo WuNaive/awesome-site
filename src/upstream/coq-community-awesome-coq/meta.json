@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/coq-community/awesome-coq",
+  "commit": "6520b5770bf5babc93f1dec730df3b6d34df0733",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "coq-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "e62f88256ec0a2a3a70bcf6d0efb024ac334fc0a",
+    "README.md": "f7da460e0f0a305e126fc814232252a8ea6a1708",
+    "coq-logo.svg": "68471a0a3f4bf7e583907c1e5661b0ef6c4c366b"
+  }
+}

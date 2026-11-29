@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/web-padawan/awesome-web-components",
+  "commit": "3b277bc3c189164814512620d12ad12ade68d4f5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "e95ac2e372ff7a1de9bc6e3a67b85caf384ba724"
+  }
+}

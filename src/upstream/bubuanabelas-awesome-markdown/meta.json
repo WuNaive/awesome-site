@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/BubuAnabelas/awesome-markdown",
+  "commit": "360c7d1930c1a59ec3bcdfbaa926a1fc80ffb07f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    ".github/contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "f0a1f4052e1e4996bdc1930620881a802148bf02",
+    "README.md": "1b68071c3872aeaec99c1cff24a4d64174840162",
+    ".github/contributing.md": "cd86909c3832a329ab5df5262ecd098a4ab99c8f"
+  }
+}

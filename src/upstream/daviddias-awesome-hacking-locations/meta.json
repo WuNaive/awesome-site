@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/daviddias/awesome-hacking-locations",
+  "commit": "3a95fef47c0574e4402149a6fc2a375eccb8b751",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "bb9cf402afdb3a249b394010e37539dc528d77ee",
+    "README.md": "c6622049054583e22166236e334ef3acac12bcfc"
+  }
+}

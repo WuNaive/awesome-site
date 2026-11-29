@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/LucasBassetti/awesome-less",
+  "commit": "ca13f688d5a8d115d8bbb52a6067b7054f5a3036",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "9cdfcfeb97adc450eed727723c2380f59b9e36a7"
+  }
+}

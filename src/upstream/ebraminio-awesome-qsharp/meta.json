@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/ebraminio/awesome-qsharp",
+  "commit": "10a6e8507761627704b5e77c24ec10e7eebc2b14",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Unlicense",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "cf1ab25da0349f84a3fdd40032f0ce99db813b8b",
+    "README.md": "cf1ba686744e04c0cedabac2527b5e2822e7db35",
+    "contributing.md": "88b6144d2cf2a17958b359d2fa046b3b0b1b3791"
+  }
+}

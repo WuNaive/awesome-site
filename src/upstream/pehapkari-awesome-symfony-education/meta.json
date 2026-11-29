@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/pehapkari/awesome-symfony-education",
+  "commit": "eead93f24629469cdf13488c094c999e8083e6bf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "d1fa1f99affb8794aaee3051074f81103c506e76"
+  }
+}

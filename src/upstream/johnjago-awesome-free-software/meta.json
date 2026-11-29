@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/johnjago/awesome-free-software",
+  "commit": "1c87f1ea3740ba6426b951ca685115a7cc7ed729",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "c9e3fe5b62cf4956480caf518e1a57ec8584d2e9",
+    "README.md": "989a3426a428783be7fca54dfbc894931c1d70ca"
+  }
+}

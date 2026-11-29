@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/kdeldycke/awesome-iam",
+  "commit": "cbf11ec4ee10bbd56c88833a4bc6523dc0a61abd",
+  "primary": "readme.md",
+  "chinese": "readme.zh.md",
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "readme.zh.md"
+  ],
+  "images": [
+    "assets/cloud-software-stack-iam.jpg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "11993be05a5d5a1b80c906eaead8fd430dd36a6e",
+    "readme.zh.md": "8373b559ca12da5db9ec65496e0738aa9577d1b6",
+    "assets/cloud-software-stack-iam.jpg": "e9c075c051f9c0f81d777cd4721eae800baf2ba8"
+  }
+}

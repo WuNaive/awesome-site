@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sobolevn/awesome-cryptography",
+  "commit": "c9f2dfce9657af1951e7fcfe5038dfb15950558a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "c75c87ec40f19e40464d28e7db34d70211e229a0",
+    "README.md": "c8793a63248286347cd3bd6c3d2720dd6877faeb"
+  }
+}

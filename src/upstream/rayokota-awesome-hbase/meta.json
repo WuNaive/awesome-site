@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/rayokota/awesome-hbase",
+  "commit": "4fe4167217f4c0f849c7f81252d15487ba1e2ee4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "48e62a2aa373eba39735b1d46e7802599a109abd"
+  }
+}

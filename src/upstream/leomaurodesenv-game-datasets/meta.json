@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/leomaurodesenv/game-datasets",
+  "commit": "9f54e41fc4ce11cde298d673f5c429533985256a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+    "README.md": "0eed50905f837dc11ff4e473b98cecb214a11f1f",
+    "CONTRIBUTING.md": "212ea7ce9a008eebb3acbb5807cf617dda2dda31"
+  }
+}

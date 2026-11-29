@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/unicodeveloper/awesome-nextjs",
+  "commit": "483a40d51d2e8b4daac81fb517ca29abf7ca33df",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "7573724e15d8456205c08a7daad286fe73194e4f",
+    "CONTRIBUTING.md": "02e3d885ff69c4adeaf84cacf6359b9db63416d0"
+  }
+}

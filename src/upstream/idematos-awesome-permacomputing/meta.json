@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/idematos/awesome-permacomputing",
+  "commit": "36d6d8daaa83adc8a499fa78357a4739d7fa764e",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "media/logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "aeffb48707e895f041204ca5a32591842e0d2101",
+    "media/logo.png": "2285dfd54832f6ea04b0b5bbf051df927d9a11d0"
+  }
+}

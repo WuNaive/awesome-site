@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/lvwzhen/tools",
+  "commit": "d287c5863c20b554ef7c1671ffe974a5908367f7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "548806e5721ab9238a6680808939673ff67e2bb4",
+    "README.md": "f221bbb0b37d0409ed2157d27300fda09e7a927b"
+  }
+}

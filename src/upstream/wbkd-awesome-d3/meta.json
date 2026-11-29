@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/wbkd/awesome-d3",
+  "commit": "7e2e86467e7d18805b123ec1fda9ad8d2799f108",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "44ab4299e4e3cb2e6bfd017dcdd8815861804b13",
+    "README.md": "a3c7cdaaf46a61afde7bc554e5b66b3a8f2fa18f"
+  }
+}

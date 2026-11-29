@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/awesome-spark/awesome-spark",
+  "commit": "829b48e14fd4b0b01167a651a4b5791ac9fac8ed",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "d87acbac0ef23205541288ea2f2cf0b3edc9dc64"
+  }
+}

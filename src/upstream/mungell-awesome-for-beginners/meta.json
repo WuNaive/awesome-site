@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/MunGell/awesome-for-beginners",
+  "commit": "f7305759152e612c4f77bc373b04f2a700669741",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "0e2208685121514856c482ca6fca344643860490",
+    "CONTRIBUTING.md": "827d9fd8ad774e6e95842765d088f4d0e10d9cbf"
+  }
+}

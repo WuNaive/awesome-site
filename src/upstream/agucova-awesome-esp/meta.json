@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/agucova/awesome-esp",
+  "commit": "d6f4c9ba5fc4cddb54103aadd5dc88ef4c3f39dc",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "code-of-conduct.md",
+    "contributing.md"
+  ],
+  "images": [
+    "img/esp8266.jpg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "5f3baf6ab92b011c2ffe765c1c64f9620994fe0d",
+    "img/esp8266.jpg": "5dd6851fb885b13357a7a0b3ecaacd1b16f2b525",
+    "code-of-conduct.md": "9a54fb650ba9c261f1d073046480a937d1881675",
+    "contributing.md": "cd8eea9ba441e5200400b529bb496f58d501f077"
+  }
+}

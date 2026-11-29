@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/HollyAdele/awesome-programming-for-kids",
+  "commit": "a780d074328255d0a28aca77c2407ba8129f557c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "3d2ceebf82a3063b0a80d2223e6cd6c118cfdfa6"
+  }
+}

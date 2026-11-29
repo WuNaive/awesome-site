@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/michaelbrusegard/awesome-wezterm",
+  "commit": "ea72a5ffc2055ce6b3e39ce556d12ad838e2c5b4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "efca38372d473257bffd41183cf6389a7656ac8d",
+    "CONTRIBUTING.md": "a086ed971658e33a3172a40327709361a45398d3"
+  }
+}

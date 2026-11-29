@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/j0hnm4r5/awesome-creative-technology",
+  "commit": "0e7b20ec32b01a8bec718dc3a907d213d6a475e9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.gif"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "e67135ed1fc6bbc924985b87b1c02b3942c9e2e6",
+    "logo.gif": "128be85186add8343cee3878add3b47f297f3af1"
+  }
+}

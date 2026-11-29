@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/vsouza/awesome-ios",
+  "commit": "630ca87d5f93373c8098d42c8dc780e79eb44d12",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "buy_me_a_coffee.png",
+    "header.png"
+  ],
+  "files": {
+    "LICENSE": "8ecfb21c45d9844bbf055bbe9fc6882dce2624a1",
+    "README.md": "863c1524e077290f4e385afe29e747b5e0088700",
+    "buy_me_a_coffee.png": "22c54b57301681a4f5d5d77628d7f32142e63eda",
+    "header.png": "e641ce53a49702dfdbcad3482024df6cb5ad396f"
+  }
+}

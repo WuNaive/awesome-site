@@ -1,0 +1,24 @@
+{
+  "url": "https://github.com/umbraco-community/awesome-umbraco",
+  "commit": "da417f18e2bd4f412c0453c769a435e6f3d9f08d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "UMBRACO-V9.md",
+    "UMBRACO-V8.md",
+    "UMBRACO-V7.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "8a44ad97fe2e00ad187cf1075471f003775c748a",
+    "README.md": "8a282f1895fa3264b451c3a6085e3f73f6f2a64b",
+    "UMBRACO-V9.md": "c4f5702da74c667a721b154de9579fbd2a7bd60d",
+    "UMBRACO-V8.md": "f6e22e319916a927ce03f9ea173023561ab9a13c",
+    "UMBRACO-V7.md": "ec1c001188d17f8c277ccada0af4035d814c0f03"
+  }
+}

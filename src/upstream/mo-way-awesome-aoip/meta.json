@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/Mo-way/awesome-aoip",
+  "commit": "21d635f48f3fa60e7750cc946eea9f58fecae832",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "awesome-but-inactive.md",
+    "contributing.md"
+  ],
+  "images": [
+    "resources/aes67-logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "2a1e30d5caa04df55c21c6595b4dbfd8d16f2e2e",
+    "resources/aes67-logo.png": "58156ee0ff92f9ec5adca54eb9db7463da80af1b",
+    "awesome-but-inactive.md": "95005c2c4561118fa39132e547de11eb75a2f0c8",
+    "contributing.md": "16f40ff4a03e9627f6ba3a839e4d1c1aabd8e902"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/vapor-community/awesome-vapor",
+  "commit": "d20ec5773e66768d87688257eab6d0620cf3663b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "img/vapor-3.png",
+    "img/vapor-4.png",
+    "img/vapor-logo.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "15f6d379d4643294c6618489119a7d2d0eb317c6",
+    "img/vapor-3.png": "e9b3ad2ad63eb804894d2190a75d439290ffe602",
+    "img/vapor-4.png": "f3ac659cd4dfb92c5b9efff8aa5c0f71066368da",
+    "img/vapor-logo.png": "f087197222b4305207a770bc45a00263aa1f7f4c"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/joewdavies/awesome-frontend-gis",
+  "commit": "c8aa25920a42b9d51caf6cd8585e2bb458de5e0b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "images/awesome-fronted-gis-banner.png"
+  ],
+  "files": {
+    "license": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "175f7fa3cf8504c7749cf4a5eb4c5c2f1af1d201",
+    "images/awesome-fronted-gis-banner.png": "c0a19d0e3d81f19fd486159768948a1c4155fcd0",
+    "CONTRIBUTING.md": "c847de70953ada7d84b6387cb77eeac1180a2a85"
+  }
+}

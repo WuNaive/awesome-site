@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/aorumbayev/awesome-algorand",
+  "commit": "cfe2e364b80e466defbb7e066f63e7c9a9ca6717",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "c967f9c4975faaf8c857c4a2ec5afd4a6118edbd",
+    "README.md": "24b6d6753ed23cb78b8a4b89bfc37e44a8422e1a"
+  }
+}

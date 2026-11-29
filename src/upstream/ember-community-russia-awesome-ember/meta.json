@@ -1,0 +1,27 @@
+{
+  "url": "https://github.com/ember-community-russia/awesome-ember",
+  "commit": "6f7743a5868b3cb619caea7566d93b83f6f0e2bc",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "ember-myths.md",
+    "ember-questions.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/ember-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "1ed2b1d25e2eccfe4211d9380d8b1e947a6821af",
+    "README.md": "ea5986f91ace6ecf0b35f99db8e0ad6496403753",
+    "ember-myths.md": "bc6096adec13e6e1276db8edbeb57a13c9ce2a24",
+    "ember-questions.md": "7511c99c507f1a95efc49a89826c4f3130b2594b",
+    "contributing.md": "42069bd3f575f25efb78760ad35d3a08508b867e",
+    "media/ember-logo.svg": "b3c2a0f0bc0d74441fa744ec31c94c6c684e278d"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/homematic-community/awesome-homematic",
+  "commit": "da0f251737d0944253b36a7a910630e5fa6e1aa5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "f970151b0c77cb0e3c2de1142a9dbf62b8ff5ba3",
+    "contributing.md": "c60fc60b09ac70628aee94f6781be680f91f6c90"
+  }
+}

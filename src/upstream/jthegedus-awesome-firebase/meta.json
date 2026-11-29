@@ -1,0 +1,27 @@
+{
+  "url": "https://github.com/jthegedus/awesome-firebase",
+  "commit": "5055b341119af42077ee6e9064b136a04fdd79b0",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "readme-ko.md",
+    "readme-ru.md",
+    "contributing.md"
+  ],
+  "images": [
+    "images/firebase-services.gif"
+  ],
+  "files": {
+    "license": "61a6eeab23f294344f7d8fb44fcbd04cb3cc7848",
+    "readme.md": "060c286177192123273c625a8efe588efe99e4f2",
+    "images/firebase-services.gif": "62332407a117d679349bd72d7af73b6f7fe83bc1",
+    "readme-ko.md": "2de90007e6def6d8a1a2f77d840c1be0e1e4a287",
+    "readme-ru.md": "8c50dbf5aacf61922ca5b5d16d3b2ee35843990c",
+    "contributing.md": "acf16b19263ae3e8329c26d3c64a32a18c03a563"
+  }
+}

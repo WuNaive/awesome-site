@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/nikgraf/awesome-draft-js",
+  "commit": "f1262ec2efacbdb4ca3da3a7d386b55e4911572f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "d79db090770243803d25b048d600888f84c1068b"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/scholtzm/awesome-steam",
+  "commit": "c547a86a489f619ba0e1d024c6fa1ff0dd753cea",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "c947cd78a56ed9a7c8147d4845553c9dde7e0006",
+    "CONTRIBUTING.md": "d546d9417566f44f983f052cc23db1ced81e51b5"
+  }
+}

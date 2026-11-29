@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/angrykoala/awesome-esolangs",
+  "commit": "0d132fa127d67f00be4267cae3eec40f87a142d1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo_piet.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "e5baf658c7868e8e3ab5e53c927f09025be2788f",
+    "logo_piet.png": "1b6a69c1097a43627772007673055b107bd64313"
+  }
+}

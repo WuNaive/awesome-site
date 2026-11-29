@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/academic/awesome-datascience",
+  "commit": "f16a1b0f052adbb916bf2b36d9e587073800db59",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/head.jpg"
+  ],
+  "files": {
+    "LICENSE": "1dadb90ebadc43870639fce01ae0f87c71ba55a6",
+    "README.md": "bd041b5b281800776774c79a2c1c25d83b499830",
+    "assets/head.jpg": "1ce15ae44fe508ee4a1c8307fa659e7ca60d03c9",
+    "CONTRIBUTING.md": "3e00b43fe49af5768ca2b4f2b4ed035d713d3218"
+  }
+}

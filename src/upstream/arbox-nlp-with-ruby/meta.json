@@ -1,0 +1,29 @@
+{
+  "url": "https://github.com/arbox/nlp-with-ruby",
+  "commit": "44db8a3e4c74c2a6fdcc6bef6bd14ed021b7bd24",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "motivation.md",
+    "FAQ.md",
+    "tutorials/tokenizer.md"
+  ],
+  "images": [
+    "header.png",
+    "ruby.jpg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "2a467db74bf54ff6821f061ff79830109e8fa165",
+    "header.png": "7b391509c0cf65cecff36e76bc61c5e0850a4db7",
+    "ruby.jpg": "2608e03b256642216adfc478c37b8978dbe74be7",
+    "motivation.md": "144559918927a584f8f455714b091ae0817ca287",
+    "FAQ.md": "6fff786aecde9935df8fbf3e489ab33b88533402",
+    "tutorials/tokenizer.md": "1a657f3394677be3ae77331e003f7608c9eb7ac9"
+  }
+}

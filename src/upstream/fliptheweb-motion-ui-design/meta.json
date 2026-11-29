@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/fliptheweb/motion-ui-design",
+  "commit": "63cf4e93d0407d54b7f965b2de87c6e01449812c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "aa48b1d7ff12e720864d046ed65ac14d32194db3",
+    "contributing.md": "21fda6d342355bc0674a9a4445af722c90837fce"
+  }
+}

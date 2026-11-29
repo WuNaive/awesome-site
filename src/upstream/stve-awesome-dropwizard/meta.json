@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/stve/awesome-dropwizard",
+  "commit": "03f1f2f1cf3539f11be6d7fa439d8d61c2c62181",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "24e948e4739d5b6d726b6274fb43d9f4cd22973e",
+    "CONTRIBUTING.md": "cc508a6cef1d3bc95ea85c5a0f79f60b7829e7ab"
+  }
+}

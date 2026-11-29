@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/csabapalfi/awesome-pagespeed-metrics",
+  "commit": "c0286dcea3ac8aa436b70a14314ba10fd6328579",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.txt": "0c2568c4abef4688ec44182f1ad6b762b687fed8",
+    "README.md": "03241c5b2f8ccfb7283ec719ec44c78f95166964"
+  }
+}

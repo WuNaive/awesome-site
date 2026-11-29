@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/timofurrer/awesome-asyncio",
+  "commit": "f2564685e4c8a89a18f53246ea3ec0d2f0441a92",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "81901d37c3942e47506e20cdebbaf531615e43de",
+    "README.md": "0985bf54cfedb39dd25a7183534dade9730f684e"
+  }
+}

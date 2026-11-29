@@ -1,0 +1,29 @@
+{
+  "url": "https://github.com/hlaueriksson/awesome-powertoys-run-plugins",
+  "commit": "d8108fdfad591844cc30dd56bcbe0a47d023148f",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "checklist.md",
+    "contributing.md"
+  ],
+  "images": [
+    "launcher-dark.png",
+    "launcher-light.png",
+    "powertoys-logo.png"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "a28bdf8997c4d8b1685196a617bb9f807d46048a",
+    "launcher-dark.png": "0218021a4ce8f2f24b5e903ac4fe3cb13ecc2c27",
+    "launcher-light.png": "c73c34ebe5903ed383c2de02e31cc6f8fce77829",
+    "powertoys-logo.png": "27add7ac208a18ad1ed5dd8fb85cd35621061072",
+    "checklist.md": "1c33482a45e595a7fcac6feba7488b32f63a6d43",
+    "contributing.md": "12efd000ca09f3a1b44b88f60c84a8a7c5e04b91"
+  }
+}

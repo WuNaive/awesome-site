@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/pest-parser/awesome-pest",
+  "commit": "eae74f52bc40d120c974590e33aa9fe61e7f7185",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md",
+    "debugger.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "9ab28a0b42224629dba01af87b9333bb5ac63b2d",
+    "readme.md": "8fbe2995f834c9e78d65050def7c960e8ab59993",
+    "contributing.md": "e6e512e796e8edbcaf1515c457a726ee0926d68d",
+    "debugger.md": "e133e5ab631fae01e5e79ba603988bccdda7353c"
+  }
+}

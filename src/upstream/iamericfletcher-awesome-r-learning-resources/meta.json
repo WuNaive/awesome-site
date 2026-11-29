@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/iamericfletcher/awesome-r-learning-resources",
+  "commit": "3fe42c03152c9ea766df99e45c1f3e658e7b2941",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "4eda45755ac83911aa5c83dc229c109104e9257b"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/umutphp/awesome-cli",
+  "commit": "fb83c2f82052482b6ef3cd837b24f49a1566ae04",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/images/awesome-cli-banner.png",
+    "assets/images/awesome-cli.gif"
+  ],
+  "files": {
+    "LICENSE": "86a2a7bbb4595df2eedc476cd8bb41d7d6ad78f7",
+    "README.md": "4673e460e16137ba9f2ba60a904ca12fe0be89ad",
+    "assets/images/awesome-cli-banner.png": "bfeca915298742f6c77f242556289b7d27558db3",
+    "assets/images/awesome-cli.gif": "077a0218f52a194bbf91870a5f49aeb6fa23585b",
+    "CONTRIBUTING.md": "cce5f9979125bca3de76e2cfff5ca895b1cb7c14"
+  }
+}

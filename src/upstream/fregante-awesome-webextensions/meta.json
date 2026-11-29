@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/fregante/Awesome-WebExtensions",
+  "commit": "d3d4c33440212f8fe5264de42560e0e5248f653c",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "9ac6475ef1fefe136b014488ca60bbe9296f3285"
+  }
+}

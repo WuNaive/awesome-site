@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/cjbarber/ToolsOfTheTrade",
+  "commit": "380c918165377baae84cdd0dedf5eed826d11dbe",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "4aee8d7c646e5cde028ef6266e69be404e78568d",
+    "readme.md": "9bc5944e60411d5abb6aafd7511800a208445246"
+  }
+}

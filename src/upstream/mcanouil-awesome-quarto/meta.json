@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/mcanouil/awesome-quarto",
+  "commit": "80711569f4bd6e792d59ef96ab1f65d12953c88b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    ".github/CONTRIBUTING.md"
+  ],
+  "images": [
+    "media/media.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "4a61eabc425ca01ccc82434c2478e4f26c552890",
+    "media/media.png": "9b35bba1987ec12af550ea1a1c671ba3d873e208",
+    ".github/CONTRIBUTING.md": "3daa4f36eee207dd5aea6a672d447f80db2cefd5"
+  }
+}

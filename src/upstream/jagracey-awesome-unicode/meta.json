@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/jagracey/Awesome-Unicode",
+  "commit": "e219c3f2de42804eae17107149fa5a025b02bc23",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "GLOSSARY.md",
+    "CODE-OF-CONDUCT.md"
+  ],
+  "images": [
+    "resources/banner.jpg",
+    "resources/family; man, man, girl, boy - fallback - ZWJ.jpg",
+    "resources/family; man, man, girl, boy.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "bed608e8c39b95471f1b287dbf6511c4233e1e32",
+    "CONTRIBUTING.md": "4d767b3bc7a0b39542ae9f95243dc1b825f27314",
+    "GLOSSARY.md": "1b42ab0640e54d3097e01bd7e586ea32210b5379",
+    "CODE-OF-CONDUCT.md": "c6cfbb34964e54e05b8a3e58f819357a34290acb",
+    "resources/banner.jpg": "5abfa26f707e6107fa933d2c545ee1e96f1bf14c",
+    "resources/family; man, man, girl, boy - fallback - ZWJ.jpg": "1d4fea52a79c35c0924828cb7140fedf72cc44a5",
+    "resources/family; man, man, girl, boy.png": "b251fda2bc8ae6d226bc1030d6b0d18648526c26"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/writing-resources/awesome-scientific-writing",
+  "commit": "f4a041f9b029662debe237ba1098fe793070ccfe",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "320850cb2f7adf95d63af95dc9d53c0fc83a55f5",
+    "CONTRIBUTING.md": "22a7fea591ed0099e0516354b38b8a5287bdcda1"
+  }
+}

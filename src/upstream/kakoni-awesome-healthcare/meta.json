@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/kakoni/awesome-healthcare",
+  "commit": "e139239c1a8fe14f4b0d2a3d39599a834b8f0ee0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "f97720c415aeb699fb937a07193cd760dd6a09d0"
+  }
+}

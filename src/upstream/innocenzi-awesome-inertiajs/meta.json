@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/innocenzi/awesome-inertiajs",
+  "commit": "533c44887881c6242b4a8b40c009a86af9f61674",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    ".github/CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "3b4d085c6087308fd88bdceed5df3159a908f65d",
+    ".github/CONTRIBUTING.md": "8fe4dfb41ef7f86976d19d7cc30e16139cd820c6",
+    "assets/logo.svg": "6646abbc78f0dd9ae9654b9a48e9f70cc600f1a8"
+  }
+}

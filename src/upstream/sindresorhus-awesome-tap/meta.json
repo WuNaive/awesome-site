@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sindresorhus/awesome-tap",
+  "commit": "d48d8763bee4c908f6529a4e4b9abc9915be098e",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "5d5ba058b8994af81288aa509be3fc0024add0e0"
+  }
+}

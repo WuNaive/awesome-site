@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/YuzheSHI/awesome-agi-cocosci",
+  "commit": "0ff4ed6ef214e4151669e5187cc7d9873219f974",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "Contributing.md"
+  ],
+  "images": [
+    "assets/abd_map.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "c6c5e0ec3c74c16600e9247d7e5fca14440894c7",
+    "assets/abd_map.png": "61b03f825257e3c88370ee1a4a5345dd9a0a92b9",
+    "Contributing.md": "eda4f676172fc5094a45c67192130719c8365bda"
+  }
+}

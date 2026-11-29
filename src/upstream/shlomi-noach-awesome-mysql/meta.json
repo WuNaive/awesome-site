@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/shlomi-noach/awesome-mysql",
+  "commit": "52a3023a65fe926795d04fa212bc0c479e7efd58",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "5575363484e73fc9ba7c1e00ea6a593fdcefa47a",
+    "README.md": "11c1681a377c98b4487b1cd1b1129dd3fd777b78"
+  }
+}

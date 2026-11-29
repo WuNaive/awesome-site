@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/mbiesiad/awesome-translations",
+  "commit": "d8b64f20b4ffcea851e82f261a51f7164ad1a545",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "CODE-OF-CONDUCT.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "90a562059401c518273a97228be5f799addb5b85",
+    "CONTRIBUTING.md": "83f15738f54574e8bd80bba96b9e71279fdddf98",
+    "CODE-OF-CONDUCT.md": "bafe3f5b10f4ea126daac2ccc61ba8afa3268093"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/phillipadsmith/awesome-github",
+  "commit": "5c1e4512c3ea30d4e66d784abb4c3b5925244ec5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "b79e776e35dedd1c9ef27d2fb902df52f7efb740",
+    "CONTRIBUTING.md": "893fa62173700923561a0df9500d7770d19c54c6"
+  }
+}

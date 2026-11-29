@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/uraimo/awesome-software-patreons",
+  "commit": "2b5bfceb227f24aa4ade6f407225430c0d01131e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "5c2bcf5923d51890427dce826c39845167eb13bf",
+    "README.md": "0e982c6326b0f0e1efe1437e3fa82aba9d6af59f"
+  }
+}

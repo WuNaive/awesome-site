@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/KimberlyMunoz/empathy-in-engineering",
+  "commit": "d1e97c31877c46143814e18f4e7f7cdfdf6d8b13",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "d5b5ed5d38b95cca8be55573067a268487ac4239"
+  }
+}

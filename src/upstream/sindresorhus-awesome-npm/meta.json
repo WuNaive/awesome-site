@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/sindresorhus/awesome-npm",
+  "commit": "f758b3a7b3e5ff99707b803da4f1396515061dec",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "497964a13119c80967ba63cc674f0b797606e7e3",
+    "contributing.md": "3993b9bc69f97f2000ccf80f386f92d327151e6c"
+  }
+}

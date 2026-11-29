@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/sachin1092/awesome-material",
+  "commit": "18c61269b26c284e16b714b73cee2b4cd325a337",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "55de4593de93cf57194ab92b66f81d9d8cedd038",
+    "README.md": "a33339ba62ff96693ec1188c5674779e998e3860",
+    "contributing.md": "55f4d72d4611717c0913bf254fa9ed2b72ea9023"
+  }
+}

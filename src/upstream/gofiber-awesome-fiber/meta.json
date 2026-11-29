@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/gofiber/awesome-fiber",
+  "commit": "970edc2c1deeeebe9ceb052f81373d53a4785e4c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "5188bb8b925f0f1b01f8849d0a1f543166b6693f",
+    "README.md": "19af35684c7466b5991ab73993b8e5348729eb96"
+  }
+}

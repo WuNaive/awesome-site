@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/afonsopacifer/awesome-flexbox",
+  "commit": "e734f8d85a3999a324abe48776b699964989b359",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "license.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "awesome-flexbox.jpg"
+  ],
+  "files": {
+    "license.md": "8b28d0d82da6cbff352931bfebbb1e195bc48eb8",
+    "README.md": "552fc8e493f1e579de5ba3295c22b9afba48e0ac",
+    "awesome-flexbox.jpg": "6f4a6093d2022bdd5526cd8178bef62fae7367cc"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/pajaydev/awesome-web-performance-budget",
+  "commit": "f72a71415bddf73465c178d32e280b8c257f2dc4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "03d71a89373489524b7b1c0fa9e93c685f3d12ec",
+    "CONTRIBUTING.md": "cd8cf68b28e0d44f69d2f61c6026aeaef9b92fc3"
+  }
+}

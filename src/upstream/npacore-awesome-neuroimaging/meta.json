@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/NPACore/awesome-neuroimaging",
+  "commit": "a64d509803fedd0b746748010a9fce67d43355b7",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "9ab28a0b42224629dba01af87b9333bb5ac63b2d",
+    "readme.md": "83d3a75f97f5fe3a0d8f7e6456a453b22873a13b"
+  }
+}

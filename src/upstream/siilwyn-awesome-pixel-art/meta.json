@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Siilwyn/awesome-pixel-art",
+  "commit": "720818e85240dea3c42c98fcde530ffcb3fb3a25",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license.md"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "4b644a785ca7a70097e7fef239c26d6262c65832"
+  }
+}

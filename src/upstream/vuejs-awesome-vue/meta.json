@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/vuejs/awesome-vue",
+  "commit": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/logo.svg"
+  ],
+  "files": {
+    "LICENSE": "c8f38b0d606769beaf6f6f8494e90d7c56ffdde5",
+    "README.md": "e9894456b285e655879e94bf2698892bfde4def6",
+    "assets/logo.svg": "3e779f722522c95bd9c953cc382d2b511384a6e9"
+  }
+}

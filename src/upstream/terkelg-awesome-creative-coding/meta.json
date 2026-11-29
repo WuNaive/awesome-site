@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/terkelg/awesome-creative-coding",
+  "commit": "9643124b4a883e20dfb1b79df69505418728dbeb",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "cover.png"
+  ],
+  "files": {
+    "readme.md": "31bbe349632f7e59e5b6324e53236f69d4e9b2ee",
+    "contributing.md": "e8aeca87ef13803ef7f864cf2f02b53ccfc295e6",
+    "cover.png": "d872c7b9f9a8b5c3db2de80dc93398b2fbfb72cd"
+  }
+}

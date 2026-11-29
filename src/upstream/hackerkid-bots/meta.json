@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/hackerkid/bots",
+  "commit": "daae684caaf43ce2c849d0c452710c0075ead4d0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "bots3d.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "5abdc2a2b9183cbd3aed0b79c1a1b46fdf7f1807",
+    "bots3d.png": "9ddeb8df910ddea65c1c2e82af62719a0ab26104"
+  }
+}

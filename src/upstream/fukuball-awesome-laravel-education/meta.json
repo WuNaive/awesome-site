@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/fukuball/Awesome-Laravel-Education",
+  "commit": "9b28df837ef1d72533a3c2e7aad0e8b40bfa907b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "laravel-logo-white.png"
+  ],
+  "files": {
+    "LICENSE": "f0ca3b9ac156a6d2d6eafdd1ec0a7c6d2ab4fdd8",
+    "README.md": "1b5a0d8c49dfbbd384eb8e978b6eb90d6b04ebe6",
+    "laravel-logo-white.png": "bddd2765600d24a7aa1cc427fd7a0c195a0e3bab"
+  }
+}

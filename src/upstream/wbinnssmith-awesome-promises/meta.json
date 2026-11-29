@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/wbinnssmith/awesome-promises",
+  "commit": "d86b8c7612dde9b58ea80e07bd5d28c04e840338",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "13557ad1099a28291fe8fbb014c91efee2d47abc"
+  }
+}

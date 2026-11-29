@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/yrgo/awesome-educational-games",
+  "commit": "f1fbeec1c89d37ecc2492f19c0f639cbb8ff5404",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "057a59c022e7f63aa428bc17943d4bdb5d5212a5",
+    "README.md": "71e3304ed4c0dec877f2aff7682c77c2925dea66"
+  }
+}

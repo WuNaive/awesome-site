@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/MystenLabs/awesome-move",
+  "commit": "f7caa001474bfa8ba9a43b1eadc53395febc7ea5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+    "README.md": "6bb41f17710c8c05fff1b73d6d2ee7182165e09c",
+    "CONTRIBUTING.md": "b7349cb81bb1f55b006fa2f866c284d25154a53a"
+  }
+}

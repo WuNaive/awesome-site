@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/simskij/awesome-software-architecture",
+  "commit": "12a81aca2790ccd23ac41f964c58380892a659a6",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license.md"
+  ],
+  "docs": [
+    "readme.md",
+    "code_of_conduct.md",
+    "contributing.md"
+  ],
+  "images": [
+    "banner.png"
+  ],
+  "files": {
+    "license.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "12cf94c418bbfa3ff4e340958b49a80757ad02cd",
+    "banner.png": "f7625d630d51b646598eb2eb59ae615baadc1322",
+    "code_of_conduct.md": "4cffe97e1fae517173a76f7ea6a5e3af2d52ce46",
+    "contributing.md": "a476d1e1fd2b2bae4dca017e576f5cd412f572ea"
+  }
+}

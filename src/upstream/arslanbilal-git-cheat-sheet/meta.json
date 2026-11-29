@@ -1,0 +1,47 @@
+{
+  "url": "https://github.com/arslanbilal/git-cheat-sheet",
+  "commit": "d26c2fe3051fc583c25506c0b9d8ddc8dc3c4211",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "other-sheets/git-cheat-sheet-ar.md",
+    "other-sheets/git-cheat-sheet-bn.md",
+    "other-sheets/git-cheat-sheet-pt_BR.md",
+    "other-sheets/git-cheat-sheet-zh.md",
+    "other-sheets/git-cheat-sheet-de.md",
+    "other-sheets/git-cheat-sheet-el.md",
+    "other-sheets/git-cheat-sheet-hi.md",
+    "other-sheets/git-cheat-sheet-ko.md",
+    "other-sheets/git-cheat-sheet-pl.md",
+    "other-sheets/git-cheat-sheet-es.md",
+    "other-sheets/git-cheat-sheet-tr.md"
+  ],
+  "images": [
+    "Img/git-flow-commands-without-flow.png",
+    "Img/git-flow-commands.png",
+    "Img/git-logo.png"
+  ],
+  "files": {
+    "LICENSE": "4dc2a8ded30bf065528681a7d3d5490e8e62a423",
+    "README.md": "9a9bd9a8e5873c20a0671440aeea43908b08ffbd",
+    "Img/git-flow-commands-without-flow.png": "c413f20218f281384edddb81a5092f8bbac5c3d3",
+    "Img/git-flow-commands.png": "ab41d2fe115cd7f86eb5089e50e39fd7b861b2b5",
+    "Img/git-logo.png": "417a0f0d58c7fd4c3b732f28d966626877a97e0e",
+    "other-sheets/git-cheat-sheet-ar.md": "1d0b2b48700f8b9369d256b14014e0069fe129e4",
+    "other-sheets/git-cheat-sheet-bn.md": "a6100ca14f461056042ce9ea8a2e6effe585688f",
+    "other-sheets/git-cheat-sheet-pt_BR.md": "b6959be7009ee7865a30ba1a18f7f99998cedb0f",
+    "other-sheets/git-cheat-sheet-zh.md": "48659b9b70508a122d85bae06026d94014de65d0",
+    "other-sheets/git-cheat-sheet-de.md": "5a3c34f7226e1b4eddc3a0996956fd75ae92f427",
+    "other-sheets/git-cheat-sheet-el.md": "a0caa68d4d32701ff46a742d1d58e7dafade4e61",
+    "other-sheets/git-cheat-sheet-hi.md": "969abc3396139560baec68ecf7d434699e26cc58",
+    "other-sheets/git-cheat-sheet-ko.md": "568e561ddfb3dcb0825e936138f5ad18e1dd00ab",
+    "other-sheets/git-cheat-sheet-pl.md": "70843bb0ec5c5ed6d167d6a3e9d0acde43d9a0ef",
+    "other-sheets/git-cheat-sheet-es.md": "288e7595de596d4ce384e081e3165b4cff98ea3b",
+    "other-sheets/git-cheat-sheet-tr.md": "da2386eec5106a5828b5d46f3f6c2c40e144e5b7"
+  }
+}

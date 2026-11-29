@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/xavidop/awesome-firebase-genkit",
+  "commit": "9cca4bdd92430020af0d0dc08e8a629112abb53a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/genkit-logo.png"
+  ],
+  "files": {
+    "LICENSE": "61a6eeab23f294344f7d8fb44fcbd04cb3cc7848",
+    "README.md": "0b01969def647907ea4a94234bf3bddb5885c475",
+    "assets/genkit-logo.png": "33d1937cf812d7b41c40837ab15430ba206e7237",
+    "CODE_OF_CONDUCT.md": "d8e2efa4112f63ac9ae6ed1d8f090bd80b4ddcb6",
+    "CONTRIBUTING.md": "2e9e1dca65c936ecf9079e65ffde40cd1a064010"
+  }
+}

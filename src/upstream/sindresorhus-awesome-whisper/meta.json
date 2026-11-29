@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/sindresorhus/awesome-whisper",
+  "commit": "eaf6ad32566f664680695c0b3a450789426ebedd",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "media/logo.png"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "3e00d639281d5747d7c14081020b0e7ad3aa5c24",
+    "media/logo.png": "99bd5287d4d2bb7c72ee1a498a7b7b26fa52eb0b"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/quozd/awesome-dotnet",
+  "commit": "dfff3b828881f991142d7b0eb7e574fcc51d7f71",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.txt": "9bd7c7e01d5e2685e2174affa177333b4f76bdc8",
+    "README.md": "83b8e99b5640f63e3fab8c94e528bfc93929fccd"
+  }
+}

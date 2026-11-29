@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/zingchart/awesome-charting",
+  "commit": "0047276add8f2809e9130b45c227d546750ca96b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "471dd6f5dab5cc10183b582b5d83bc7fe75dded8",
+    "README.md": "64871a29456d651caae887353fc4d2840a9efd8e"
+  }
+}

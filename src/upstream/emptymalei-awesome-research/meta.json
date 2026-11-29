@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/emptymalei/awesome-research",
+  "commit": "a0a6892eeb43e7ced7fe1d0bf879d18a2e8b517a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/cc_bysa.flat.guokr.png"
+  ],
+  "files": {
+    "LICENSE": "2d58298e6eda10e7204abb52722efbc840db2390",
+    "README.md": "e45c84ffbc1029560b6630f54faf5c16c1080e04",
+    "CONTRIBUTING.md": "10b13059730b1b3208168e3143fe19dcf1cb7eaa",
+    "assets/cc_bysa.flat.guokr.png": "a2c213758dae95f7782f531e6f87c8ac49f5c752"
+  }
+}

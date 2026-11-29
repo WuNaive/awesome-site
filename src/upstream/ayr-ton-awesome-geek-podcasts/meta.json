@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/ayr-ton/awesome-geek-podcasts",
+  "commit": "7c47721cbf564723206cc395937d7f8916a5f4c4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "daf468ef266b5e3d33e9526606556c178730361d",
+    "README.md": "2ab9f6814716c75ce5d66e28a78e4c014c8a0e8b",
+    "CONTRIBUTING.md": "87f52960dcb9632cec954c5974320c0cfce2f70e"
+  }
+}

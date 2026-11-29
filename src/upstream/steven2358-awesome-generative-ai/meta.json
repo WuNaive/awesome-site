@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/steven2358/awesome-generative-ai",
+  "commit": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "e0fa5dd39abdc2d811b9a9b0d930ba8a5f433d99"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://github.com/sindresorhus/awesome",
+  "commit": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "awesome.md",
+    "contributing.md",
+    "create-list.md",
+    "code-of-conduct.md",
+    "pull_request_template.md"
+  ],
+  "images": [
+    "media/logo.png",
+    "media/logo.svg"
+  ],
+  "files": {
+    "license": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "readme.md": "0acaa99d5f45582ecf70f987213f59ae1855226f",
+    "awesome.md": "aa378616fbc5debd028668b1425a503e55bfc80d",
+    "contributing.md": "87bb6de8b495a62bdbc540d73167d6e2b2e5e216",
+    "create-list.md": "61d349f260c136e1caec6ef7649445da021ca852",
+    "code-of-conduct.md": "506ad0c94a75f53c3703a3d9e43f242653a47efe",
+    "pull_request_template.md": "46cfbdfc9571a703f591257f96f000f5ee720ec3",
+    "media/logo.png": "ff9685033bfd2cffe5c6d0545b968f20426f7142",
+    "media/logo.svg": "e3ce1649c7631fdd8edc81dd21889ebb9e2d8cfd"
+  }
+}

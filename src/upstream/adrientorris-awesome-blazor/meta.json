@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/AdrienTorris/awesome-blazor",
+  "commit": "11ddd70a5a0f3c59ab9c2b011ef838cf54336377",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENCE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENCE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "5317f128e67127645eb29f74accb187ed014e294"
+  }
+}

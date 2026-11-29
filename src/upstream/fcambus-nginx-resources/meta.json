@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/fcambus/nginx-resources",
+  "commit": "32beb035935b0cd851944eecd29eb8a6aa9635d4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "8bbf668bf8b3869f9bfb7589cee924a3f276acc4"
+  }
+}

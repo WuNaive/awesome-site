@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/analyticalmonk/awesome-neuroscience",
+  "commit": "33ca06398bff26a53a913f0ea7a600e5e18164eb",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "AWESOME2.png"
+  ],
+  "files": {
+    "readme.md": "10c6c5cbdffb7e3439f3baeda0d795c0ddb92a4c",
+    "AWESOME2.png": "daf2f506610e2efdd86363c23335d5f45e5e52cc"
+  }
+}

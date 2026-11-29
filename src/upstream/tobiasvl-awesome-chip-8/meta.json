@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/tobiasvl/awesome-chip-8",
+  "commit": "62cec4b6bee270b5de4745d3c107d4138875b212",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "c8.png"
+  ],
+  "files": {
+    "LICENSE": "c9e3fe5b62cf4956480caf518e1a57ec8584d2e9",
+    "README.md": "7234beee64193c101b3a29f2480a41d68c673a74",
+    "c8.png": "fad38db4893ee9a0f19fa3e1abcad2c3074fc70e",
+    "CONTRIBUTING.md": "ab5066ef9eda40cd2ae0a5a133db63de4948f37c"
+  }
+}

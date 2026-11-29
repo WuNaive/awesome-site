@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/MyHoneyBadger/awesome-github-wiki",
+  "commit": "371a708150eeba831ceca2d70cb64aafc26c0870",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "50f4e7ccca4e18a089dc9a5c2002fa37b78f1a4a",
+    "contributing.md": "ae62e2e02d5f13c7b7c1a9f8793ef52e904a1a31"
+  }
+}

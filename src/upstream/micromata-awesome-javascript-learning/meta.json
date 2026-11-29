@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/micromata/awesome-javascript-learning",
+  "commit": "c2193e9b1fd9970b5ce589dbb2755579ff46f1a8",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.MD"
+  ],
+  "docs": [
+    "readme.md",
+    ".github/contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.MD": "6cfebc88c5ff7a918041ae6ee3bbd739fcb98579",
+    "readme.md": "48f14440ef4fc70a7c0673a248230aa66168807a",
+    ".github/contributing.md": "9713f58a248e8f39fa76b067b86ddc58e4272215"
+  }
+}

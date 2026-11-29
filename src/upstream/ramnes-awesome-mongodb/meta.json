@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/ramnes/awesome-mongodb",
+  "commit": "1e410e70cc87bd1cb28cccb2b6bb23b41cf2089c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "README.md": "60001b95c681403cd9964186e345a114e2f4d9de",
+    "logo.png": "b42ccefaa93a4198aaaf41627dc0de830275c2d6",
+    "CONTRIBUTING.md": "4de725bfbdd9cbe74458e11eeb056a91d1645dfe"
+  }
+}

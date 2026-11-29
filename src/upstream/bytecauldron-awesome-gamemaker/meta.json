@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/bytecauldron/awesome-gamemaker",
+  "commit": "a1f424632df7826f5368cc82b1a48e51f25118d8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "icons/youtube.png",
+    "images/banner.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "d570f81c80c625e9b142600ff7412b063af6559b",
+    "icons/youtube.png": "d637a1ad641bc8b95e6704d5737f8ccc3e37a672",
+    "images/banner.png": "04c267f2fffdbf89b74c6d57e686e9d8d911fd05"
+  }
+}

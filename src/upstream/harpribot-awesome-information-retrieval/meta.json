@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/harpribot/awesome-information-retrieval",
+  "commit": "a60c61a4f8451e98961a748883e0d0c6263fe1ec",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "c0a88d410e787ad6f1213ff43ff182889e2f9c59",
+    "contributing.md": "b8f65c19ce356685ac7a119cb99da7e26e249f94"
+  }
+}

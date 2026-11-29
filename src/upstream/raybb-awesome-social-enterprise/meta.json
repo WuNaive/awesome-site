@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/RayBB/awesome-social-enterprise",
+  "commit": "35b91fc69fe0b77505005d0e4a4f0c4934c6ae7a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "social_enterprise_examples.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+    "README.md": "4aa58d8091bd5c52158eaf577344d12736519091",
+    "social_enterprise_examples.md": "b6e241e694611742af8f68927b1cd59c348406d5",
+    "CONTRIBUTING.md": "5c484e9fc4807183c512bb60341336b7a55275f7"
+  }
+}

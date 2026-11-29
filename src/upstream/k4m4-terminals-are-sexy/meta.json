@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/k4m4/terminals-are-sexy",
+  "commit": "c53af64e02a56cd99a119242b07be7fdf5811c48",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "2d13a1a56f082025e5727d6baa58d0691ec51443"
+  }
+}

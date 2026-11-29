@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/gramantin/awesome-rails",
+  "commit": "330c5ac1730cee008dcd929a561c14808b472542",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    ".github/assets/awesome-rails.png"
+  ],
+  "files": {
+    "LICENSE": "4fdda903e7ad4049856d238b52601b766f7283a0",
+    "README.md": "da425ea3375f58a271a0a6b91650dbd15536eed1",
+    ".github/assets/awesome-rails.png": "d57864a3662fb24dcd799e956e05fb4f62a3de13"
+  }
+}

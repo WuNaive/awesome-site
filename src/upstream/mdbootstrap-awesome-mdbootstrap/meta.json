@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mdbootstrap/awesome-mdbootstrap",
+  "commit": "45c37a40556e51f4522c78a0c5a28afef813a86f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "891665e20a3cf4c50a77a0f21530ae3903dfc586"
+  }
+}

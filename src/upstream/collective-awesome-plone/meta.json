@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/collective/awesome-plone",
+  "commit": "e3ae6c737a4dae792c86c550b65f8e93e441f15b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "3c69ead1d57c590105457ceb1a8cb0277f62eb5e",
+    "logo.png": "8110ee839046b322ef15a0cc2803d0a5a6c19f55",
+    "contributing.md": "ee76437d435b031cad3e3345d950fe26942e0157"
+  }
+}

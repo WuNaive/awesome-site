@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/dh-tech/awesome-digital-humanities",
+  "commit": "b2e133f18a85f07433ec711bc3b30c8e58f32624",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "android-chrome-512x512.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "8d8fb65062c31ad0dd13b559f7e7f83edbc40c3e",
+    "android-chrome-512x512.png": "96d2382f46ca4b4d796930dc42e9a735b6d17ad2",
+    "CONTRIBUTING.md": "c93f807af9dcd71d4612d769db65c9d8f36bbdb2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/matteocrippa/awesome-swift",
+  "commit": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    ".github/CONTRIBUTING.md"
+  ],
+  "images": [
+    ".github/images/codemotion_logo.png"
+  ],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "ae1f3255056c157b0b230b4ffaa2bbbd00a02516",
+    ".github/CONTRIBUTING.md": "940fb9599e203306e755e8ed56f32db0b752c2d4",
+    ".github/images/codemotion_logo.png": "1c687de76ecdab5f8be395ff92d29a5eb3053f26"
+  }
+}

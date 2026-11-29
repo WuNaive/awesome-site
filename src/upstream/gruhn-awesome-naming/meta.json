@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/gruhn/awesome-naming",
+  "commit": "0905fc96b4f146b19561f48582a17e0a427b9192",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "133e9346aae4f5c2776591b912c389272c46c067"
+  }
+}

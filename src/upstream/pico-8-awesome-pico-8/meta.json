@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/pico-8/awesome-PICO-8",
+  "commit": "b241be1389db79d3ae83c9dafb0c3f2628e4aa64",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "5afe21b653b9b919c9c307ff0d89e9be44659424",
+    "CONTRIBUTING.md": "d0a73501bb948a72d902c0a39346aa521de2ae07"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/petk/awesome-jquery",
+  "commit": "13ae14d4f9d34de761c3198e2ed6ed03af97c4f0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "awesome-jquery.png"
+  ],
+  "files": {
+    "README.md": "dddd2ca5d9924dc94104c0ee7f5f33f822146704",
+    "CONTRIBUTING.md": "787cdcfd2f84a3155c5301aa57f62b9e1aef72b2",
+    "awesome-jquery.png": "ec43dc2cdaa19cb2bf5f6301edf100fd7be36106"
+  }
+}

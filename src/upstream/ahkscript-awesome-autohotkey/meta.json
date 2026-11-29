@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/ahkscript/awesome-AutoHotkey",
+  "commit": "125bf380e1f3f7d47ed6bbc7bcf78226311f29d0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "e9cb49cd2897a660a370012a877b7e12c40e34f4"
+  }
+}

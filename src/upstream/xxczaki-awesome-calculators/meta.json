@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/xxczaki/awesome-calculators",
+  "commit": "4a67580e50bf8c424f3283b87df0cd8e31ff05a4",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "3e8a793c228d66e6ec8f227fb4473f81e4fc1c88",
+    "readme.md": "d3077344b45952d93b8351a3e942f53ded31cb92"
+  }
+}

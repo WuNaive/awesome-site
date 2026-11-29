@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/lauthieb/awesome-storybook",
+  "commit": "9e837c50ba8b6a720a9ac8a5779dfff273bc7950",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "storybook-logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "7682507324cc119d52a65d792e5c696d70c4fa4f",
+    "README.md": "fe582df05a06c3fc3fbaee78e08d84609fd90a80",
+    "CONTRIBUTING.md": "feada4f11ef7a15cd5d991f571d59dcb083aae95",
+    "storybook-logo.svg": "ce35e95c6bf5593a41798f61bfdaa619bb50fcfc"
+  }
+}

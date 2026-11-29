@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/osmlab/awesome-openstreetmap",
+  "commit": "3a9f1a8e83d7d56a3c792b7f1b758ee71362be35",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "UNMAINTAINED.md"
+  ],
+  "images": [
+    "osm-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "1dd071abbb530066c0ba15e3e25053d6803847cc",
+    "UNMAINTAINED.md": "ec3508b4493cbc0d183385c60ff8469f59a14d74",
+    "osm-logo.svg": "dc7d9ee6679359ea8e9585610183f7f3f6aea303"
+  }
+}

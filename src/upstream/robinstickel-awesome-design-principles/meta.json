@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/robinstickel/awesome-design-principles",
+  "commit": "356335792d25524aad524288af34b1b2dc851d07",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Unlicense",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "cf1ab25da0349f84a3fdd40032f0ce99db813b8b",
+    "README.md": "262a5a6bb30daf80ebb7dd666716eea1c87cf0b3",
+    "CONTRIBUTING.md": "0fc400ed1d222831e70027789d81aabc12bfc4aa"
+  }
+}

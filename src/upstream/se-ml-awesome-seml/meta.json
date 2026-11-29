@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/SE-ML/awesome-seml",
+  "commit": "4206c9e6c39bef01f40b33d99c970fccb83b365b",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "7a0f48a6213d7796fc54a3bf5cb38060d37a7f95",
+    "contributing.md": "863d847ee5bb5d6aa396fcf74fe56ddb4aa57d48"
+  }
+}

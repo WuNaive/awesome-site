@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/yenchenlin/awesome-watchos",
+  "commit": "b5f0ca68d3c78d9ca738e0f1e556a6110eafb5ba",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "9c214f26b71ece1e2c8dddcb0ca0422ab2cced8a",
+    "contributing.md": "4e5b3c2724b9bcb00d19d158811d57275168029f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/theimpossibleastronaut/awesome-linguistics",
+  "commit": "e63b8f7f76857b0e455b73ddcfaa3fdcd13ca387",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "b869ef88bea337284fba0271740f31e0d38fb855"
+  }
+}

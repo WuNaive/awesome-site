@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/pFarb/awesome-crypto-papers",
+  "commit": "8852002d75e1a8939f154124d3a074c2e3bc1852",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "c75c87ec40f19e40464d28e7db34d70211e229a0",
+    "README.md": "05e7275be309e4f42db206de3775392be7de01bc"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/wardley-maps-community/awesome-wardley-maps",
+  "commit": "af644b811bcd41c0a1d48f03b80083baa318771d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.txt": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "6e034a8262f64c0bb560536ad561d58ba1523a88"
+  }
+}

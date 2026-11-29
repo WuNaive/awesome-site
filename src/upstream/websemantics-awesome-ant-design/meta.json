@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/websemantics/awesome-ant-design",
+  "commit": "7afce368a9a5b871f3f0dc9e8bef71a821f2841b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "68219af76d6508f551419e1fd05cea98c9ab2293",
+    "README.md": "94b5b55bc0d55aae2b0b30933281a11d3a1df308"
+  }
+}

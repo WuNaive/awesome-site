@@ -1,0 +1,26 @@
+{
+  "url": "https://github.com/davidsonfellipe/awesome-wpo",
+  "commit": "a998e2cd51eba94efbe0d4431ed1e69438337e20",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "ARTICLES.md",
+    "MEETUPS.md",
+    "TALKS.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "cfe6d03771f29405096d865e57beddf5e36c384d",
+    "README.md": "464597c616ce138fa950ad56dc9f6d39cb0438b5",
+    "ARTICLES.md": "659a737d9266db25b7b2534ad4f19c47a85d6dc3",
+    "MEETUPS.md": "1dc3638fc10fcb2ef1e0a983802289666d3ed868",
+    "TALKS.md": "19ff730a7604c63413ce71d2280d829597daa1ea",
+    "contributing.md": "256f16ea9c717ab70516e7d4907aa4f224ad69c0"
+  }
+}

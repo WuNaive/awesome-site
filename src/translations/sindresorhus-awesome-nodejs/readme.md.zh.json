@@ -1,0 +1,4310 @@
+{
+  "schemaVersion": 1,
+  "folder": "sindresorhus-awesome-nodejs",
+  "file": "readme.md",
+  "locale": "zh-CN",
+  "sourceCommit": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
+  "sourceBlob": "329009f8d6a94007c3aa05a92b79317073b95001",
+  "rightsRef": "r-nodejs-awesome",
+  "status": "in_review",
+  "method": "llm-draft",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "stats": {
+    "total": 623,
+    "translated": 623
+  },
+  "segments": {
+    "p:root:1": {
+      "kind": "paragraph",
+      "hash": "b202833c4193f732",
+      "zh": "我的开源工作由社区支持。",
+      "sectionId": "root"
+    },
+    "p:root:2": {
+      "kind": "paragraph",
+      "hash": "637d80bb8a3fed3a",
+      "zh": "输入 node.cool 即可访问本站。在 Twitter 上关注我。",
+      "sectionId": "root"
+    },
+    "p:root:3": {
+      "kind": "paragraph",
+      "hash": "a507d12d54fc76c4",
+      "zh": "Node.js 是一个开源、跨平台的 JavaScript 运行时，用于编写服务器和命令行工具。",
+      "sectionId": "root"
+    },
+    "h:up-contents": {
+      "kind": "heading",
+      "hash": "f5cbdf6bfb51439b",
+      "zh": "目录",
+      "original": "Contents"
+    },
+    "h:up-official": {
+      "kind": "heading",
+      "hash": "ac60fda7090f337b",
+      "zh": "官方资源",
+      "original": "Official"
+    },
+    "h:up-packages": {
+      "kind": "heading",
+      "hash": "0a999012ffb87b3e",
+      "zh": "软件包",
+      "original": "Packages"
+    },
+    "h:up-mad-science": {
+      "kind": "heading",
+      "hash": "957fa5dc18898272",
+      "zh": "疯狂科学",
+      "original": "Mad science"
+    },
+    "e:up-mad-science:webtorrent": {
+      "kind": "entry",
+      "hash": "954674b32f28a136",
+      "zh": "适用于 Node.js 和浏览器的流式 torrent 客户端。",
+      "name": "webtorrent",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:peerflix": {
+      "kind": "entry",
+      "hash": "661862d8e260fa9d",
+      "zh": "流式 torrent 客户端。",
+      "name": "peerflix",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:ipfs": {
+      "kind": "entry",
+      "hash": "44fe7a3874e95a1a",
+      "zh": "分布式文件系统，致力于用同一套文件系统连接所有计算设备。",
+      "name": "ipfs",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:stackgl": {
+      "kind": "entry",
+      "hash": "db3d7594e601a791",
+      "zh": "基于 browserify 和 npm 构建的 WebGL 开源软件生态。",
+      "name": "stackgl",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:peerwiki": {
+      "kind": "entry",
+      "hash": "d683d4a005509790",
+      "zh": "在 BitTorrent 上提供完整的维基百科。",
+      "name": "peerwiki",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:peercast": {
+      "kind": "entry",
+      "hash": "e099ab0ff8cc04dc",
+      "zh": "把 torrent 视频串流到 Chromecast。",
+      "name": "peercast",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:bitcoinjs": {
+      "kind": "entry",
+      "hash": "9b4c6d5216a1bcd0",
+      "zh": "简洁、易读、久经考验的 Bitcoin 库。",
+      "name": "BitcoinJS",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:bitcore": {
+      "kind": "entry",
+      "hash": "a733ed7d24bcb780",
+      "zh": "纯粹而强大的 Bitcoin 库。",
+      "name": "Bitcore",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:pdfkit": {
+      "kind": "entry",
+      "hash": "ba81335e84531832",
+      "zh": "PDF 生成库。",
+      "name": "PDFKit",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:turf": {
+      "kind": "entry",
+      "hash": "0ab3bc974009e192",
+      "zh": "模块化的地理空间处理与分析引擎。",
+      "name": "turf",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:webcat": {
+      "kind": "entry",
+      "hash": "600bf86ccd17a6cf",
+      "zh": "基于 WebRTC 的跨网 p2p 管道，使用你的 GitHub 私钥/公钥进行身份验证。",
+      "name": "webcat",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:nodeos": {
+      "kind": "entry",
+      "hash": "7017053112953430",
+      "zh": "第一个由 npm 驱动的操作系统。",
+      "name": "NodeOS",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:yodaos": {
+      "kind": "entry",
+      "hash": "10279a172fb65976",
+      "zh": "AI 操作系统。",
+      "name": "YodaOS",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:brain-js": {
+      "kind": "entry",
+      "hash": "09cbcc176a38da3e",
+      "zh": "机器学习框架。",
+      "name": "Brain.js",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:pipcook": {
+      "kind": "entry",
+      "hash": "1a8beed048aaf7df",
+      "zh": "用于构建机器学习流水线的前端算法框架。",
+      "name": "Pipcook",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:cytoscape-js": {
+      "kind": "entry",
+      "hash": "e07ab1b070e5f1e8",
+      "zh": "图论（即网络）建模与分析。",
+      "name": "Cytoscape.js",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:js-git": {
+      "kind": "entry",
+      "hash": "f8fb89e96c2f3fa9",
+      "zh": "Git 的 JavaScript 实现。",
+      "name": "js-git",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:xlsx": {
+      "kind": "entry",
+      "hash": "e3f020da4c69e0d9",
+      "zh": "纯 JS 的 Excel 电子表格读取与写入库。",
+      "name": "xlsx",
+      "sectionId": "up-mad-science"
+    },
+    "e:up-mad-science:isomorphic-git": {
+      "kind": "entry",
+      "hash": "9d9298a8d337b5e9",
+      "zh": "Git 的纯 JavaScript 实现。",
+      "name": "isomorphic-git",
+      "sectionId": "up-mad-science"
+    },
+    "h:up-command-line-apps": {
+      "kind": "heading",
+      "hash": "4acaf1588b543f85",
+      "zh": "命令行应用",
+      "original": "Command-line apps"
+    },
+    "e:up-command-line-apps:np": {
+      "kind": "entry",
+      "hash": "2caba0e20c8f4227",
+      "zh": "更好用的 `npm publish`。",
+      "name": "np",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:npm-name": {
+      "kind": "entry",
+      "hash": "a154391d4ba4d20e",
+      "zh": "检查包名在 npm 上是否可用。",
+      "name": "npm-name",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:gh-home": {
+      "kind": "entry",
+      "hash": "e27aec5ad349121d",
+      "zh": "打开当前目录下仓库的 GitHub 页面。",
+      "name": "gh-home",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:npm-home": {
+      "kind": "entry",
+      "hash": "ed0a3acf1432848d",
+      "zh": "打开某个包的 npm 页面。",
+      "name": "npm-home",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:trash": {
+      "kind": "entry",
+      "hash": "4c7f55e8ad00bf19",
+      "zh": "比 `rm` 更安全的替代方案。",
+      "name": "trash",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:speed-test": {
+      "kind": "entry",
+      "hash": "416e328a1bacb346",
+      "zh": "测试网络连接的速度和 ping。",
+      "name": "speed-test",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:pageres": {
+      "kind": "entry",
+      "hash": "b2e9dc2ef22b7fce",
+      "zh": "抓取网站截图。",
+      "name": "pageres",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:cpy": {
+      "kind": "entry",
+      "hash": "1d1694fb5b038752",
+      "zh": "复制文件。",
+      "name": "cpy",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:vtop": {
+      "kind": "entry",
+      "hash": "2fac84446c418be4",
+      "zh": "更好用的 top，图表也更漂亮。",
+      "name": "vtop",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:empty-trash": {
+      "kind": "entry",
+      "hash": "9ad4da0c9dda5d11",
+      "zh": "清空回收站。",
+      "name": "empty-trash",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:is-up": {
+      "kind": "entry",
+      "hash": "602a0ac67a6a9aae",
+      "zh": "检查网站是在线还是宕机。",
+      "name": "is-up",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:is-online": {
+      "kind": "entry",
+      "hash": "e90697faef0930e7",
+      "zh": "检查网络连接是否可用。",
+      "name": "is-online",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:public-ip": {
+      "kind": "entry",
+      "hash": "ee29a3e160db55bd",
+      "zh": "获取你的公网 IP 地址。",
+      "name": "public-ip",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:clipboard-cli": {
+      "kind": "entry",
+      "hash": "221e7e0cceb9730c",
+      "zh": "在终端里复制和粘贴。",
+      "name": "clipboard-cli",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:xo": {
+      "kind": "entry",
+      "hash": "7730e185462c3867",
+      "zh": "使用 JavaScript happiness 风格强制推行严格的代码风格。",
+      "name": "XO",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:eslint": {
+      "kind": "entry",
+      "hash": "4bc1f3fb298003f7",
+      "zh": "可插拔的 JavaScript 代码检查工具。",
+      "name": "ESLint",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:david": {
+      "kind": "entry",
+      "hash": "814e2ad4f8b6d4b6",
+      "zh": "当你的包中 npm 依赖过期时提醒你。",
+      "name": "David",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:http-server": {
+      "kind": "entry",
+      "hash": "344570b2f49873b7",
+      "zh": "简单、零配置的命令行 HTTP 服务器。",
+      "name": "http-server",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:live-server": {
+      "kind": "entry",
+      "hash": "e52573133f2c37e6",
+      "zh": "具备实时重载能力的开发用 HTTP 服务器。",
+      "name": "Live Server",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:bcat": {
+      "kind": "entry",
+      "hash": "a834f17b8bc2d1ec",
+      "zh": "把命令输出通过管道送到浏览器。",
+      "name": "bcat",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:normit": {
+      "kind": "entry",
+      "hash": "6591589bcae1d7e5",
+      "zh": "在终端里使用带语音合成的 Google 翻译。",
+      "name": "normit",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:fkill": {
+      "kind": "entry",
+      "hash": "c6d0a4eb24f6e292",
+      "zh": "轻松漂亮地结束进程，跨平台可用。",
+      "name": "fkill",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:pjs": {
+      "kind": "entry",
+      "hash": "790a85edcdb49630",
+      "zh": "可管道化的 JavaScript。在终端里快速执行 filter、map 和 reduce。",
+      "name": "pjs",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:license-checker": {
+      "kind": "entry",
+      "hash": "3bb7972f2f50a585",
+      "zh": "检查应用依赖的许可证。",
+      "name": "license-checker",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:browser-run": {
+      "kind": "entry",
+      "hash": "e9bf3ab0b20a9483",
+      "zh": "轻松在浏览器环境中运行代码。",
+      "name": "browser-run",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:tmpin": {
+      "kind": "entry",
+      "hash": "f9bbb3e3e6a4b4cc",
+      "zh": "为任何接受文件输入的 CLI 应用加上 stdin 支持。",
+      "name": "tmpin",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:wallpaper": {
+      "kind": "entry",
+      "hash": "e2018173d2d1857e",
+      "zh": "更换桌面壁纸。",
+      "name": "wallpaper",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:pen": {
+      "kind": "entry",
+      "hash": "3d04af1244f349c0",
+      "zh": "从你喜欢的编辑器把 Markdown 实时预览到浏览器。",
+      "name": "pen",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:dark-mode": {
+      "kind": "entry",
+      "hash": "0081f7bb30aef5e8",
+      "zh": "切换 macOS 深色模式。",
+      "name": "dark-mode",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:jsome": {
+      "kind": "entry",
+      "hash": "d83f3b3594190100",
+      "zh": "以可配置的颜色和缩进美化输出 JSON。",
+      "name": "Jsome",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:mobicon": {
+      "kind": "entry",
+      "hash": "869a4f2102d2ccdb",
+      "zh": "移动应用图标生成器。",
+      "name": "mobicon",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:mobisplash": {
+      "kind": "entry",
+      "hash": "77c80cebc6357a72",
+      "zh": "移动应用启动画面生成器。",
+      "name": "mobisplash",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:diff2html-cli": {
+      "kind": "entry",
+      "hash": "f323bdcbdeed72fa",
+      "zh": "把 git diff 转成美观 HTML 的生成器。",
+      "name": "diff2html-cli",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:trymodule": {
+      "kind": "entry",
+      "hash": "33ebf2ed791ff026",
+      "zh": "在终端里试用 npm 包。",
+      "name": "trymodule",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:jscpd": {
+      "kind": "entry",
+      "hash": "b9a7167dbef9a9cd",
+      "zh": "源代码中的复制粘贴检测器。",
+      "name": "jscpd",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:atmo": {
+      "kind": "entry",
+      "hash": "4253540eced7e10c",
+      "zh": "服务端 API mock。",
+      "name": "atmo",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:auto-install": {
+      "kind": "entry",
+      "hash": "5625bf01a3ea00c4",
+      "zh": "编写代码时自动安装依赖。",
+      "name": "auto-install",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:cost-of-modules": {
+      "kind": "entry",
+      "hash": "6c6c47b8c2bd0493",
+      "zh": "找出哪些依赖拖慢了你的项目。",
+      "name": "cost-of-modules",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:localtunnel": {
+      "kind": "entry",
+      "hash": "d34c62eb1ba26206",
+      "zh": "把本机的 localhost 暴露到公网。",
+      "name": "localtunnel",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:svg-term-cli": {
+      "kind": "entry",
+      "hash": "a3e96ecd92f1e3ea",
+      "zh": "通过 SVG 分享终端会话。",
+      "name": "svg-term-cli",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:gtop": {
+      "kind": "entry",
+      "hash": "3b774636a0756327",
+      "zh": "终端里的系统监控面板。",
+      "name": "gtop",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:themer": {
+      "kind": "entry",
+      "hash": "3c60aa3d2005e635",
+      "zh": "为编辑器、终端、壁纸、Slack 等生成主题。",
+      "name": "themer",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:carbon-now-cli": {
+      "kind": "entry",
+      "hash": "3522ba4950b4eee9",
+      "zh": "直接在终端里生成代码的精美图片。",
+      "name": "carbon-now-cli",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:cash-cli": {
+      "kind": "entry",
+      "hash": "2bbe31d856bbbe12",
+      "zh": "在 170 种货币之间换算。",
+      "name": "cash-cli",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:taskbook": {
+      "kind": "entry",
+      "hash": "4b71dbb54b2b9c8f",
+      "zh": "为命令行环境打造的任务、看板和笔记。",
+      "name": "taskbook",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:discharge": {
+      "kind": "entry",
+      "hash": "fa2fd9d4708d9a59",
+      "zh": "轻松把静态网站部署到 Amazon S3。",
+      "name": "discharge",
+      "sectionId": "up-command-line-apps"
+    },
+    "e:up-command-line-apps:npkill": {
+      "kind": "entry",
+      "hash": "c59ba287d5c0db1d",
+      "zh": "轻松找出并删除陈旧臃肿的 `node_modules` 文件夹。",
+      "name": "npkill",
+      "sectionId": "up-command-line-apps"
+    },
+    "h:up-functional-programming": {
+      "kind": "heading",
+      "hash": "deb4e042b9d6249d",
+      "zh": "函数式编程",
+      "original": "Functional programming"
+    },
+    "e:up-functional-programming:lodash": {
+      "kind": "entry",
+      "hash": "f8b10919740d676f",
+      "zh": "提供一致性、可定制性、性能和额外功能的工具库。比 Underscore.js 更好、更快。",
+      "name": "lodash",
+      "sectionId": "up-functional-programming"
+    },
+    "e:up-functional-programming:immutable": {
+      "kind": "entry",
+      "hash": "8815f20aea5de206",
+      "zh": "不可变数据集合。",
+      "name": "immutable",
+      "sectionId": "up-functional-programming"
+    },
+    "e:up-functional-programming:ramda": {
+      "kind": "entry",
+      "hash": "7a2b9bde838bfa73",
+      "zh": "专注于灵活函数组合的工具库，依靠自动柯里化和参数顺序反转实现，避免修改数据。",
+      "name": "Ramda",
+      "sectionId": "up-functional-programming"
+    },
+    "e:up-functional-programming:mout": {
+      "kind": "entry",
+      "hash": "4dc9e3cea0dc3ab3",
+      "zh": "工具库，它与现有其他方案的最大不同在于：你可以只加载自己需要的模块/函数，没有额外开销。",
+      "name": "Mout",
+      "sectionId": "up-functional-programming"
+    },
+    "e:up-functional-programming:rxjs": {
+      "kind": "entry",
+      "hash": "0ef69d828872fe69",
+      "zh": "用于转换、组合和查询各类数据的函数式响应式库。",
+      "name": "RxJS",
+      "sectionId": "up-functional-programming"
+    },
+    "e:up-functional-programming:kefir-js": {
+      "kind": "entry",
+      "hash": "0e01db703ff4591a",
+      "zh": "注重高性能和低内存占用的响应式库。",
+      "name": "Kefir.js",
+      "sectionId": "up-functional-programming"
+    },
+    "h:up-http": {
+      "kind": "heading",
+      "hash": "f40b27d6b8b9a4fc",
+      "zh": "HTTP",
+      "original": "HTTP"
+    },
+    "e:up-http:got": {
+      "kind": "entry",
+      "hash": "08ecb208d195109e",
+      "zh": "内置 `http` 模块更好用的接口。",
+      "name": "got",
+      "sectionId": "up-http"
+    },
+    "e:up-http:undici": {
+      "kind": "entry",
+      "hash": "a794bc4bf1efa82d",
+      "zh": "从零编写、零依赖的高性能 HTTP 客户端。",
+      "name": "undici",
+      "sectionId": "up-http"
+    },
+    "e:up-http:ky-universal": {
+      "kind": "entry",
+      "hash": "5f03575965d69b62",
+      "zh": "基于 Fetch 的通用 HTTP 客户端。",
+      "name": "ky-universal",
+      "sectionId": "up-http"
+    },
+    "e:up-http:node-fetch": {
+      "kind": "entry",
+      "hash": "c6b50853c13f0ab7",
+      "zh": "Node.js 上的 `window.fetch`。",
+      "name": "node-fetch",
+      "sectionId": "up-http"
+    },
+    "e:up-http:axios": {
+      "kind": "entry",
+      "hash": "2ecbab2f799c0e1c",
+      "zh": "基于 Promise 的 HTTP 客户端（在浏览器中同样可用）。",
+      "name": "axios",
+      "sectionId": "up-http"
+    },
+    "e:up-http:superagent": {
+      "kind": "entry",
+      "hash": "2a81407eb913dde9",
+      "zh": "HTTP 请求库。",
+      "name": "superagent",
+      "sectionId": "up-http"
+    },
+    "e:up-http:http-fake-backend": {
+      "kind": "entry",
+      "hash": "4f06502e94602bde",
+      "zh": "通过可配置的路由提供 JSON 文件或 JavaScript 对象的内容，从而搭建一个假后端。",
+      "name": "http-fake-backend",
+      "sectionId": "up-http"
+    },
+    "e:up-http:cacheable-request": {
+      "kind": "entry",
+      "hash": "22854bc255272320",
+      "zh": "为原生 HTTP 请求加上符合 RFC 的缓存支持。",
+      "name": "cacheable-request",
+      "sectionId": "up-http"
+    },
+    "e:up-http:gotql": {
+      "kind": "entry",
+      "hash": "bd7187d45a45c618",
+      "zh": "基于 `got` 构建的 GraphQL 请求库。",
+      "name": "gotql",
+      "sectionId": "up-http"
+    },
+    "e:up-http:global-agent": {
+      "kind": "entry",
+      "hash": "2cc56e9609b47ad5",
+      "zh": "全局 HTTP/HTTPS 代理 agent，可通过环境变量配置。",
+      "name": "global-agent",
+      "sectionId": "up-http"
+    },
+    "e:up-http:smoke": {
+      "kind": "entry",
+      "hash": "fe0acb4599cf2013",
+      "zh": "基于文件的 HTTP mock 服务器，具备录制能力。",
+      "name": "smoke",
+      "sectionId": "up-http"
+    },
+    "e:up-http:purest": {
+      "kind": "entry",
+      "hash": "4ee156223d9644c2",
+      "zh": "REST 客户端。",
+      "name": "purest",
+      "sectionId": "up-http"
+    },
+    "h:up-debugging--profiling": {
+      "kind": "heading",
+      "hash": "9f72599b18364021",
+      "zh": "调试 / 性能分析",
+      "original": "Debugging / Profiling"
+    },
+    "e:up-debugging--profiling:debug": {
+      "kind": "entry",
+      "hash": "9a66be45c6829deb",
+      "zh": "小巧的调试工具。",
+      "name": "debug",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:why-is-node-running": {
+      "kind": "entry",
+      "hash": "d68f6e212e12aa3c",
+      "zh": "Node.js 还在运行，却不知道卡在哪？",
+      "name": "why-is-node-running",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:njstrace": {
+      "kind": "entry",
+      "hash": "de5554274dd71878",
+      "zh": "为代码插桩并追踪，查看所有函数调用、参数、返回值以及每个函数的耗时。",
+      "name": "njsTrace",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:vstream": {
+      "kind": "entry",
+      "hash": "7f7aa949e39f317c",
+      "zh": "可插桩的流 mix-in，用于检查流式管道。",
+      "name": "vstream",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:stackman": {
+      "kind": "entry",
+      "hash": "b65c0f19748c16df",
+      "zh": "用代码片段等额外信息增强错误堆栈。",
+      "name": "stackman",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:locus": {
+      "kind": "entry",
+      "hash": "64da9d23d650a7d5",
+      "zh": "在运行时启动一个能访问所有变量的 REPL。",
+      "name": "locus",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:0x": {
+      "kind": "entry",
+      "hash": "53c97f47065e9737",
+      "zh": "火焰图性能分析。",
+      "name": "0x",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:ctrace": {
+      "kind": "entry",
+      "hash": "868dd7573ff905d4",
+      "zh": "格式规范且经过改进的系统调用与信号跟踪。",
+      "name": "ctrace",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:leakage": {
+      "kind": "entry",
+      "hash": "52765268dce1b28c",
+      "zh": "编写内存泄漏测试。",
+      "name": "leakage",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:llnode": {
+      "kind": "entry",
+      "hash": "ddc9c5cece9599d8",
+      "zh": "事后分析工具，可检查崩溃的 Node.js 进程中的对象并从中获得线索。",
+      "name": "llnode",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:thetool": {
+      "kind": "entry",
+      "hash": "32ab6b7149c5448a",
+      "zh": "以 Chrome DevTools 友好的格式，为应用采集 CPU、内存等各类性能剖析数据。",
+      "name": "thetool",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:swagger-stats": {
+      "kind": "entry",
+      "hash": "3b74a2d1bf702ced",
+      "zh": "追踪 API 调用，监控 API 的性能、健康状况和使用指标。",
+      "name": "swagger-stats",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:nim": {
+      "kind": "entry",
+      "hash": "bfeca87de15876d4",
+      "zh": "管理 DevTools 调试工作流。",
+      "name": "NiM",
+      "sectionId": "up-debugging--profiling"
+    },
+    "e:up-debugging--profiling:dats": {
+      "kind": "entry",
+      "hash": "ba42fefd401a0698",
+      "zh": "极简且零依赖的 StatsD 客户端。",
+      "name": "dats",
+      "sectionId": "up-debugging--profiling"
+    },
+    "h:up-logging": {
+      "kind": "heading",
+      "hash": "57003616863fe634",
+      "zh": "日志",
+      "original": "Logging"
+    },
+    "e:up-logging:pino": {
+      "kind": "entry",
+      "hash": "b2e36a91168a4ecb",
+      "zh": "受 Bunyan 启发、速度极快的日志记录器。",
+      "name": "pino",
+      "sectionId": "up-logging"
+    },
+    "e:up-logging:winston": {
+      "kind": "entry",
+      "hash": "5f7f9855d280fe96",
+      "zh": "支持多种传输方式的异步日志库。",
+      "name": "winston",
+      "sectionId": "up-logging"
+    },
+    "e:up-logging:console-log-level": {
+      "kind": "entry",
+      "hash": "de4aa910686da549",
+      "zh": "能想到的最简单的日志记录器，支持日志级别和自定义前缀。",
+      "name": "console-log-level",
+      "sectionId": "up-logging"
+    },
+    "e:up-logging:storyboard": {
+      "kind": "entry",
+      "hash": "d265e4eba807043c",
+      "zh": "端到端、分层、实时、色彩丰富的日志与叙述。",
+      "name": "storyboard",
+      "sectionId": "up-logging"
+    },
+    "e:up-logging:consola": {
+      "kind": "entry",
+      "hash": "58679bcde27ad6af",
+      "zh": "控制台日志记录器。",
+      "name": "consola",
+      "sectionId": "up-logging"
+    },
+    "h:up-command-line-utilities": {
+      "kind": "heading",
+      "hash": "fa52e35990b7872c",
+      "zh": "命令行工具",
+      "original": "Command-line utilities"
+    },
+    "e:up-command-line-utilities:chalk": {
+      "kind": "entry",
+      "hash": "3834821a3629c0f0",
+      "zh": "正确实现的终端字符串样式库。",
+      "name": "chalk",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:meow": {
+      "kind": "entry",
+      "hash": "1237aa4f361a0a98",
+      "zh": "CLI 应用辅助工具。",
+      "name": "meow",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:yargs": {
+      "kind": "entry",
+      "hash": "3a863c291f1b56de",
+      "zh": "命令行参数解析器，可自动生成优雅的用户界面。",
+      "name": "yargs",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:ora": {
+      "kind": "entry",
+      "hash": "ed37666349f2c444",
+      "zh": "优雅的终端加载动画。",
+      "name": "ora",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:get-stdin": {
+      "kind": "entry",
+      "hash": "00aa776ea83e1ac4",
+      "zh": "更省事的 stdin。",
+      "name": "get-stdin",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:log-update": {
+      "kind": "entry",
+      "hash": "421ae7dc36a8c23a",
+      "zh": "在终端中覆盖上一次输出进行日志打印。适合渲染进度条、动画等。",
+      "name": "log-update",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:ink": {
+      "kind": "entry",
+      "hash": "3f31d84c5320680c",
+      "zh": "用于交互式命令行应用的 React。",
+      "name": "Ink",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:listr2": {
+      "kind": "entry",
+      "hash": "56cedf3baf005272",
+      "zh": "终端任务列表。",
+      "name": "listr2",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:conf": {
+      "kind": "entry",
+      "hash": "6765d7522980fd85",
+      "zh": "为应用或模块提供简单的配置处理。",
+      "name": "conf",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:ansi-escapes": {
+      "kind": "entry",
+      "hash": "7888faa4cc7b8e1f",
+      "zh": "用于操控终端的 ANSI 转义码。",
+      "name": "ansi-escapes",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:log-symbols": {
+      "kind": "entry",
+      "hash": "11efe18348f3707f",
+      "zh": "用于各种日志级别的彩色符号。",
+      "name": "log-symbols",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:figures": {
+      "kind": "entry",
+      "hash": "a9e37637ed8b0aca",
+      "zh": "带有 Windows CMD 回退方案的 Unicode 符号。",
+      "name": "figures",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:boxen": {
+      "kind": "entry",
+      "hash": "dc9e470932fa206e",
+      "zh": "在终端里绘制方框。",
+      "name": "boxen",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:terminal-link": {
+      "kind": "entry",
+      "hash": "c011b11673dbb074",
+      "zh": "在终端中创建可点击的链接。",
+      "name": "terminal-link",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:terminal-image": {
+      "kind": "entry",
+      "hash": "1e59d957ea35b7fd",
+      "zh": "在终端里显示图片。",
+      "name": "terminal-image",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:string-width": {
+      "kind": "entry",
+      "hash": "f0bfb670c73d852f",
+      "zh": "获取字符串的视觉宽度，即显示它所需占用的列数。",
+      "name": "string-width",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cli-truncate": {
+      "kind": "entry",
+      "hash": "5388b4b4ccb7b1fe",
+      "zh": "在终端中把字符串截断到指定宽度。",
+      "name": "cli-truncate",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:blessed": {
+      "kind": "entry",
+      "hash": "174359a0679358ff",
+      "zh": "类似 curses 的库。",
+      "name": "blessed",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:inquirer-js": {
+      "kind": "entry",
+      "hash": "e4372a7f1a90722c",
+      "zh": "交互式命令行提示。",
+      "name": "Inquirer.js",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:yn": {
+      "kind": "entry",
+      "hash": "ac40add2cbbff2fb",
+      "zh": "解析类似 yes/no 的值。",
+      "name": "yn",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cli-table3": {
+      "kind": "entry",
+      "hash": "722893893cae318b",
+      "zh": "美观的 Unicode 表格。",
+      "name": "cli-table3",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:drawille": {
+      "kind": "entry",
+      "hash": "97624c907f26a572",
+      "zh": "用 Unicode 盲文字符在终端里绘图。",
+      "name": "drawille",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:ascii-charts": {
+      "kind": "entry",
+      "hash": "c5358322f4a5d8fe",
+      "zh": "终端里的 ASCII 柱状图。",
+      "name": "ascii-charts",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:progress": {
+      "kind": "entry",
+      "hash": "fb50d90a6284b251",
+      "zh": "灵活的 ASCII 进度条。",
+      "name": "progress",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:insight": {
+      "kind": "entry",
+      "hash": "b4f002397f854736",
+      "zh": "通过向 Google Analytics 匿名上报使用指标，帮你了解工具的使用情况。",
+      "name": "insight",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cli-cursor": {
+      "kind": "entry",
+      "hash": "507c5a191e239260",
+      "zh": "切换 CLI 光标的显示。",
+      "name": "cli-cursor",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cli-columns": {
+      "kind": "entry",
+      "hash": "93305a96043ff204",
+      "zh": "分列的、兼容 Unicode 和 ANSI 的文本列表。",
+      "name": "cli-columns",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cfonts": {
+      "kind": "entry",
+      "hash": "43b7ef13c1769b22",
+      "zh": "为控制台打造炫酷的 ASCII 字体。",
+      "name": "cfonts",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:multispinner": {
+      "kind": "entry",
+      "hash": "e3081d4a0d68630c",
+      "zh": "多个可同时运行、各自独立控制的 CLI 加载动画。",
+      "name": "multispinner",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:omelette": {
+      "kind": "entry",
+      "hash": "ca9b14600fb17a7a",
+      "zh": "Shell 自动补全辅助工具。",
+      "name": "omelette",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cross-env": {
+      "kind": "entry",
+      "hash": "16ec5b5c11f13374",
+      "zh": "跨平台设置环境变量。",
+      "name": "cross-env",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:shelljs": {
+      "kind": "entry",
+      "hash": "2fd2c06cb16271db",
+      "zh": "可移植的 Unix shell 命令。",
+      "name": "shelljs",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:sudo-block": {
+      "kind": "entry",
+      "hash": "eb033fff97559a75",
+      "zh": "阻止用户以 root 权限运行你的应用。",
+      "name": "sudo-block",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:sparkly": {
+      "kind": "entry",
+      "hash": "5d0cfb8833d43261",
+      "zh": "生成迷你趋势图 ▁▂▃▅▂▇。",
+      "name": "sparkly",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:bit": {
+      "kind": "entry",
+      "hash": "434df5f7da3a7992",
+      "zh": "跨仓库创建、维护、查找和使用小型模块与组件。",
+      "name": "Bit",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:gradient-string": {
+      "kind": "entry",
+      "hash": "9ede53a5491251f2",
+      "zh": "在终端输出中呈现漂亮的颜色渐变。",
+      "name": "gradient-string",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:oclif": {
+      "kind": "entry",
+      "hash": "9c4b880a4b568ca6",
+      "zh": "完整的 CLI 框架，自带解析器、自动文档、测试和插件。",
+      "name": "oclif",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:terminal-size": {
+      "kind": "entry",
+      "hash": "ff1a3f6e6ae37e86",
+      "zh": "可靠地获取终端窗口尺寸。",
+      "name": "terminal-size",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:cliffy": {
+      "kind": "entry",
+      "hash": "22639f2cc2d7aa17",
+      "zh": "用于交互式 CLI 的框架。",
+      "name": "Cliffy",
+      "sectionId": "up-command-line-utilities"
+    },
+    "e:up-command-line-utilities:zx": {
+      "kind": "entry",
+      "hash": "56c94fccf099c2b2",
+      "zh": "用 JavaScript 编写 shell 脚本。",
+      "name": "zx",
+      "sectionId": "up-command-line-utilities"
+    },
+    "h:up-build-tools": {
+      "kind": "heading",
+      "hash": "2764e7dc64a6afa8",
+      "zh": "构建工具",
+      "original": "Build tools"
+    },
+    "e:up-build-tools:parcel": {
+      "kind": "entry",
+      "hash": "61153bf53fd1712f",
+      "zh": "极速、零配置的 Web 应用打包器。",
+      "name": "parcel",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:webpack": {
+      "kind": "entry",
+      "hash": "f30fdce600b8a0e0",
+      "zh": "为浏览器打包模块和资源。",
+      "name": "webpack",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:rollup": {
+      "kind": "entry",
+      "hash": "8b528fcf913eebca",
+      "zh": "新一代 ES2015 模块打包器。",
+      "name": "rollup",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:gulp": {
+      "kind": "entry",
+      "hash": "b80c5e0dbbe47806",
+      "zh": "流式、快速的构建系统，更偏向代码而非配置。",
+      "name": "gulp",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:broccoli": {
+      "kind": "entry",
+      "hash": "745c65c9c881a191",
+      "zh": "快速可靠的资源管道，支持常数时间重建和紧凑的构建定义。",
+      "name": "Broccoli",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:brunch": {
+      "kind": "entry",
+      "hash": "00e655222e55c8ca",
+      "zh": "前端 Web 应用构建工具，采用简单的声明式配置，增量编译快，工作流有明确取舍。",
+      "name": "Brunch",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:fusebox": {
+      "kind": "entry",
+      "hash": "284e0f2f9315db50",
+      "zh": "快速构建系统，融合 webpack、JSPM 和 SystemJS 的能力，并提供一流的 TypeScript 支持。",
+      "name": "FuseBox",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:pkg": {
+      "kind": "entry",
+      "hash": "ce8de64d80da8ae0",
+      "zh": "把你的 Node.js 项目打包成可执行文件。",
+      "name": "pkg",
+      "sectionId": "up-build-tools"
+    },
+    "e:up-build-tools:vite": {
+      "kind": "entry",
+      "hash": "9a2e5c5e1495d6be",
+      "zh": "前端构建工具，支持模块热替换和静态资源打包。",
+      "name": "Vite",
+      "sectionId": "up-build-tools"
+    },
+    "h:up-hardware": {
+      "kind": "heading",
+      "hash": "b76ab65957a69ff5",
+      "zh": "硬件",
+      "original": "Hardware"
+    },
+    "e:up-hardware:johnny-five": {
+      "kind": "entry",
+      "hash": "00bf1971570ee0d5",
+      "zh": "基于 Firmata 的 Arduino 框架。",
+      "name": "johnny-five",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:serialport": {
+      "kind": "entry",
+      "hash": "1d1b03c2ba51e02f",
+      "zh": "读写串口。",
+      "name": "serialport",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:usb": {
+      "kind": "entry",
+      "hash": "418b2583478faa71",
+      "zh": "USB 库。",
+      "name": "usb",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:i2c-bus": {
+      "kind": "entry",
+      "hash": "ec0e58b0917aa08a",
+      "zh": "I2C 串行总线访问。",
+      "name": "i2c-bus",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:onoff": {
+      "kind": "entry",
+      "hash": "f3653b6acf935f9c",
+      "zh": "GPIO 访问与中断检测。",
+      "name": "onoff",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:spi-device": {
+      "kind": "entry",
+      "hash": "8e9aedac86bd4d98",
+      "zh": "SPI 串行总线访问。",
+      "name": "spi-device",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:pigpio": {
+      "kind": "entry",
+      "hash": "ae326f04b8393736",
+      "zh": "在树莓派上实现快速的 GPIO、PWM、舵机控制、状态变更通知和中断处理。",
+      "name": "pigpio",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:gps": {
+      "kind": "entry",
+      "hash": "dc4ee90ff15eba05",
+      "zh": "用于处理 GPS 接收器的 NMEA 解析器。",
+      "name": "gps",
+      "sectionId": "up-hardware"
+    },
+    "e:up-hardware:modbus-serial": {
+      "kind": "entry",
+      "hash": "0c4cff59b12e6314",
+      "zh": "MODBUS-RTU（串口与 TCP）的纯 JavaScript 实现。",
+      "name": "modbus-serial",
+      "sectionId": "up-hardware"
+    },
+    "h:up-templating": {
+      "kind": "heading",
+      "hash": "200be3445e2bde1e",
+      "zh": "模板引擎",
+      "original": "Templating"
+    },
+    "e:up-templating:marko": {
+      "kind": "entry",
+      "hash": "1f80dbff290cadb6",
+      "zh": "基于 HTML 的模板引擎，把模板编译为 CommonJS 模块，支持流式输出、异步渲染和自定义标签。",
+      "name": "marko",
+      "sectionId": "up-templating"
+    },
+    "e:up-templating:nunjucks": {
+      "kind": "entry",
+      "hash": "db26efa8aa753b52",
+      "zh": "支持继承、异步控制等功能的模板引擎（灵感来自 jinja2）。",
+      "name": "nunjucks",
+      "sectionId": "up-templating"
+    },
+    "e:up-templating:handlebars-js": {
+      "kind": "entry",
+      "hash": "68c570f8a80f9184",
+      "zh": "Mustache 模板的超集，增加了 helper 和更高级的块等强大功能。",
+      "name": "handlebars.js",
+      "sectionId": "up-templating"
+    },
+    "e:up-templating:ejs": {
+      "kind": "entry",
+      "hash": "c552749b3a2f9369",
+      "zh": "简单、不设限的模板语言。",
+      "name": "EJS",
+      "sectionId": "up-templating"
+    },
+    "e:up-templating:pug": {
+      "kind": "entry",
+      "hash": "8370f277750ab351",
+      "zh": "深受 Haml 影响的高性能模板引擎。",
+      "name": "Pug",
+      "sectionId": "up-templating"
+    },
+    "h:up-web-frameworks": {
+      "kind": "heading",
+      "hash": "c47588b6a89ed33f",
+      "zh": "Web 框架",
+      "original": "Web frameworks"
+    },
+    "e:up-web-frameworks:fastify": {
+      "kind": "entry",
+      "hash": "41fa1f5368141d10",
+      "zh": "快速、低开销的 Web 框架。",
+      "name": "Fastify",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:next-js": {
+      "kind": "entry",
+      "hash": "ed941fc90bb9108f",
+      "zh": "用于服务端渲染的通用 JavaScript Web 应用的极简框架。",
+      "name": "Next.js",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:nuxt-js": {
+      "kind": "entry",
+      "hash": "860abf1400cc16f9",
+      "zh": "用于服务端渲染 Vue.js 应用的极简框架。",
+      "name": "Nuxt.js",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:hapi": {
+      "kind": "entry",
+      "hash": "e121be258b084449",
+      "zh": "用于构建应用和服务的框架。",
+      "name": "Hapi",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:micro": {
+      "kind": "entry",
+      "hash": "edbd72801ac8afa8",
+      "zh": "采用异步方式的极简微服务框架。",
+      "name": "Micro",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:koa": {
+      "kind": "entry",
+      "hash": "074abe22cb984fbe",
+      "zh": "由 Express 背后的团队设计，目标是成为更小、更具表现力、也更健壮的 Web 应用与 API 基础。",
+      "name": "Koa",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:express": {
+      "kind": "entry",
+      "hash": "4344fbfa693e8e0e",
+      "zh": "Web 应用框架，提供一整套健壮的功能，用于构建单页、多页和混合式 Web 应用。",
+      "name": "Express",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:feathers": {
+      "kind": "entry",
+      "hash": "83d21f77f3b24f83",
+      "zh": "秉承 Express 精神的微服务框架。",
+      "name": "Feathers",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:loopback": {
+      "kind": "entry",
+      "hash": "03e672ff8817d0d6",
+      "zh": "强大的框架，用于创建 REST API 并轻松连接后端数据源。",
+      "name": "LoopBack",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:meteor": {
+      "kind": "entry",
+      "hash": "42cd263d7b376723",
+      "zh": "超简单、数据库无处不在、数据在网络上流动的纯 JavaScript Web 框架。（你可能还会喜欢 awesome-meteor）",
+      "name": "Meteor",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:restify": {
+      "kind": "entry",
+      "hash": "6a3188a5b2245e09",
+      "zh": "让你构建正确的 REST Web 服务。",
+      "name": "Restify",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:thinkjs": {
+      "kind": "entry",
+      "hash": "228dd71a5c4f5a99",
+      "zh": "支持 ES2015+、WebSockets 和 REST API 的框架。",
+      "name": "ThinkJS",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:actionhero": {
+      "kind": "entry",
+      "hash": "837ababf2292d166",
+      "zh": "用于为 TCP socket、WebSockets 和 HTTP 客户端构建可复用、可扩展 API 的框架。",
+      "name": "ActionHero",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:seneca": {
+      "kind": "entry",
+      "hash": "f63a8789d1e70906",
+      "zh": "编写微服务的工具集。",
+      "name": "seneca",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:adonisjs": {
+      "kind": "entry",
+      "hash": "94944162349e98fc",
+      "zh": "面向 Node.js 的真正 MVC 框架，建立在依赖注入和 IoC 容器的坚实基础之上。",
+      "name": "AdonisJs",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:moleculer": {
+      "kind": "entry",
+      "hash": "c5855ac26998dd9e",
+      "zh": "快速而强大的微服务框架。",
+      "name": "Moleculer",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:nest": {
+      "kind": "entry",
+      "hash": "1ff625e41d69a77c",
+      "zh": "受 Angular 启发，用于构建高效、可扩展的服务端应用。",
+      "name": "Nest",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:typegraphql": {
+      "kind": "entry",
+      "hash": "80449256f6b19e03",
+      "zh": "用 TypeScript、类和装饰器创建 GraphQL API 的现代框架。",
+      "name": "TypeGraphQL",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:tinyhttp": {
+      "kind": "entry",
+      "hash": "8af7d289afd93944",
+      "zh": "现代、快速、类似 Express 的 Web 框架。",
+      "name": "Tinyhttp",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:marble-js": {
+      "kind": "entry",
+      "hash": "d9c7b63699479535",
+      "zh": "基于 TypeScript 和 RxJS 的函数式响应式框架，用于构建服务端应用。",
+      "name": "Marble.js",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:lad": {
+      "kind": "entry",
+      "hash": "b4e4eb1f7f8a6f33",
+      "zh": "由前 Express TC 成员和 Koa 成员打造的框架，集 Web、API、任务与代理服务器于一体。",
+      "name": "Lad",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:ts-ed": {
+      "kind": "entry",
+      "hash": "a6331a963b51c111",
+      "zh": "直观的 TypeScript 框架，可在 Express.js 或 Koa.js 之上构建服务端应用。",
+      "name": "Ts.ED",
+      "sectionId": "up-web-frameworks"
+    },
+    "e:up-web-frameworks:hono": {
+      "kind": "entry",
+      "hash": "36c205077060c260",
+      "zh": "小巧快速的 Web 框架。",
+      "name": "Hono",
+      "sectionId": "up-web-frameworks"
+    },
+    "h:up-documentation": {
+      "kind": "heading",
+      "hash": "9e9cf3221a302462",
+      "zh": "文档",
+      "original": "Documentation"
+    },
+    "e:up-documentation:documentation-js": {
+      "kind": "entry",
+      "hash": "43985a8020caa381",
+      "zh": "API 文档生成器，支持 ES2015+ 和 Flow 注解。",
+      "name": "documentation.js",
+      "sectionId": "up-documentation"
+    },
+    "e:up-documentation:docco": {
+      "kind": "entry",
+      "hash": "f86c0c4eb070576b",
+      "zh": "文档生成器，生成的 HTML 文档会把注释与代码交替呈现。",
+      "name": "Docco",
+      "sectionId": "up-documentation"
+    },
+    "e:up-documentation:jsdoc": {
+      "kind": "entry",
+      "hash": "2ca5a9af4443160b",
+      "zh": "类似 JavaDoc 或 PHPDoc 的 API 文档生成器。",
+      "name": "JSDoc",
+      "sectionId": "up-documentation"
+    },
+    "e:up-documentation:docusaurus": {
+      "kind": "entry",
+      "hash": "ea77bf4ea01e8909",
+      "zh": "借助 React 和 Markdown 的文档网站生成器，自带翻译和版本管理功能。",
+      "name": "Docusaurus",
+      "sectionId": "up-documentation"
+    },
+    "h:up-filesystem": {
+      "kind": "heading",
+      "hash": "092fe85f5c2e6226",
+      "zh": "文件系统",
+      "original": "Filesystem"
+    },
+    "e:up-filesystem:del": {
+      "kind": "entry",
+      "hash": "331bb7c7ad87b1af",
+      "zh": "使用 glob 删除文件或文件夹。",
+      "name": "del",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:globby": {
+      "kind": "entry",
+      "hash": "672abac6c49c34e6",
+      "zh": "按 glob 匹配文件，支持多种模式。",
+      "name": "globby",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:chokidar": {
+      "kind": "entry",
+      "hash": "ddbbe9d8e6df0330",
+      "zh": "文件系统监视器，可稳定 `fs.watch` 和 `fs.watchFile` 的事件，在 macOS 上还会使用原生 fsevents。",
+      "name": "chokidar",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:find-up": {
+      "kind": "entry",
+      "hash": "feb34ea66922eb8d",
+      "zh": "逐级向上查找父目录来定位文件。",
+      "name": "find-up",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:proper-lockfile": {
+      "kind": "entry",
+      "hash": "46957faf858d2f25",
+      "zh": "跨进程、跨机器的锁文件工具。",
+      "name": "proper-lockfile",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:load-json-file": {
+      "kind": "entry",
+      "hash": "fa1231c5dc82b4e8",
+      "zh": "读取并解析 JSON 文件。",
+      "name": "load-json-file",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:write-json-file": {
+      "kind": "entry",
+      "hash": "84491741357435a8",
+      "zh": "把 JSON 序列化后原子地写入文件。",
+      "name": "write-json-file",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:fs-write-stream-atomic": {
+      "kind": "entry",
+      "hash": "dbb94ff4fcd9f41d",
+      "zh": "类似 `fs.createWriteStream()`，但写入是原子的。",
+      "name": "fs-write-stream-atomic",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:filenamify": {
+      "kind": "entry",
+      "hash": "dae3ea1dada4d7a6",
+      "zh": "把字符串转换为合法的文件名。",
+      "name": "filenamify",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:istextorbinary": {
+      "kind": "entry",
+      "hash": "5bf0afdf964cb881",
+      "zh": "判断文件是文本还是二进制。",
+      "name": "istextorbinary",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:fs-jetpack": {
+      "kind": "entry",
+      "hash": "5204f921668c0af9",
+      "zh": "完全重新设计的文件系统 API，让日常使用更顺手。",
+      "name": "fs-jetpack",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:fs-extra": {
+      "kind": "entry",
+      "hash": "ab088500822967bd",
+      "zh": "为 `fs` 模块补充额外方法。",
+      "name": "fs-extra",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:package-directory": {
+      "kind": "entry",
+      "hash": "9f9e18f41d530850",
+      "zh": "查找 npm 包的根目录。",
+      "name": "package-directory",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:filehound": {
+      "kind": "entry",
+      "hash": "6e83f3ed469a6363",
+      "zh": "灵活、链式流畅的文件系统搜索接口。",
+      "name": "filehound",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:move-file": {
+      "kind": "entry",
+      "hash": "6d323faf8ae2580c",
+      "zh": "移动文件，跨设备也能用。",
+      "name": "move-file",
+      "sectionId": "up-filesystem"
+    },
+    "e:up-filesystem:tempy": {
+      "kind": "entry",
+      "hash": "6df6cd76c1032343",
+      "zh": "获取随机的临时文件或目录路径。",
+      "name": "tempy",
+      "sectionId": "up-filesystem"
+    },
+    "h:up-control-flow": {
+      "kind": "heading",
+      "hash": "ac3c5834f77ae59c",
+      "zh": "控制流",
+      "original": "Control flow"
+    },
+    "e:up-control-flow:pify": {
+      "kind": "entry",
+      "hash": "30edafb8ac55bc88",
+      "zh": "把回调风格的函数 Promise 化。",
+      "name": "pify",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:delay": {
+      "kind": "entry",
+      "hash": "9cf55ec01faf5373",
+      "zh": "让 Promise 延迟指定时间。",
+      "name": "delay",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:promise-memoize": {
+      "kind": "entry",
+      "hash": "a8397cf84b3d77de",
+      "zh": "缓存返回 Promise 的函数结果，支持过期和预取。",
+      "name": "promise-memoize",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:valvelet": {
+      "kind": "entry",
+      "hash": "b67d47304a69f657",
+      "zh": "限制返回 Promise 的函数的执行频率。",
+      "name": "valvelet",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:p-map": {
+      "kind": "entry",
+      "hash": "251e38f4a9adeee1",
+      "zh": "并发地对 Promise 做映射。",
+      "name": "p-map",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:rxjs": {
+      "kind": "entry",
+      "hash": "7e83581c1637563f",
+      "zh": "响应式编程。",
+      "name": "RxJS",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:observable-to-promise": {
+      "kind": "entry",
+      "hash": "406656ebaec72b22",
+      "zh": "把 Observable 转换为 Promise。",
+      "name": "observable-to-promise",
+      "sectionId": "up-control-flow"
+    },
+    "e:up-control-flow:highland-js": {
+      "kind": "entry",
+      "hash": "ce54b9bcbe36c020",
+      "zh": "仅用标准 JavaScript 和类 Node 的 Stream，就能轻松管理同步与异步代码。",
+      "name": "Highland.js",
+      "sectionId": "up-control-flow"
+    },
+    "h:up-streams": {
+      "kind": "heading",
+      "hash": "74985da267c6803b",
+      "zh": "流",
+      "original": "Streams"
+    },
+    "e:up-streams:get-stream": {
+      "kind": "entry",
+      "hash": "8fb5a754559f8bc1",
+      "zh": "把流读取为字符串或 buffer。",
+      "name": "get-stream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:from2": {
+      "kind": "entry",
+      "hash": "c34068e8a72e6fe2",
+      "zh": "ReadableStream 的便捷封装，受 `through2` 启发。",
+      "name": "from2",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:into-stream": {
+      "kind": "entry",
+      "hash": "fefd36ff24c20ea8",
+      "zh": "把 buffer、字符串、数组或对象转换为流。",
+      "name": "into-stream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:duplexify": {
+      "kind": "entry",
+      "hash": "c061b64536ec3b9c",
+      "zh": "把可写流和可读流合并为一个 streams2 双工流。",
+      "name": "duplexify",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:pumpify": {
+      "kind": "entry",
+      "hash": "5512f83e61763b40",
+      "zh": "把一组流合并成一个双工流。",
+      "name": "pumpify",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:peek-stream": {
+      "kind": "entry",
+      "hash": "a76e6d3b17d461ca",
+      "zh": "转换流，可先窥视第一行再决定如何解析。",
+      "name": "peek-stream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:binary-split": {
+      "kind": "entry",
+      "hash": "e3f41ed7dd88886b",
+      "zh": "按换行符（或任意分隔符）切分的流。",
+      "name": "binary-split",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:byline": {
+      "kind": "entry",
+      "hash": "e2c0211f3e5cf2e3",
+      "zh": "超简单的逐行流读取器。",
+      "name": "byline",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:first-chunk-stream": {
+      "kind": "entry",
+      "hash": "0d924fcb8ef63d46",
+      "zh": "转换流中的第一个数据块。",
+      "name": "first-chunk-stream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:pad-stream": {
+      "kind": "entry",
+      "hash": "0a27677bf68ab32b",
+      "zh": "为流中的每一行填充。",
+      "name": "pad-stream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:multistream": {
+      "kind": "entry",
+      "hash": "5ed7281099e4251f",
+      "zh": "把多个流合并成一个流。",
+      "name": "multistream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:readable-stream": {
+      "kind": "entry",
+      "hash": "568db9badce102e6",
+      "zh": "核心中 Streams2 与 Streams3 实现的镜像。",
+      "name": "readable-stream",
+      "sectionId": "up-streams"
+    },
+    "e:up-streams:through2-concurrent": {
+      "kind": "entry",
+      "hash": "84fc2ca30e9ca0c2",
+      "zh": "并发转换对象流。",
+      "name": "through2-concurrent",
+      "sectionId": "up-streams"
+    },
+    "h:up-real-time": {
+      "kind": "heading",
+      "hash": "cc63552558f8b09d",
+      "zh": "实时",
+      "original": "Real-time"
+    },
+    "e:up-real-time:μwebsockets": {
+      "kind": "entry",
+      "hash": "a8c48fc07c26445b",
+      "zh": "高度可扩展的 WebSocket 服务器与客户端库。",
+      "name": "μWebSockets",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:socket-io": {
+      "kind": "entry",
+      "hash": "06e7c758f2906256",
+      "zh": "实现实时、双向、基于事件的通信。",
+      "name": "Socket.io",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:faye": {
+      "kind": "entry",
+      "hash": "a019a6f7cef74397",
+      "zh": "基于 Bayeux 协议的实时客户端-服务器消息总线。",
+      "name": "Faye",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:socketcluster": {
+      "kind": "entry",
+      "hash": "50edeb46aa0ee221",
+      "zh": "可扩展的 HTTP + WebSocket 引擎，能运行在多个 CPU 核心上。",
+      "name": "SocketCluster",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:primus": {
+      "kind": "entry",
+      "hash": "78e9bb96dbe92c59",
+      "zh": "实时框架的抽象层，避免被单一模块锁定。",
+      "name": "Primus",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:deepstream-io": {
+      "kind": "entry",
+      "hash": "d94e952edd31d27e",
+      "zh": "可扩展的实时微服务框架。",
+      "name": "deepstream.io",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:kalm": {
+      "kind": "entry",
+      "hash": "fe4649dee24a54c6",
+      "zh": "底层 socket 路由与中间件框架。",
+      "name": "Kalm",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:mqtt-js": {
+      "kind": "entry",
+      "hash": "a6f4de90e4615fb6",
+      "zh": "MQTT 客户端——一种运行在 TCP/IP 之上的发布订阅消息协议。",
+      "name": "MQTT.js",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:rpc-websockets": {
+      "kind": "entry",
+      "hash": "9eece8320b6d495b",
+      "zh": "基于 WebSockets 的 JSON-RPC 2.0 实现。",
+      "name": "rpc-websockets",
+      "sectionId": "up-real-time"
+    },
+    "e:up-real-time:aedes": {
+      "kind": "entry",
+      "hash": "9f61f7a4e53755bc",
+      "zh": "精简的 MQTT 服务器，可运行在任何流服务器上。",
+      "name": "Aedes",
+      "sectionId": "up-real-time"
+    },
+    "h:up-image": {
+      "kind": "heading",
+      "hash": "50e19fda0d5b4b74",
+      "zh": "图像",
+      "original": "Image"
+    },
+    "e:up-image:sharp": {
+      "kind": "entry",
+      "hash": "71f6f636f14c6945",
+      "zh": "用于调整 JPEG、PNG、WebP 和 TIFF 图像尺寸的最快模块。",
+      "name": "sharp",
+      "sectionId": "up-image"
+    },
+    "e:up-image:image-type": {
+      "kind": "entry",
+      "hash": "70f88d1ebc3f75e8",
+      "zh": "检测图像的类型。",
+      "name": "image-type",
+      "sectionId": "up-image"
+    },
+    "e:up-image:image-dimensions": {
+      "kind": "entry",
+      "hash": "dbab669ac7799350",
+      "zh": "获取图像的尺寸。",
+      "name": "image-dimensions",
+      "sectionId": "up-image"
+    },
+    "e:up-image:lwip": {
+      "kind": "entry",
+      "hash": "afa4d3a12d81a85c",
+      "zh": "轻量级图像处理器，无需 ImageMagick。",
+      "name": "lwip",
+      "sectionId": "up-image"
+    },
+    "e:up-image:pica": {
+      "kind": "entry",
+      "hash": "29d7f5beb3495cca",
+      "zh": "纯 JS 实现的高质量快速缩放（lanczos3）。在不能有像素化时，可替代 canvas 的 `drawImage()`。",
+      "name": "pica",
+      "sectionId": "up-image"
+    },
+    "e:up-image:jimp": {
+      "kind": "entry",
+      "hash": "9f6eef5b032afc8c",
+      "zh": "纯 JavaScript 的图像处理。",
+      "name": "jimp",
+      "sectionId": "up-image"
+    },
+    "e:up-image:qrcode": {
+      "kind": "entry",
+      "hash": "76a0d765bb614a79",
+      "zh": "二维码和条形码生成器。",
+      "name": "qrcode",
+      "sectionId": "up-image"
+    },
+    "e:up-image:imagescript": {
+      "kind": "entry",
+      "hash": "690d7f5654776e27",
+      "zh": "用 JavaScript 进行图像处理，并借助 WebAssembly 提升性能。",
+      "name": "ImageScript",
+      "sectionId": "up-image"
+    },
+    "h:up-text": {
+      "kind": "heading",
+      "hash": "c3328c39b0e29f78",
+      "zh": "文本",
+      "original": "Text"
+    },
+    "e:up-text:iconv-lite": {
+      "kind": "entry",
+      "hash": "5a153c3bb99d4ad7",
+      "zh": "转换字符编码。",
+      "name": "iconv-lite",
+      "sectionId": "up-text"
+    },
+    "e:up-text:string-length": {
+      "kind": "entry",
+      "hash": "2f4e0628952f9f7b",
+      "zh": "获取字符串的真实长度：正确计算 astral 符号，并忽略 ANSI 转义码。",
+      "name": "string-length",
+      "sectionId": "up-text"
+    },
+    "e:up-text:camelcase": {
+      "kind": "entry",
+      "hash": "7fb7d7484fbe2a17",
+      "zh": "把以短横线、点、下划线或空格分隔的字符串转换为 camelCase：foo-bar → fooBar。",
+      "name": "camelcase",
+      "sectionId": "up-text"
+    },
+    "e:up-text:escape-string-regexp": {
+      "kind": "entry",
+      "hash": "41fe535ed33a240b",
+      "zh": "转义正则表达式的特殊字符。",
+      "name": "escape-string-regexp",
+      "sectionId": "up-text"
+    },
+    "e:up-text:splice-string": {
+      "kind": "entry",
+      "hash": "8fee25de1e3f3d09",
+      "zh": "像 `Array#splice` 一样删除或替换字符串的一部分。",
+      "name": "splice-string",
+      "sectionId": "up-text"
+    },
+    "e:up-text:indent-string": {
+      "kind": "entry",
+      "hash": "5662080352c42332",
+      "zh": "为字符串中的每一行添加缩进。",
+      "name": "indent-string",
+      "sectionId": "up-text"
+    },
+    "e:up-text:strip-indent": {
+      "kind": "entry",
+      "hash": "352040492504f8b4",
+      "zh": "去掉字符串每一行开头的空白。",
+      "name": "strip-indent",
+      "sectionId": "up-text"
+    },
+    "e:up-text:detect-indent": {
+      "kind": "entry",
+      "hash": "eb7b3f643a1a5d43",
+      "zh": "检测代码的缩进。",
+      "name": "detect-indent",
+      "sectionId": "up-text"
+    },
+    "e:up-text:he": {
+      "kind": "entry",
+      "hash": "35a615a842d7b648",
+      "zh": "HTML 实体编码/解码器。",
+      "name": "he",
+      "sectionId": "up-text"
+    },
+    "e:up-text:i18n-node": {
+      "kind": "entry",
+      "hash": "750d31a684b4f17c",
+      "zh": "简单的翻译模块，使用动态 JSON 存储。",
+      "name": "i18n-node",
+      "sectionId": "up-text"
+    },
+    "e:up-text:babelfish": {
+      "kind": "entry",
+      "hash": "d524441a493ed1c5",
+      "zh": "i18n 库，处理复数时语法非常简单。",
+      "name": "babelfish",
+      "sectionId": "up-text"
+    },
+    "e:up-text:matcher": {
+      "kind": "entry",
+      "hash": "354264eea95b713f",
+      "zh": "简单的通配符匹配。",
+      "name": "matcher",
+      "sectionId": "up-text"
+    },
+    "e:up-text:unhomoglyph": {
+      "kind": "entry",
+      "hash": "75a7c8c8a444abba",
+      "zh": "规范化视觉上相似的 Unicode 字符。",
+      "name": "unhomoglyph",
+      "sectionId": "up-text"
+    },
+    "e:up-text:i18next": {
+      "kind": "entry",
+      "hash": "3eb0b42d5e9dbc52",
+      "zh": "国际化框架。",
+      "name": "i18next",
+      "sectionId": "up-text"
+    },
+    "e:up-text:nanoid": {
+      "kind": "entry",
+      "hash": "3b1a287f9272f978",
+      "zh": "小巧、安全、URL 友好且唯一的字符串 ID 生成器。",
+      "name": "nanoid",
+      "sectionId": "up-text"
+    },
+    "e:up-text:stegcloak": {
+      "kind": "entry",
+      "hash": "5a9601992cf69de1",
+      "zh": "把机密信息藏在明处的字符串里。",
+      "name": "StegCloak",
+      "sectionId": "up-text"
+    },
+    "h:up-number": {
+      "kind": "heading",
+      "hash": "b7baa1d40c4ea29a",
+      "zh": "数字",
+      "original": "Number"
+    },
+    "e:up-number:random-int": {
+      "kind": "entry",
+      "hash": "24bc495a34986799",
+      "zh": "生成随机整数。",
+      "name": "random-int",
+      "sectionId": "up-number"
+    },
+    "e:up-number:random-float": {
+      "kind": "entry",
+      "hash": "1d05e0a5aa65db23",
+      "zh": "生成随机浮点数。",
+      "name": "random-float",
+      "sectionId": "up-number"
+    },
+    "e:up-number:unique-random": {
+      "kind": "entry",
+      "hash": "c51b053249dd6cba",
+      "zh": "生成连续不重复的随机数。",
+      "name": "unique-random",
+      "sectionId": "up-number"
+    },
+    "e:up-number:round-to": {
+      "kind": "entry",
+      "hash": "f87a3fbec175f2f9",
+      "zh": "把数字四舍五入到指定的小数位数：1.234 → 1.2。",
+      "name": "round-to",
+      "sectionId": "up-number"
+    },
+    "h:up-math": {
+      "kind": "heading",
+      "hash": "3edf0df49942da6d",
+      "zh": "数学",
+      "original": "Math"
+    },
+    "e:up-math:ndarray": {
+      "kind": "entry",
+      "hash": "ebcc59e198f91105",
+      "zh": "多维数组。",
+      "name": "ndarray",
+      "sectionId": "up-math"
+    },
+    "e:up-math:mathjs": {
+      "kind": "entry",
+      "hash": "c34efc8990a1d2e7",
+      "zh": "功能广泛的数学库。",
+      "name": "mathjs",
+      "sectionId": "up-math"
+    },
+    "e:up-math:math-clamp": {
+      "kind": "entry",
+      "hash": "d1f82f376d1a2a04",
+      "zh": "把一个数字限制在区间内。",
+      "name": "math-clamp",
+      "sectionId": "up-math"
+    },
+    "e:up-math:algebra": {
+      "kind": "entry",
+      "hash": "b9b0896dac6ec8e0",
+      "zh": "代数结构。",
+      "name": "algebra",
+      "sectionId": "up-math"
+    },
+    "e:up-math:multimath": {
+      "kind": "entry",
+      "hash": "d2185ca4e737d731",
+      "zh": "在 WebAssembly 和 JS 中实现快速图像运算的核心。",
+      "name": "multimath",
+      "sectionId": "up-math"
+    },
+    "h:up-date": {
+      "kind": "heading",
+      "hash": "eb9a4bc1c0c153e4",
+      "zh": "日期",
+      "original": "Date"
+    },
+    "e:up-date:luxon": {
+      "kind": "entry",
+      "hash": "c65a530ebf84d285",
+      "zh": "处理日期和时间的库。",
+      "name": "Luxon",
+      "sectionId": "up-date"
+    },
+    "e:up-date:date-fns": {
+      "kind": "entry",
+      "hash": "30720a107be4feab",
+      "zh": "现代日期工具。",
+      "name": "date-fns",
+      "sectionId": "up-date"
+    },
+    "e:up-date:day-js": {
+      "kind": "entry",
+      "hash": "0d15820d25ba26e2",
+      "zh": "Moment.js 的不可变日期库替代品。",
+      "name": "Day.js",
+      "sectionId": "up-date"
+    },
+    "e:up-date:dateformat": {
+      "kind": "entry",
+      "hash": "e838b97b0de7b028",
+      "zh": "日期格式化。",
+      "name": "dateformat",
+      "sectionId": "up-date"
+    },
+    "e:up-date:tz-format": {
+      "kind": "entry",
+      "hash": "003a106e90520067",
+      "zh": "按带时区的格式输出日期：2015-11-30T10:40:35+01:00。",
+      "name": "tz-format",
+      "sectionId": "up-date"
+    },
+    "e:up-date:cctz": {
+      "kind": "entry",
+      "hash": "2e181b2a555936c9",
+      "zh": "快速解析、格式化日期并转换时区。",
+      "name": "cctz",
+      "sectionId": "up-date"
+    },
+    "h:up-url": {
+      "kind": "heading",
+      "hash": "0e2d9b0777a485c1",
+      "zh": "URL",
+      "original": "URL"
+    },
+    "e:up-url:normalize-url": {
+      "kind": "entry",
+      "hash": "e137023d418ee0fc",
+      "zh": "规范化 URL。",
+      "name": "normalize-url",
+      "sectionId": "up-url"
+    },
+    "e:up-url:humanize-url": {
+      "kind": "entry",
+      "hash": "cf19b5e84119f6af",
+      "zh": "让 URL 更易读：https://sindresorhus.com → sindresorhus.com。",
+      "name": "humanize-url",
+      "sectionId": "up-url"
+    },
+    "e:up-url:url-unshort": {
+      "kind": "entry",
+      "hash": "fbe00d91c1b5bbd0",
+      "zh": "展开短 URL。",
+      "name": "url-unshort",
+      "sectionId": "up-url"
+    },
+    "e:up-url:speakingurl": {
+      "kind": "entry",
+      "hash": "5d6e84a56fc807c0",
+      "zh": "对字符串做音译并生成 slug。",
+      "name": "speakingurl",
+      "sectionId": "up-url"
+    },
+    "e:up-url:linkify-it": {
+      "kind": "entry",
+      "hash": "cd3789171cb68551",
+      "zh": "完整支持 Unicode 的链接模式检测器。",
+      "name": "linkify-it",
+      "sectionId": "up-url"
+    },
+    "e:up-url:url-pattern": {
+      "kind": "entry",
+      "hash": "9991bf6b482974e5",
+      "zh": "用于 URL 及其他字符串的匹配模式，比正则表达式更简单。",
+      "name": "url-pattern",
+      "sectionId": "up-url"
+    },
+    "e:up-url:embedza": {
+      "kind": "entry",
+      "hash": "09d7769ff05cf732",
+      "zh": "利用 oEmbed、Open Graph 和 meta 标签的信息，从 URL 生成 HTML 片段或内嵌内容。",
+      "name": "embedza",
+      "sectionId": "up-url"
+    },
+    "h:up-data-validation": {
+      "kind": "heading",
+      "hash": "ac512b2277dc12fb",
+      "zh": "数据校验",
+      "original": "Data validation"
+    },
+    "e:up-data-validation:joi": {
+      "kind": "entry",
+      "hash": "a0a61578f53aa2d3",
+      "zh": "面向 JavaScript 对象的模式描述语言与校验器。",
+      "name": "joi",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:is-my-json-valid": {
+      "kind": "entry",
+      "hash": "e284dffad2f89f08",
+      "zh": "利用代码生成实现极快速度的 JSON Schema 校验器。",
+      "name": "is-my-json-valid",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:property-validator": {
+      "kind": "entry",
+      "hash": "aee4a199fffb8b53",
+      "zh": "为 Express 提供简单的属性校验。",
+      "name": "property-validator",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:schema-inspector": {
+      "kind": "entry",
+      "hash": "7669b42b7039d4c6",
+      "zh": "JSON API 的清理与校验。",
+      "name": "schema-inspector",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:ajv": {
+      "kind": "entry",
+      "hash": "2ee6982421e57a93",
+      "zh": "最快的 JSON Schema 校验器，支持 v5、v6 和 v7 提案。",
+      "name": "ajv",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:superstruct": {
+      "kind": "entry",
+      "hash": "e0cae9cd7045472a",
+      "zh": "在 JavaScript（以及 TypeScript）中校验数据的简单、可组合方式。",
+      "name": "Superstruct",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:yup": {
+      "kind": "entry",
+      "hash": "6b426dd251bd74ae",
+      "zh": "对象 schema 校验。",
+      "name": "yup",
+      "sectionId": "up-data-validation"
+    },
+    "e:up-data-validation:zod": {
+      "kind": "entry",
+      "hash": "51a00c8b421148a4",
+      "zh": "以 TypeScript 为先、带静态类型推断的 schema 校验。",
+      "name": "zod",
+      "sectionId": "up-data-validation"
+    },
+    "h:up-parsing": {
+      "kind": "heading",
+      "hash": "7294d33710169103",
+      "zh": "解析",
+      "original": "Parsing"
+    },
+    "e:up-parsing:remark": {
+      "kind": "entry",
+      "hash": "7e9e11e76f691272",
+      "zh": "由插件驱动的 Markdown 处理器。",
+      "name": "remark",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:markdown-it": {
+      "kind": "entry",
+      "hash": "0a47b5fb7222fedb",
+      "zh": "100% 支持 CommonMark 的 Markdown 解析器，带扩展和语法插件。",
+      "name": "markdown-it",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:parse5": {
+      "kind": "entry",
+      "hash": "5cc7bcde71039b73",
+      "zh": "快速、功能完整且符合规范的 HTML 解析器。",
+      "name": "parse5",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:parcel-css": {
+      "kind": "entry",
+      "hash": "b93cf7a99e4b5edd",
+      "zh": "用 Rust 编写的 CSS 解析、转换与压缩工具。",
+      "name": "@parcel/css",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:strip-json-comments": {
+      "kind": "entry",
+      "hash": "0fd35369e9f6f4d9",
+      "zh": "去除 JSON 中的注释。",
+      "name": "strip-json-comments",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:strip-css-comments": {
+      "kind": "entry",
+      "hash": "0df9152aaf5ab418",
+      "zh": "去除 CSS 中的注释。",
+      "name": "strip-css-comments",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:parse-json": {
+      "kind": "entry",
+      "hash": "00a6462bc8b0ec21",
+      "zh": "解析 JSON，并给出更有帮助的错误信息。",
+      "name": "parse-json",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:uri-js": {
+      "kind": "entry",
+      "hash": "7f1766462d76c33e",
+      "zh": "URL 改写。",
+      "name": "URI.js",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:jsonstream": {
+      "kind": "entry",
+      "hash": "5f1e54e060c9d84e",
+      "zh": "流式的 `JSON.parse` 与 `stringify`。",
+      "name": "JSONStream",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:neat-csv": {
+      "kind": "entry",
+      "hash": "1038d395dbd29866",
+      "zh": "快速的 CSV 解析器。为上述工具提供回调接口。",
+      "name": "neat-csv",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:csv-parser": {
+      "kind": "entry",
+      "hash": "dd28893b991d0b45",
+      "zh": "追求比其它同类都更快的流式 CSV 解析器。",
+      "name": "csv-parser",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:peg-js": {
+      "kind": "entry",
+      "hash": "8a9e02a29b472f16",
+      "zh": "简单的解析器生成器，生成的解析器速度快、错误报告清晰。",
+      "name": "PEG.js",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:x-ray": {
+      "kind": "entry",
+      "hash": "2d7ff8a6526ca642",
+      "zh": "网页抓取工具。",
+      "name": "x-ray",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:nearley": {
+      "kind": "entry",
+      "hash": "2b6cdf123878a720",
+      "zh": "面向 JavaScript 的简单、快速、强大的解析方案。",
+      "name": "nearley",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:binary-extract": {
+      "kind": "entry",
+      "hash": "899d5dd770a4c96a",
+      "zh": "从 JSON 缓冲区中取出某个值，无需解析整个内容。",
+      "name": "binary-extract",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:stylecow": {
+      "kind": "entry",
+      "hash": "14cae9e64605ee85",
+      "zh": "解析、操作并转换现代 CSS，使其兼容所有浏览器。可通过插件扩展。",
+      "name": "Stylecow",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:js-yaml": {
+      "kind": "entry",
+      "hash": "de359b56e781e2d7",
+      "zh": "速度极快的 YAML 解析器。",
+      "name": "js-yaml",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:xml2js": {
+      "kind": "entry",
+      "hash": "e77431560f3afcfe",
+      "zh": "把 XML 转换为 JavaScript 对象的转换器。",
+      "name": "xml2js",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:jison": {
+      "kind": "entry",
+      "hash": "0742f36818f763ed",
+      "zh": "友好的 JavaScript 解析器生成器，与 Bison、Yacc 等一脉相承。",
+      "name": "Jison",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:google-libphonenumber": {
+      "kind": "entry",
+      "hash": "a3d38ea0ee8aa0c0",
+      "zh": "解析、格式化、存储并校验电话号码。",
+      "name": "google-libphonenumber",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:ref": {
+      "kind": "entry",
+      "hash": "bfaeee91c73212a4",
+      "zh": "在 Buffer 中读写结构化二进制数据。",
+      "name": "ref",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:xlsx-populate": {
+      "kind": "entry",
+      "hash": "0ebb574a27479df1",
+      "zh": "读写 Excel XLSX 文件。",
+      "name": "xlsx-populate",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:chevrotain": {
+      "kind": "entry",
+      "hash": "082d0815ab943c7f",
+      "zh": "面向 JavaScript 的速度极快、功能丰富的解析器构建工具包。",
+      "name": "Chevrotain",
+      "sectionId": "up-parsing"
+    },
+    "e:up-parsing:fast-xml-parser": {
+      "kind": "entry",
+      "hash": "e41ed156f5198a67",
+      "zh": "校验并解析 XML。",
+      "name": "fast-xml-parser",
+      "sectionId": "up-parsing"
+    },
+    "h:up-humanize": {
+      "kind": "heading",
+      "hash": "cc1dd34eb8f685e8",
+      "zh": "可读化",
+      "original": "Humanize"
+    },
+    "e:up-humanize:pretty-bytes": {
+      "kind": "entry",
+      "hash": "d778273dc8160ff8",
+      "zh": "把字节数转换成人类可读的字符串：1337 → 1.34 kB。",
+      "name": "pretty-bytes",
+      "sectionId": "up-humanize"
+    },
+    "e:up-humanize:pretty-ms": {
+      "kind": "entry",
+      "hash": "efc8d3a1c9409ef6",
+      "zh": "把毫秒数转换成人类可读的字符串：1337000000 → 15d 11h 23m 20s。",
+      "name": "pretty-ms",
+      "sectionId": "up-humanize"
+    },
+    "e:up-humanize:ms": {
+      "kind": "entry",
+      "hash": "0b6b9595d6d79862",
+      "zh": "小巧的毫秒转换工具。",
+      "name": "ms",
+      "sectionId": "up-humanize"
+    },
+    "e:up-humanize:pretty-error": {
+      "kind": "entry",
+      "hash": "1e39fff5b5061f55",
+      "zh": "更清爽的错误信息。",
+      "name": "pretty-error",
+      "sectionId": "up-humanize"
+    },
+    "e:up-humanize:read-art": {
+      "kind": "entry",
+      "hash": "b55ba6db77ec72aa",
+      "zh": "从任意页面提取可读内容。",
+      "name": "read-art",
+      "sectionId": "up-humanize"
+    },
+    "h:up-compression": {
+      "kind": "heading",
+      "hash": "46ead4045fbadbc2",
+      "zh": "压缩",
+      "original": "Compression"
+    },
+    "e:up-compression:yazl": {
+      "kind": "entry",
+      "hash": "a4a0f9158fc2d05a",
+      "zh": "ZIP 压缩。",
+      "name": "yazl",
+      "sectionId": "up-compression"
+    },
+    "e:up-compression:yauzl": {
+      "kind": "entry",
+      "hash": "a005531853efec47",
+      "zh": "解压 ZIP。",
+      "name": "yauzl",
+      "sectionId": "up-compression"
+    },
+    "e:up-compression:archiver": {
+      "kind": "entry",
+      "hash": "4bfd76b868da9459",
+      "zh": "用于生成归档文件的流式接口，支持 ZIP 和 TAR。",
+      "name": "Archiver",
+      "sectionId": "up-compression"
+    },
+    "e:up-compression:pako": {
+      "kind": "entry",
+      "hash": "7c8d478e1d551d57",
+      "zh": "移植到纯 js 的高速 zlib 实现（deflate、inflate、gzip）。",
+      "name": "pako",
+      "sectionId": "up-compression"
+    },
+    "e:up-compression:tar-stream": {
+      "kind": "entry",
+      "hash": "ca89c0db93a903e1",
+      "zh": "流式的 tar 解析器与生成器。另见 tar-fs。",
+      "name": "tar-stream",
+      "sectionId": "up-compression"
+    },
+    "h:up-network": {
+      "kind": "heading",
+      "hash": "53ebc572b4a44802",
+      "zh": "网络",
+      "original": "Network"
+    },
+    "e:up-network:get-port": {
+      "kind": "entry",
+      "hash": "4f95802f64130ec6",
+      "zh": "获取一个可用端口。",
+      "name": "get-port",
+      "sectionId": "up-network"
+    },
+    "e:up-network:ipify": {
+      "kind": "entry",
+      "hash": "059192ee9d7dfab8",
+      "zh": "获取你的公网 IP 地址。",
+      "name": "ipify",
+      "sectionId": "up-network"
+    },
+    "e:up-network:getmac": {
+      "kind": "entry",
+      "hash": "495d1e80cc3ec240",
+      "zh": "获取本机的 MAC 地址。",
+      "name": "getmac",
+      "sectionId": "up-network"
+    },
+    "e:up-network:dhcp": {
+      "kind": "entry",
+      "hash": "1f2fc94473d0b616",
+      "zh": "DHCP 客户端与服务器。",
+      "name": "DHCP",
+      "sectionId": "up-network"
+    },
+    "e:up-network:netcat": {
+      "kind": "entry",
+      "hash": "d4070de7d25d8a12",
+      "zh": "用纯 JS 移植的 Netcat。",
+      "name": "netcat",
+      "sectionId": "up-network"
+    },
+    "h:up-database": {
+      "kind": "heading",
+      "hash": "61074f1c958d6cdd",
+      "zh": "数据库",
+      "original": "Database"
+    },
+    "e:up-database:postgresql": {
+      "kind": "entry",
+      "hash": "23a115b22432adb8",
+      "zh": "PostgreSQL 客户端。提供纯 JavaScript 与原生 libpq 绑定。",
+      "name": "PostgreSQL",
+      "sectionId": "up-database"
+    },
+    "e:up-database:redis": {
+      "kind": "entry",
+      "hash": "1901f988f748b6ee",
+      "zh": "Redis 客户端。",
+      "name": "Redis",
+      "sectionId": "up-database"
+    },
+    "e:up-database:levelup": {
+      "kind": "entry",
+      "hash": "5333287b2762e444",
+      "zh": "LevelDB 数据库。",
+      "name": "LevelUP",
+      "sectionId": "up-database"
+    },
+    "e:up-database:mysql": {
+      "kind": "entry",
+      "hash": "a2f178c5251a073c",
+      "zh": "MySQL 客户端。",
+      "name": "MySQL",
+      "sectionId": "up-database"
+    },
+    "e:up-database:couchdb-nano": {
+      "kind": "entry",
+      "hash": "2fa61c9a5547174c",
+      "zh": "CouchDB 客户端。",
+      "name": "couchdb-nano",
+      "sectionId": "up-database"
+    },
+    "e:up-database:aerospike": {
+      "kind": "entry",
+      "hash": "5441f3e5d2aae17d",
+      "zh": "Aerospike 客户端。",
+      "name": "Aerospike",
+      "sectionId": "up-database"
+    },
+    "e:up-database:couchbase": {
+      "kind": "entry",
+      "hash": "a9650fb53f0fe3a1",
+      "zh": "Couchbase 客户端。",
+      "name": "Couchbase",
+      "sectionId": "up-database"
+    },
+    "e:up-database:mongodb": {
+      "kind": "entry",
+      "hash": "0a1218ec8911ca9d",
+      "zh": "MongoDB 驱动。",
+      "name": "MongoDB",
+      "sectionId": "up-database"
+    },
+    "e:up-database:sequelize": {
+      "kind": "entry",
+      "hash": "debeccb8b9ad3596",
+      "zh": "多方言 ORM。支持 PostgreSQL、SQLite、MySQL 等。",
+      "name": "Sequelize",
+      "sectionId": "up-database"
+    },
+    "e:up-database:bookshelf": {
+      "kind": "entry",
+      "hash": "223bdecb505fd567",
+      "zh": "风格类似 Backbone.js、面向 PostgreSQL、MySQL 和 SQLite3 的 ORM。",
+      "name": "Bookshelf",
+      "sectionId": "up-database"
+    },
+    "e:up-database:mongoose": {
+      "kind": "entry",
+      "hash": "af1f89b011c47c10",
+      "zh": "优雅的 MongoDB 对象建模。",
+      "name": "Mongoose",
+      "sectionId": "up-database"
+    },
+    "e:up-database:waterline": {
+      "kind": "entry",
+      "hash": "74bd1b05c3a4960c",
+      "zh": "与数据存储无关的工具，大幅简化与一个或多个数据库的交互。",
+      "name": "Waterline",
+      "sectionId": "up-database"
+    },
+    "e:up-database:openrecord": {
+      "kind": "entry",
+      "hash": "f5f8a69da7ba043e",
+      "zh": "面向 PostgreSQL、MySQL、SQLite3 和 RESTful 数据存储的 ORM，类似 ActiveRecord。",
+      "name": "OpenRecord",
+      "sectionId": "up-database"
+    },
+    "e:up-database:pg-promise": {
+      "kind": "entry",
+      "hash": "8da95ae6ec4d3207",
+      "zh": "使用 Promise 编写原生 SQL 的 PostgreSQL 框架。",
+      "name": "pg-promise",
+      "sectionId": "up-database"
+    },
+    "e:up-database:slonik": {
+      "kind": "entry",
+      "hash": "6e5e11cb3c561177",
+      "zh": "具备严格类型、详细日志和断言的 PostgreSQL 客户端。",
+      "name": "slonik",
+      "sectionId": "up-database"
+    },
+    "e:up-database:objection-js": {
+      "kind": "entry",
+      "hash": "d465cb4f7d99b0ed",
+      "zh": "构建在 SQL 查询构建器 Knex 之上的轻量 ORM。",
+      "name": "Objection.js",
+      "sectionId": "up-database"
+    },
+    "e:up-database:typeorm": {
+      "kind": "entry",
+      "hash": "1db47e49d4ff8a4c",
+      "zh": "面向 PostgreSQL、MariaDB、MySQL、SQLite 等的 ORM。",
+      "name": "TypeORM",
+      "sectionId": "up-database"
+    },
+    "e:up-database:mikroorm": {
+      "kind": "entry",
+      "hash": "9a39b3fff3160370",
+      "zh": "基于 Data Mapper、Unit of Work 和 Identity Map 模式的 TypeScript ORM。支持 MongoDB、PostgreSQL、MySQL 和 SQLite。",
+      "name": "MikroORM",
+      "sectionId": "up-database"
+    },
+    "e:up-database:prisma": {
+      "kind": "entry",
+      "hash": "3e138dd5b24d11a1",
+      "zh": "现代化的数据库访问方式（ORM 的替代方案）。在 TypeScript 中自动生成、类型安全的查询构建器。支持 PostgreSQL、MySQL 和 SQLite。",
+      "name": "Prisma",
+      "sectionId": "up-database"
+    },
+    "e:up-database:drizzle-orm": {
+      "kind": "entry",
+      "hash": "a9985a261f2f5029",
+      "zh": "支持 PostgreSQL 等多种数据库的 TypeScript ORM。",
+      "name": "Drizzle ORM",
+      "sectionId": "up-database"
+    },
+    "e:up-database:knex": {
+      "kind": "entry",
+      "hash": "c4dea751bc7f9a16",
+      "zh": "面向 PostgreSQL、MySQL 和 SQLite3 的查询构建器，设计上灵活、可移植、用起来顺手。",
+      "name": "Knex",
+      "sectionId": "up-database"
+    },
+    "e:up-database:nedb": {
+      "kind": "entry",
+      "hash": "241d7f658bd9fd5b",
+      "zh": "用 JavaScript 编写的嵌入式持久化数据库。",
+      "name": "NeDB",
+      "sectionId": "up-database"
+    },
+    "e:up-database:lowdb": {
+      "kind": "entry",
+      "hash": "94a8f8095ec71b97",
+      "zh": "由 Lodash 驱动的小型 JavaScript 数据库。",
+      "name": "Lowdb",
+      "sectionId": "up-database"
+    },
+    "e:up-database:keyv": {
+      "kind": "entry",
+      "hash": "5d7bf781d246cf64",
+      "zh": "简单的键值存储，支持多种后端。",
+      "name": "Keyv",
+      "sectionId": "up-database"
+    },
+    "e:up-database:finale": {
+      "kind": "entry",
+      "hash": "2c92610af85f586a",
+      "zh": "为 Sequelize 模型生成 RESTful 端点。",
+      "name": "Finale",
+      "sectionId": "up-database"
+    },
+    "e:up-database:database-js": {
+      "kind": "entry",
+      "hash": "572295de725d4b5f",
+      "zh": "为多种数据库提供类似 JDBC 连接的封装。",
+      "name": "database-js",
+      "sectionId": "up-database"
+    },
+    "e:up-database:mongo-seeding": {
+      "kind": "entry",
+      "hash": "edaa27d87b5319fb",
+      "zh": "用 JavaScript 和 JSON 文件填充 MongoDB 数据库。",
+      "name": "Mongo Seeding",
+      "sectionId": "up-database"
+    },
+    "e:up-database:databases": {
+      "kind": "entry",
+      "hash": "147ed799de6529d4",
+      "zh": "用纯 SQL 查询 PostgreSQL、MySQL 和 SQLite3，同时避免 SQL 注入风险。",
+      "name": "@databases",
+      "sectionId": "up-database"
+    },
+    "e:up-database:pg-mem": {
+      "kind": "entry",
+      "hash": "63037b86af71fa55",
+      "zh": "用于测试的内存 PostgreSQL 实例。",
+      "name": "pg-mem",
+      "sectionId": "up-database"
+    },
+    "h:up-testing": {
+      "kind": "heading",
+      "hash": "0820b32b206b7352",
+      "zh": "测试",
+      "original": "Testing"
+    },
+    "e:up-testing:ava": {
+      "kind": "entry",
+      "hash": "729cd10be195b685",
+      "zh": "面向未来的测试运行器。",
+      "name": "AVA",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:mocha": {
+      "kind": "entry",
+      "hash": "fdac09217084bf02",
+      "zh": "功能丰富的测试框架，让异步测试简单有趣。",
+      "name": "Mocha",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:nyc": {
+      "kind": "entry",
+      "hash": "c9b9fa9e4381d00e",
+      "zh": "基于 istanbul 的代码覆盖率工具，可处理子进程。",
+      "name": "nyc",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:tap": {
+      "kind": "entry",
+      "hash": "df9a93655bb2c4c1",
+      "zh": "TAP 测试框架。",
+      "name": "tap",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:tape": {
+      "kind": "entry",
+      "hash": "747b224e75986bd6",
+      "zh": "产出 TAP 的测试工具。",
+      "name": "tape",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:power-assert": {
+      "kind": "entry",
+      "hash": "d602a1ce2fafad79",
+      "zh": "通过标准 assert 接口提供描述性更强的断言信息。",
+      "name": "power-assert",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:mochify": {
+      "kind": "entry",
+      "hash": "56747f5ba1ef2d1d",
+      "zh": "结合 Browserify、Mocha、PhantomJS 和 WebDriver 做 TDD。",
+      "name": "Mochify",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:trevor": {
+      "kind": "entry",
+      "hash": "f6cbd561fb25d206",
+      "zh": "在多个 Node.js 版本上运行测试，无需手动切换版本，也无需推送到 Travis CI。",
+      "name": "trevor",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:loadtest": {
+      "kind": "entry",
+      "hash": "e832c5b643f9d748",
+      "zh": "为 Web 应用运行负载测试，并提供可自动化的 API。",
+      "name": "loadtest",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:sinon-js": {
+      "kind": "entry",
+      "hash": "bf39f2ce63b977a0",
+      "zh": "测试用的 spy、stub 与 mock。",
+      "name": "Sinon.JS",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:navit": {
+      "kind": "entry",
+      "hash": "97952e6100f52bd9",
+      "zh": "PhantomJS / SlimerJS 封装，简化浏览器测试脚本编写。",
+      "name": "navit",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:nock": {
+      "kind": "entry",
+      "hash": "6093fcd7fb534f72",
+      "zh": "HTTP mock 与预期断言。",
+      "name": "Nock",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:intern": {
+      "kind": "entry",
+      "hash": "9ca5818b583bf893",
+      "zh": "代码测试工具栈。",
+      "name": "intern",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:toxy": {
+      "kind": "entry",
+      "hash": "b9b7d6005eb40440",
+      "zh": "可定制的 HTTP 代理，用于模拟故障场景和网络条件。",
+      "name": "toxy",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:hook-std": {
+      "kind": "entry",
+      "hash": "79657aac901017a4",
+      "zh": "拦截并修改 stdout/stderr。",
+      "name": "hook-std",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:testen": {
+      "kind": "entry",
+      "hash": "e3063071a0f0fecd",
+      "zh": "借助 NVM 在本地为多个 Node.js 版本运行测试。",
+      "name": "testen",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:nightwatch": {
+      "kind": "entry",
+      "hash": "c734ac297064b302",
+      "zh": "基于 Selenium WebDriver 的自动化 UI 测试框架。",
+      "name": "Nightwatch",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:webdriverio": {
+      "kind": "entry",
+      "hash": "17755370b2ee645b",
+      "zh": "基于 WebDriver 协议的自动化测试。",
+      "name": "WebdriverIO",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:jest": {
+      "kind": "entry",
+      "hash": "53f4de76f7b28094",
+      "zh": "无痛的 JavaScript 测试。",
+      "name": "Jest",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:vitest": {
+      "kind": "entry",
+      "hash": "20579867b25c06f6",
+      "zh": "由 Vite 驱动的快速单元测试框架。",
+      "name": "Vitest",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:testcafe": {
+      "kind": "entry",
+      "hash": "03b4fdf8a7f0e743",
+      "zh": "自动化浏览器测试。",
+      "name": "TestCafe",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:abstruse": {
+      "kind": "entry",
+      "hash": "9960059f4ccf80b9",
+      "zh": "持续集成服务器。",
+      "name": "abstruse",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:codeceptjs": {
+      "kind": "entry",
+      "hash": "8d1643d2a5e04fca",
+      "zh": "端到端测试。",
+      "name": "CodeceptJS",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:puppeteer": {
+      "kind": "entry",
+      "hash": "8850b0628cd3f53a",
+      "zh": "无头 Chrome。",
+      "name": "Puppeteer",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:playwright": {
+      "kind": "entry",
+      "hash": "57461206bb43e0ca",
+      "zh": "用一套 API 驱动无头 Chromium、WebKit 和 Firefox。",
+      "name": "Playwright",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:nve": {
+      "kind": "entry",
+      "hash": "d64d5efa1f2b35be",
+      "zh": "在本地多个 Node.js 版本上运行任意命令。",
+      "name": "nve",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:axe-core": {
+      "kind": "entry",
+      "hash": "144f2caece096cfc",
+      "zh": "用于自动化 Web UI 测试的无障碍引擎。",
+      "name": "axe-core",
+      "sectionId": "up-testing"
+    },
+    "e:up-testing:testcontainers-node": {
+      "kind": "entry",
+      "hash": "2f1e6819e8d8bafe",
+      "zh": "提供常见数据库、Selenium 浏览器或任何可运行于 Docker 容器中的东西的轻量、一次性实例。",
+      "name": "testcontainers-node",
+      "sectionId": "up-testing"
+    },
+    "h:up-security": {
+      "kind": "heading",
+      "hash": "f25ce1b8a399bd86",
+      "zh": "安全",
+      "original": "Security"
+    },
+    "e:up-security:upash": {
+      "kind": "entry",
+      "hash": "a022eb096400d39e",
+      "zh": "为所有密码哈希算法提供统一 API。",
+      "name": "upash",
+      "sectionId": "up-security"
+    },
+    "e:up-security:themis": {
+      "kind": "entry",
+      "hash": "a3d5f891281c764d",
+      "zh": "多语言框架，让常见的加密方案易于使用：静态数据、带认证的数据交换、传输保护、身份认证等。",
+      "name": "themis",
+      "sectionId": "up-security"
+    },
+    "e:up-security:guardrails": {
+      "kind": "entry",
+      "hash": "441adbe50e8ea5b0",
+      "zh": "在 PR 中提供安全反馈的 GitHub 应用。",
+      "name": "GuardRails",
+      "sectionId": "up-security"
+    },
+    "e:up-security:rate-limiter-flexible": {
+      "kind": "entry",
+      "hash": "655f41982b6aaee4",
+      "zh": "防护暴力破解和 DDoS 攻击。",
+      "name": "rate-limiter-flexible",
+      "sectionId": "up-security"
+    },
+    "e:up-security:crypto-hash": {
+      "kind": "entry",
+      "hash": "89bc88de58dd0433",
+      "zh": "异步非阻塞哈希。",
+      "name": "crypto-hash",
+      "sectionId": "up-security"
+    },
+    "e:up-security:jose-simple": {
+      "kind": "entry",
+      "hash": "f49e93c57f40e241",
+      "zh": "使用 JOSE（JSON Object Signing and Encryption）标准加解密数据。",
+      "name": "jose-simple",
+      "sectionId": "up-security"
+    },
+    "h:up-benchmarking": {
+      "kind": "heading",
+      "hash": "6f3b2ca2746598a5",
+      "zh": "基准测试",
+      "original": "Benchmarking"
+    },
+    "e:up-benchmarking:benchmark-js": {
+      "kind": "entry",
+      "hash": "fc4014d717bb80fd",
+      "zh": "支持高精度计时器并返回具统计显著性结果的基准测试库。",
+      "name": "Benchmark.js",
+      "sectionId": "up-benchmarking"
+    },
+    "h:up-minifiers": {
+      "kind": "heading",
+      "hash": "c3343772e496a59c",
+      "zh": "代码压缩",
+      "original": "Minifiers"
+    },
+    "e:up-minifiers:babel-minify": {
+      "kind": "entry",
+      "hash": "20eaaf36e26b7668",
+      "zh": "基于 Babel 工具链、能识别 ES2015+ 的压缩工具。",
+      "name": "babel-minify",
+      "sectionId": "up-minifiers"
+    },
+    "e:up-minifiers:uglifyjs2": {
+      "kind": "entry",
+      "hash": "3e63c8a93a099c60",
+      "zh": "JavaScript 压缩工具。",
+      "name": "UglifyJS2",
+      "sectionId": "up-minifiers"
+    },
+    "e:up-minifiers:clean-css": {
+      "kind": "entry",
+      "hash": "5636647e123bec09",
+      "zh": "CSS 压缩工具。",
+      "name": "clean-css",
+      "sectionId": "up-minifiers"
+    },
+    "e:up-minifiers:minimize": {
+      "kind": "entry",
+      "hash": "5ff810468ffb7611",
+      "zh": "HTML 压缩工具。",
+      "name": "minimize",
+      "sectionId": "up-minifiers"
+    },
+    "e:up-minifiers:imagemin": {
+      "kind": "entry",
+      "hash": "db3182404552bec5",
+      "zh": "图片压缩工具。",
+      "name": "imagemin",
+      "sectionId": "up-minifiers"
+    },
+    "h:up-authentication": {
+      "kind": "heading",
+      "hash": "ee1acfa55eb1476c",
+      "zh": "身份认证",
+      "original": "Authentication"
+    },
+    "e:up-authentication:passport": {
+      "kind": "entry",
+      "hash": "5dd19cc96171a1fd",
+      "zh": "简单、不干扰应用结构的认证方案。",
+      "name": "Passport",
+      "sectionId": "up-authentication"
+    },
+    "e:up-authentication:grant": {
+      "kind": "entry",
+      "hash": "e335dc728e739aec",
+      "zh": "面向 Express、Koa、Hapi、Fastify、AWS Lambda、Azure、Google Cloud、Vercel 等的 OAuth 提供商支持。",
+      "name": "Grant",
+      "sectionId": "up-authentication"
+    },
+    "h:up-authorization": {
+      "kind": "heading",
+      "hash": "5e25ce007aa95ea2",
+      "zh": "授权",
+      "original": "Authorization"
+    },
+    "e:up-authorization:casl": {
+      "kind": "entry",
+      "hash": "556248d65aa63bc9",
+      "zh": "UI 与 API 通用的同构授权。",
+      "name": "CASL",
+      "sectionId": "up-authorization"
+    },
+    "e:up-authorization:node-casbin": {
+      "kind": "entry",
+      "hash": "17406e28eb3b301a",
+      "zh": "支持 ACL、RBAC、ABAC 等访问控制模型的授权库。",
+      "name": "node-casbin",
+      "sectionId": "up-authorization"
+    },
+    "h:up-email": {
+      "kind": "heading",
+      "hash": "84add5b295278758",
+      "zh": "邮件",
+      "original": "Email"
+    },
+    "e:up-email:nodemailer": {
+      "kind": "entry",
+      "hash": "99296fefe8e5bc04",
+      "zh": "处理邮件的最快方式。",
+      "name": "Nodemailer",
+      "sectionId": "up-email"
+    },
+    "e:up-email:emailjs": {
+      "kind": "entry",
+      "hash": "ded557e67bda1a07",
+      "zh": "向任意 SMTP 服务器发送带附件的纯文本/HTML 邮件。",
+      "name": "emailjs",
+      "sectionId": "up-email"
+    },
+    "e:up-email:email-templates": {
+      "kind": "entry",
+      "hash": "bc85f42f88e686db",
+      "zh": "创建、预览并发送自定义邮件模板。",
+      "name": "email-templates",
+      "sectionId": "up-email"
+    },
+    "e:up-email:mjml": {
+      "kind": "entry",
+      "hash": "7f6b5467d1072fae",
+      "zh": "为减轻响应式邮件制作之痛而设计的标记语言。",
+      "name": "MJML",
+      "sectionId": "up-email"
+    },
+    "e:up-email:forward-email": {
+      "kind": "entry",
+      "hash": "228067add08dc63c",
+      "zh": "开源、可自托管的邮件服务。",
+      "name": "Forward Email",
+      "sectionId": "up-email"
+    },
+    "h:up-job-queues": {
+      "kind": "heading",
+      "hash": "5fbd74a1b7017a93",
+      "zh": "任务队列",
+      "original": "Job queues"
+    },
+    "e:up-job-queues:bull": {
+      "kind": "entry",
+      "hash": "e0ab7291611dd8b0",
+      "zh": "持久化的任务与消息队列。",
+      "name": "bull",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:agenda": {
+      "kind": "entry",
+      "hash": "eb6eb5e6f5703a22",
+      "zh": "由 MongoDB 支持的任务调度。",
+      "name": "agenda",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:idoit": {
+      "kind": "entry",
+      "hash": "6b5a708cf9c25203",
+      "zh": "基于 Redis 的任务队列引擎，提供高级任务控制。",
+      "name": "idoit",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:node-resque": {
+      "kind": "entry",
+      "hash": "cdd5935a0b16d0e1",
+      "zh": "基于 Redis 的任务队列。",
+      "name": "node-resque",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:rsmq": {
+      "kind": "entry",
+      "hash": "0f9b3b91f3a29e3d",
+      "zh": "基于 Redis 的消息队列。",
+      "name": "rsmq",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:bee-queue": {
+      "kind": "entry",
+      "hash": "e5313c0acdf5dbf8",
+      "zh": "基于 Redis 的高性能任务队列。",
+      "name": "bee-queue",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:redissmq": {
+      "kind": "entry",
+      "hash": "a08ff46d75978c40",
+      "zh": "简单、高性能的 Redis 消息队列，支持实时监控。",
+      "name": "RedisSMQ",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:sqs-consumer": {
+      "kind": "entry",
+      "hash": "3b6a8d675520bc82",
+      "zh": "无需样板代码即可构建基于 Amazon Simple Queue Service (SQS) 的应用。",
+      "name": "sqs-consumer",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:better-queue": {
+      "kind": "entry",
+      "hash": "3650ad2192e2d92f",
+      "zh": "无法使用 Redis 时的简单高效任务队列。",
+      "name": "better-queue",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:bullmq": {
+      "kind": "entry",
+      "hash": "2cc5579460c1222d",
+      "zh": "持久化的任务与消息队列。",
+      "name": "bullmq",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:bree": {
+      "kind": "entry",
+      "hash": "f7993e342f1b7281",
+      "zh": "支持 worker 线程、cron、日期和自然语言语法的任务调度器。",
+      "name": "bree",
+      "sectionId": "up-job-queues"
+    },
+    "e:up-job-queues:graphile-worker": {
+      "kind": "entry",
+      "hash": "38f35fe0020333c0",
+      "zh": "高性能的 PostgreSQL 任务队列。",
+      "name": "graphile-worker",
+      "sectionId": "up-job-queues"
+    },
+    "h:up-nodejs-management": {
+      "kind": "heading",
+      "hash": "312549afce2bbc12",
+      "zh": "Node.js 版本管理",
+      "original": "Node.js management"
+    },
+    "e:up-nodejs-management:n": {
+      "kind": "entry",
+      "hash": "4f5adba43db30a0a",
+      "zh": "Node.js 版本管理。",
+      "name": "n",
+      "sectionId": "up-nodejs-management"
+    },
+    "e:up-nodejs-management:nave": {
+      "kind": "entry",
+      "hash": "0925dfe4884e6dab",
+      "zh": "Node.js 的虚拟环境。",
+      "name": "nave",
+      "sectionId": "up-nodejs-management"
+    },
+    "e:up-nodejs-management:nodeenv": {
+      "kind": "entry",
+      "hash": "ff499461caaeb3dc",
+      "zh": "兼容 Python virtualenv 的 Node.js 虚拟环境。",
+      "name": "nodeenv",
+      "sectionId": "up-nodejs-management"
+    },
+    "e:up-nodejs-management:nvm-for-windows": {
+      "kind": "entry",
+      "hash": "0993dbb5ac334662",
+      "zh": "面向 Windows 的版本管理。",
+      "name": "nvm for Windows",
+      "sectionId": "up-nodejs-management"
+    },
+    "e:up-nodejs-management:nodenv": {
+      "kind": "entry",
+      "hash": "6d0d089b7d1b94da",
+      "zh": "类似 Ruby 的 rbenv 的版本管理器，支持自动切换版本。",
+      "name": "nodenv",
+      "sectionId": "up-nodejs-management"
+    },
+    "e:up-nodejs-management:fnm": {
+      "kind": "entry",
+      "hash": "649034120f17f5eb",
+      "zh": "用 Rust 编写的跨平台 Node.js 版本管理器。",
+      "name": "fnm",
+      "sectionId": "up-nodejs-management"
+    },
+    "h:up-cross-platform-integration": {
+      "kind": "heading",
+      "hash": "98db1cd13377f5df",
+      "zh": "跨平台集成",
+      "original": "Cross-platform integration"
+    },
+    "e:up-cross-platform-integration:napi-rs": {
+      "kind": "entry",
+      "hash": "2eb67c23aa40fd1b",
+      "zh": "通过 Node-API 用 Rust 构建编译型 Node.js 附加组件的框架。",
+      "name": "napi-rs",
+      "sectionId": "up-cross-platform-integration"
+    },
+    "e:up-cross-platform-integration:neon": {
+      "kind": "entry",
+      "hash": "a48defbbc929c580",
+      "zh": "用 Rust 编写安全、快速的 Node.js 原生模块的绑定。",
+      "name": "Neon",
+      "sectionId": "up-cross-platform-integration"
+    },
+    "e:up-cross-platform-integration:edge-js": {
+      "kind": "entry",
+      "hash": "f30406a7e34eb2cb",
+      "zh": "在 Windows、macOS 和 Linux 上于同一进程内运行 .NET 与 Node.js 代码。",
+      "name": "Edge.js",
+      "sectionId": "up-cross-platform-integration"
+    },
+    "e:up-cross-platform-integration:dotnetjs": {
+      "kind": "entry",
+      "hash": "ebda4b171a1209a3",
+      "zh": "通过这个 .NET 互操作层在 Node.js 中使用 .NET 库。",
+      "name": "DotNetJS",
+      "sectionId": "up-cross-platform-integration"
+    },
+    "h:up-natural-language-processing": {
+      "kind": "heading",
+      "hash": "3d870e8535f0dbc4",
+      "zh": "自然语言处理",
+      "original": "Natural language processing"
+    },
+    "e:up-natural-language-processing:retext": {
+      "kind": "entry",
+      "hash": "3356f3ae28da1d5b",
+      "zh": "可扩展的自然语言系统。",
+      "name": "retext",
+      "sectionId": "up-natural-language-processing"
+    },
+    "e:up-natural-language-processing:franc": {
+      "kind": "entry",
+      "hash": "55f55a53e0e18be6",
+      "zh": "检测文本的语言。",
+      "name": "franc",
+      "sectionId": "up-natural-language-processing"
+    },
+    "e:up-natural-language-processing:leven": {
+      "kind": "entry",
+      "hash": "bf7aa7af9dd9e6b9",
+      "zh": "使用 Levenshtein 距离算法衡量两个字符串之间的差异。",
+      "name": "leven",
+      "sectionId": "up-natural-language-processing"
+    },
+    "e:up-natural-language-processing:natural": {
+      "kind": "entry",
+      "hash": "87ba4783e82564a6",
+      "zh": "自然语言工具集。",
+      "name": "natural",
+      "sectionId": "up-natural-language-processing"
+    },
+    "e:up-natural-language-processing:nlp-js": {
+      "kind": "entry",
+      "hash": "1bd4ec191d4d20df",
+      "zh": "构建机器人，具备实体抽取、情感分析、自动语言识别等能力。",
+      "name": "nlp.js",
+      "sectionId": "up-natural-language-processing"
+    },
+    "h:up-process-management": {
+      "kind": "heading",
+      "hash": "b8f71b096a37ec03",
+      "zh": "进程管理",
+      "original": "Process management"
+    },
+    "e:up-process-management:pm2": {
+      "kind": "entry",
+      "hash": "0454ff4e018cbda2",
+      "zh": "高级进程管理器。",
+      "name": "PM2",
+      "sectionId": "up-process-management"
+    },
+    "e:up-process-management:nodemon": {
+      "kind": "entry",
+      "hash": "8bb8bf67593f4c21",
+      "zh": "监视应用中的变更并自动重启服务器。",
+      "name": "nodemon",
+      "sectionId": "up-process-management"
+    },
+    "e:up-process-management:node-mac": {
+      "kind": "entry",
+      "hash": "89983c75fac2d7a6",
+      "zh": "把脚本作为原生 Mac 守护进程运行，并将日志写入 console 应用。",
+      "name": "node-mac",
+      "sectionId": "up-process-management"
+    },
+    "e:up-process-management:node-linux": {
+      "kind": "entry",
+      "hash": "8a8eb5f5527a7892",
+      "zh": "把脚本作为原生系统服务运行，并将日志写入 syslog。",
+      "name": "node-linux",
+      "sectionId": "up-process-management"
+    },
+    "e:up-process-management:node-windows": {
+      "kind": "entry",
+      "hash": "2cb2dc33d0943ab8",
+      "zh": "把脚本作为原生 Windows 服务运行，并将日志写入事件查看器。",
+      "name": "node-windows",
+      "sectionId": "up-process-management"
+    },
+    "e:up-process-management:supervisor": {
+      "kind": "entry",
+      "hash": "897adbceea735180",
+      "zh": "脚本崩溃时重启，或在 *.js 文件变更时重启。",
+      "name": "supervisor",
+      "sectionId": "up-process-management"
+    },
+    "e:up-process-management:phusion-passenger": {
+      "kind": "entry",
+      "hash": "06fb0c02725fb64b",
+      "zh": "可直接集成进 Nginx 的友好进程管理器。",
+      "name": "Phusion Passenger",
+      "sectionId": "up-process-management"
+    },
+    "h:up-automation": {
+      "kind": "heading",
+      "hash": "a15fde5173db39a4",
+      "zh": "自动化",
+      "original": "Automation"
+    },
+    "e:up-automation:robotjs": {
+      "kind": "entry",
+      "hash": "8804c5153b79b1ae",
+      "zh": "桌面自动化：控制鼠标、键盘并读取屏幕。",
+      "name": "robotjs",
+      "sectionId": "up-automation"
+    },
+    "e:up-automation:nut-js": {
+      "kind": "entry",
+      "hash": "b9480e6a5d1ff18f",
+      "zh": "跨平台原生 GUI 自动化/测试框架，具备图像匹配能力，可与 Jest 集成。",
+      "name": "nut.js",
+      "sectionId": "up-automation"
+    },
+    "h:up-ast": {
+      "kind": "heading",
+      "hash": "438963a0a200e932",
+      "zh": "AST",
+      "original": "AST"
+    },
+    "e:up-ast:acorn": {
+      "kind": "entry",
+      "hash": "a808a1baec9eccce",
+      "zh": "小巧快速的 JavaScript 解析器。",
+      "name": "Acorn",
+      "sectionId": "up-ast"
+    },
+    "e:up-ast:babel-parser": {
+      "kind": "entry",
+      "hash": "9b9c52201a6c0965",
+      "zh": "Babel 中使用的 JavaScript 解析器。",
+      "name": "babel-parser",
+      "sectionId": "up-ast"
+    },
+    "h:up-static-site-generators": {
+      "kind": "heading",
+      "hash": "7abc853561482cff",
+      "zh": "静态站点生成器",
+      "original": "Static site generators"
+    },
+    "e:up-static-site-generators:docpad": {
+      "kind": "entry",
+      "hash": "f948ec3aee9216ee",
+      "zh": "具备动态能力、拥有庞大插件生态的静态站点生成器。",
+      "name": "DocPad",
+      "sectionId": "up-static-site-generators"
+    },
+    "e:up-static-site-generators:docsify": {
+      "kind": "entry",
+      "hash": "ac3c011d26c95552",
+      "zh": "不生成静态 HTML 文件的 Markdown 文档站点生成器。",
+      "name": "docsify",
+      "sectionId": "up-static-site-generators"
+    },
+    "e:up-static-site-generators:charge": {
+      "kind": "entry",
+      "hash": "47b33438b43f40ba",
+      "zh": "使用 JSX 和 MDX、有明确主张的零配置静态站点生成器。",
+      "name": "Charge",
+      "sectionId": "up-static-site-generators"
+    },
+    "h:up-content-management-systems": {
+      "kind": "heading",
+      "hash": "3fdddb6eaab80bbf",
+      "zh": "内容管理系统",
+      "original": "Content management systems"
+    },
+    "e:up-content-management-systems:keystonejs": {
+      "kind": "entry",
+      "hash": "5781044c6a65fbc7",
+      "zh": "构建在 Express 和 MongoDB 之上的 CMS 与 Web 应用平台。",
+      "name": "KeystoneJS",
+      "sectionId": "up-content-management-systems"
+    },
+    "e:up-content-management-systems:apostrophecms": {
+      "kind": "entry",
+      "hash": "03adbdb72cd4a926",
+      "zh": "构建在 Express 和 MongoDB 之上、侧重直观的前端内容编辑与管理的 CMS。",
+      "name": "ApostropheCMS",
+      "sectionId": "up-content-management-systems"
+    },
+    "e:up-content-management-systems:strapi": {
+      "kind": "entry",
+      "hash": "1b18a85c15b912db",
+      "zh": "用于构建强大 API 的内容管理框架（headless CMS）。",
+      "name": "Strapi",
+      "sectionId": "up-content-management-systems"
+    },
+    "e:up-content-management-systems:factor": {
+      "kind": "entry",
+      "hash": "a2ab33df79950e33",
+      "zh": "Vue.js 仪表盘框架与 headless CMS。",
+      "name": "Factor",
+      "sectionId": "up-content-management-systems"
+    },
+    "e:up-content-management-systems:adminbro": {
+      "kind": "entry",
+      "hash": "2c714990dc0bbbb1",
+      "zh": "为所有资源自动生成带 CRUD 的管理面板。",
+      "name": "AdminBro",
+      "sectionId": "up-content-management-systems"
+    },
+    "e:up-content-management-systems:graphweaver": {
+      "kind": "entry",
+      "hash": "3293d5303f09995c",
+      "zh": "CMS 与 headless GraphQL API。",
+      "name": "Graphweaver",
+      "sectionId": "up-content-management-systems"
+    },
+    "h:up-forum": {
+      "kind": "heading",
+      "hash": "cf1d2c9702ec3c2c",
+      "zh": "论坛",
+      "original": "Forum"
+    },
+    "e:up-forum:nodebb": {
+      "kind": "entry",
+      "hash": "0de1f3c2dd47f637",
+      "zh": "面向现代 Web 的论坛平台。",
+      "name": "nodeBB",
+      "sectionId": "up-forum"
+    },
+    "h:up-blogging": {
+      "kind": "heading",
+      "hash": "c01390555d611c74",
+      "zh": "博客",
+      "original": "Blogging"
+    },
+    "e:up-blogging:ghost": {
+      "kind": "entry",
+      "hash": "ea74143adf2c555f",
+      "zh": "简单而强大的发布平台。",
+      "name": "Ghost",
+      "sectionId": "up-blogging"
+    },
+    "e:up-blogging:hexo": {
+      "kind": "entry",
+      "hash": "8ec30367a786f6f9",
+      "zh": "快速、简单而强大的博客框架。",
+      "name": "Hexo",
+      "sectionId": "up-blogging"
+    },
+    "h:up-weird": {
+      "kind": "heading",
+      "hash": "d53e619608eda460",
+      "zh": "奇趣",
+      "original": "Weird"
+    },
+    "e:up-weird:cows": {
+      "kind": "entry",
+      "hash": "873c26310007523b",
+      "zh": "ASCII 奶牛。",
+      "name": "cows",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:superb": {
+      "kind": "entry",
+      "hash": "bd1686c7f4eed3f6",
+      "zh": "获取诸如 superb 的词语。",
+      "name": "superb",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:cat-names": {
+      "kind": "entry",
+      "hash": "95f062ecbac53986",
+      "zh": "获取常见的猫咪名字。",
+      "name": "cat-names",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:dog-names": {
+      "kind": "entry",
+      "hash": "9eeb5a7825cc21d9",
+      "zh": "获取常见的狗狗名字。",
+      "name": "dog-names",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:superheroes": {
+      "kind": "entry",
+      "hash": "e0392d9a51f90228",
+      "zh": "获取超级英雄的名字。",
+      "name": "superheroes",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:supervillains": {
+      "kind": "entry",
+      "hash": "697ca4a60caf20f0",
+      "zh": "获取超级反派的名字。",
+      "name": "supervillains",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:cool-ascii-faces": {
+      "kind": "entry",
+      "hash": "dd24219b4607ca1c",
+      "zh": "获取一些酷炫的 ASCII 表情。",
+      "name": "cool-ascii-faces",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:cat-ascii-faces": {
+      "kind": "entry",
+      "hash": "16161ec8ff638889",
+      "zh": "(˄·͈༝·͈˄)◞ ̑̑ෆ⃛ (=ↀωↀ=)✧ (^・o・^)ノ”",
+      "name": "cat-ascii-faces",
+      "sectionId": "up-weird"
+    },
+    "e:up-weird:nerds": {
+      "kind": "entry",
+      "hash": "acc5503ca9da27da",
+      "zh": "获取 Harry Potter、Star Wars、Pokémon 等极客主题的数据。",
+      "name": "nerds",
+      "sectionId": "up-weird"
+    },
+    "h:up-serialization": {
+      "kind": "heading",
+      "hash": "89282363da677473",
+      "zh": "序列化",
+      "original": "Serialization"
+    },
+    "e:up-serialization:snappy": {
+      "kind": "entry",
+      "hash": "30d9569ed6040f99",
+      "zh": "Google Snappy 压缩库的原生绑定。",
+      "name": "snappy",
+      "sectionId": "up-serialization"
+    },
+    "e:up-serialization:protobuf": {
+      "kind": "entry",
+      "hash": "62b37ea8767f0dc3",
+      "zh": "Protocol Buffers 的实现。",
+      "name": "protobuf",
+      "sectionId": "up-serialization"
+    },
+    "e:up-serialization:compactr": {
+      "kind": "entry",
+      "hash": "28139609dd79f207",
+      "zh": "Compactr 协议的实现。",
+      "name": "compactr",
+      "sectionId": "up-serialization"
+    },
+    "h:up-miscellaneous": {
+      "kind": "heading",
+      "hash": "5f2cbd107037ed23",
+      "zh": "其他",
+      "original": "Miscellaneous"
+    },
+    "e:up-miscellaneous:execa": {
+      "kind": "entry",
+      "hash": "d2df0e06e4ba9857",
+      "zh": "更好的 `child_process`。",
+      "name": "execa",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:cheerio": {
+      "kind": "entry",
+      "hash": "35cad95435a0ae70",
+      "zh": "专为服务器端设计的快速、灵活、精简的核心 jQuery 实现。",
+      "name": "cheerio",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:open": {
+      "kind": "entry",
+      "hash": "e663f4dfc39573d1",
+      "zh": "打开网站、文件、可执行文件等。",
+      "name": "open",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:hasha": {
+      "kind": "entry",
+      "hash": "ce93c59ac50bea6c",
+      "zh": "让哈希变简单。可对 buffer、字符串、流或文件求哈希。",
+      "name": "hasha",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:dot-prop": {
+      "kind": "entry",
+      "hash": "8fe2a6d2bed00bee",
+      "zh": "用点路径从嵌套对象中取属性。",
+      "name": "dot-prop",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:onetime": {
+      "kind": "entry",
+      "hash": "c93a3952f9be0748",
+      "zh": "让函数只运行一次。",
+      "name": "onetime",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:mem": {
+      "kind": "entry",
+      "hash": "efdc902879711037",
+      "zh": "为函数做记忆化——一种通过缓存相同输入的结果来加速连续调用的优化技术。",
+      "name": "mem",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:strip-bom": {
+      "kind": "entry",
+      "hash": "14db729feb83afeb",
+      "zh": "从字符串、buffer 或流中去除 UTF-8 字节顺序标记（BOM）。",
+      "name": "strip-bom",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:os-locale": {
+      "kind": "entry",
+      "hash": "b10929521dd1948e",
+      "zh": "获取系统区域设置。",
+      "name": "os-locale",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:ssh2": {
+      "kind": "entry",
+      "hash": "0e9106234700f0f6",
+      "zh": "SSH2 客户端与服务器模块。",
+      "name": "ssh2",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:adit": {
+      "kind": "entry",
+      "hash": "2f48ee6007e77179",
+      "zh": "让 SSH 隧道变简单。",
+      "name": "adit",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:file-type": {
+      "kind": "entry",
+      "hash": "dfe37db6f63ffcda",
+      "zh": "检测 Buffer 的文件类型。",
+      "name": "file-type",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:bottleneck": {
+      "kind": "entry",
+      "hash": "f123e1b72b47f963",
+      "zh": "让限流变简单的速率限制器。",
+      "name": "Bottleneck",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:webworker-threads": {
+      "kind": "entry",
+      "hash": "8cdc2a79720af633",
+      "zh": "使用原生线程的轻量 Web Worker API 实现。",
+      "name": "webworker-threads",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:clipboardy": {
+      "kind": "entry",
+      "hash": "deb1bbecb5f88625",
+      "zh": "访问系统剪贴板（复制/粘贴）。",
+      "name": "clipboardy",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:node-pre-gyp": {
+      "kind": "entry",
+      "hash": "f8518ca7c0872c85",
+      "zh": "让从二进制文件发布和安装 Node.js C++ 附加组件变得简单。",
+      "name": "node-pre-gyp",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:opencv": {
+      "kind": "entry",
+      "hash": "54c5d8087fb899dd",
+      "zh": "OpenCV 绑定。事实上的计算机视觉库。",
+      "name": "opencv",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:dotenv": {
+      "kind": "entry",
+      "hash": "e596bc0a01c53e43",
+      "zh": "从 .env 文件加载环境变量。",
+      "name": "dotenv",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:semver": {
+      "kind": "entry",
+      "hash": "fa9903a9855f3c2b",
+      "zh": "语义化版本解析器。",
+      "name": "semver",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:nodegit": {
+      "kind": "entry",
+      "hash": "d816e6246695be4e",
+      "zh": "Git 的原生绑定。",
+      "name": "nodegit",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:json-strictify": {
+      "kind": "entry",
+      "hash": "9c682fc30bb4c71e",
+      "zh": "安全地把值序列化为 JSON，既不丢失数据也不会陷入死循环。",
+      "name": "json-strictify",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:jsdom": {
+      "kind": "entry",
+      "hash": "2386a91ac2c8193b",
+      "zh": "HTML 与 DOM 的 JavaScript 实现。",
+      "name": "jsdom",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:sindresorhus-is": {
+      "kind": "entry",
+      "hash": "ab1e18065f4f6912",
+      "zh": "对值做类型检查。",
+      "name": "@sindresorhus/is",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:env-dot-prop": {
+      "kind": "entry",
+      "hash": "f4f9410c147ece55",
+      "zh": "用点路径获取、设置或删除 process.env 的嵌套属性。",
+      "name": "env-dot-prop",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:node-video-lib": {
+      "kind": "entry",
+      "hash": "9382211260a848c7",
+      "zh": "纯 JavaScript 库，用于处理 MP4 和 FLV 视频文件，并为 HLS 流式传输生成 MPEG-TS 分片。",
+      "name": "node-video-lib",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:basic-ftp": {
+      "kind": "entry",
+      "hash": "7ff5bd54d656a684",
+      "zh": "FTP/FTPS 客户端。",
+      "name": "basic-ftp",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:cashify": {
+      "kind": "entry",
+      "hash": "4e55ff432be0ea4a",
+      "zh": "货币换算。",
+      "name": "cashify",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:genepi": {
+      "kind": "entry",
+      "hash": "2a9dc2d89a2d3386",
+      "zh": "从 C++ 代码自动生成 Node.js 原生附加组件。",
+      "name": "genepi",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:husky": {
+      "kind": "entry",
+      "hash": "7544c29fd99146c9",
+      "zh": "创建 Git 钩子脚本。",
+      "name": "husky",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:patch-package": {
+      "kind": "entry",
+      "hash": "d2b3ccbea5a89052",
+      "zh": "为 npm 依赖制作并保留修复补丁。",
+      "name": "patch-package",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:editly": {
+      "kind": "entry",
+      "hash": "8c3dc4c5b348d81f",
+      "zh": "声明式视频编辑 API。",
+      "name": "editly",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:wild-wild-path": {
+      "kind": "entry",
+      "hash": "db8dbac8b8e68836",
+      "zh": "支持通配符和正则的对象属性路径。",
+      "name": "wild-wild-path",
+      "sectionId": "up-miscellaneous"
+    },
+    "e:up-miscellaneous:uint8array-extras": {
+      "kind": "entry",
+      "hash": "9ee14260a348316b",
+      "zh": "处理 Uint8Array 和 Buffer 的实用工具。",
+      "name": "uint8array-extras",
+      "sectionId": "up-miscellaneous"
+    },
+    "h:up-package-manager": {
+      "kind": "heading",
+      "hash": "d71e5410c39b349e",
+      "zh": "包管理器",
+      "original": "Package Manager"
+    },
+    "e:up-package-manager:npm": {
+      "kind": "entry",
+      "hash": "326f82b74397be92",
+      "zh": "默认的包管理器。",
+      "name": "npm",
+      "sectionId": "up-package-manager"
+    },
+    "e:up-package-manager:pnpm": {
+      "kind": "entry",
+      "hash": "5f725b0aaf32e050",
+      "zh": "节省磁盘空间的包管理器。",
+      "name": "pnpm",
+      "sectionId": "up-package-manager"
+    },
+    "e:up-package-manager:yarn": {
+      "kind": "entry",
+      "hash": "22e294f1f92626d9",
+      "zh": "另一种包管理器。",
+      "name": "yarn",
+      "sectionId": "up-package-manager"
+    },
+    "e:up-package-manager:bun": {
+      "kind": "entry",
+      "hash": "8e71c39788b0895e",
+      "zh": "面向 JavaScript 和 TypeScript 应用的一体化工具包。",
+      "name": "bun",
+      "sectionId": "up-package-manager"
+    },
+    "h:up-resources": {
+      "kind": "heading",
+      "hash": "87df60de337fb588",
+      "zh": "资源",
+      "original": "Resources"
+    },
+    "h:up-tutorials": {
+      "kind": "heading",
+      "hash": "654171647baa6be8",
+      "zh": "教程",
+      "original": "Tutorials"
+    },
+    "e:up-tutorials:node-js-best-practices": {
+      "kind": "entry",
+      "hash": "be65197714c200a2",
+      "zh": "对 Node.js 最佳实践领域高排名内容的整理与精选，提供多种语言版本。",
+      "name": "Node.js Best Practices",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:nodeschool": {
+      "kind": "entry",
+      "hash": "afcd9bd4d372f652",
+      "zh": "通过互动课程学习 Node.js。",
+      "name": "Nodeschool",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:the-art-of-node": {
+      "kind": "entry",
+      "hash": "8acc4855d588f7ba",
+      "zh": "Node.js 入门。",
+      "name": "The Art of Node",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:module-best-practices": {
+      "kind": "entry",
+      "hash": "cfdc07dbc13854a7",
+      "zh": "编写新 npm 模块时的一些良好实践。",
+      "name": "module-best-practices",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:the-node-way": {
+      "kind": "entry",
+      "hash": "16088cd0c52474ff",
+      "zh": "一整套关于 Node.js 最佳实践与指导原则的理念，旨在编写可维护的模块、可扩展的应用，以及真正读起来舒服的代码。",
+      "name": "The Node Way",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:you-don-t-know-node-js": {
+      "kind": "entry",
+      "hash": "0e331f650ea40096",
+      "zh": "介绍 Node.js 核心特性与异步 JavaScript。",
+      "name": "You Don't Know Node.js",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:portable-node-js-guide": {
+      "kind": "entry",
+      "hash": "09f91b0b085b061a",
+      "zh": "编写可移植/跨平台 Node.js 代码的实用指南。",
+      "name": "Portable Node.js guide",
+      "sectionId": "up-tutorials"
+    },
+    "e:up-tutorials:build-a-real-web-app-with-no-frameworks": {
+      "kind": "entry",
+      "hash": "ce3eeeb3b1abf24a",
+      "zh": "一组视频教程/直播，教你用少量简单库和 Node.js 核心模块构建并部署一个真正上线的 Web 应用。",
+      "name": "Build a real web app with no frameworks",
+      "sectionId": "up-tutorials"
+    },
+    "h:up-discovery": {
+      "kind": "heading",
+      "hash": "3b3290c7fa38e899",
+      "zh": "发现",
+      "original": "Discovery"
+    },
+    "e:up-discovery:npms": {
+      "kind": "entry",
+      "hash": "8db3c8ed8bae23eb",
+      "zh": "出色的包搜索，借助大量指标深入分析包的质量。",
+      "name": "npms",
+      "sectionId": "up-discovery"
+    },
+    "e:up-discovery:npm-addict": {
+      "kind": "entry",
+      "hash": "18a3d5bb68c35220",
+      "zh": "每日一剂 npm 包。",
+      "name": "npm addict",
+      "sectionId": "up-discovery"
+    },
+    "h:up-articles": {
+      "kind": "heading",
+      "hash": "7c422841b7e39519",
+      "zh": "文章",
+      "original": "Articles"
+    },
+    "h:up-newsletters": {
+      "kind": "heading",
+      "hash": "9b70d325f251eb85",
+      "zh": "通讯",
+      "original": "Newsletters"
+    },
+    "e:up-newsletters:node-weekly": {
+      "kind": "entry",
+      "hash": "05fd50446b517701",
+      "zh": "每周通过电子邮件汇总 Node.js 新闻与文章。",
+      "name": "Node Weekly",
+      "sectionId": "up-newsletters"
+    },
+    "h:up-videos": {
+      "kind": "heading",
+      "hash": "56b71e89fb1079ca",
+      "zh": "视频",
+      "original": "Videos"
+    },
+    "e:up-videos:v8-garbage-collector": {
+      "kind": "entry",
+      "hash": "c78df31186cb3a3b",
+      "zh": "关于 V8 垃圾回收器的闲谈。",
+      "name": "V8 Garbage Collector",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:10-things-i-regret-about-node-js-by-ryan-dahl": {
+      "kind": "entry",
+      "hash": "80b128f98134aa47",
+      "zh": "Node.js 创造者就其部分局限所做的深刻演讲。",
+      "name": "10 Things I Regret About Node.js by Ryan Dahl",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:mastering-rest-apis-in-node-js-zero-to-hero": {
+      "kind": "entry",
+      "hash": "8bc64349c348b906",
+      "zh": "讲解如何用 Node.js 构建 REST API 的视频课程。",
+      "name": "Mastering REST APIs in Node.js: Zero-To-Hero",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:make-a-vanilla-node-js-rest-api": {
+      "kind": "entry",
+      "hash": "0e44b034db5bbc04",
+      "zh": "不使用 Express 之类的框架构建 REST API。",
+      "name": "Make a vanilla Node.js REST API",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:google-i-o-2009-v8-high-performance-javascript-engine": {
+      "kind": "entry",
+      "hash": "2ea1923e53228311",
+      "zh": "V8 架构的基础，以及它如何优化 JavaScript 执行。",
+      "name": "Google I/O 2009 - V8: High Performance JavaScript Engine",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:google-i-o-2012-breaking-the-javascript-speed-limit-with": {
+      "kind": "entry",
+      "hash": "a28b6e7eef7b8031",
+      "zh": "V8 如何优化 JavaScript 执行。",
+      "name": "Google I/O 2012 - Breaking the JavaScript Speed Limit with V8",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:google-i-o-2013-accelerating-oz-with-v8-follow-the-yello": {
+      "kind": "entry",
+      "hash": "28a6db74dde1d986",
+      "zh": "如何发现应用瓶颈，并借助 V8 知识优化性能。",
+      "name": "Google I/O 2013 - Accelerating Oz with V8: Follow the Yellow Brick Road to JavaScript Performance",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:node-js-internal-architecture-ignition-turbofan-libuv": {
+      "kind": "entry",
+      "hash": "85bc8f0c31f3bcb3",
+      "zh": "Node.js 内部如何运作，重点讲解 V8 和 libuv。",
+      "name": "Node.js Internal Architecture | Ignition, Turbofan, Libuv",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:introduction-to-libuv-what-s-a-unicorn-velociraptor": {
+      "kind": "entry",
+      "hash": "d59504ace842408a",
+      "zh": "libuv 的架构、线程池和事件循环，并结合其源码讲解。",
+      "name": "Introduction to libuv: What's a Unicorn Velociraptor?",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:libuv-cross-platform-asynchronous-i-o": {
+      "kind": "entry",
+      "hash": "5fb98470c7060c4a",
+      "zh": "深入讲解 libuv 架构，例如它在哪些地方实际使用了线程。",
+      "name": "libuv Cross platform asynchronous i/o",
+      "sectionId": "up-videos"
+    },
+    "e:up-videos:you-don-t-know-node-forwardjs-san-francisco": {
+      "kind": "entry",
+      "hash": "ded8c87a3c9bbb63",
+      "zh": "通过关于 V8、libuv、事件循环、模块、流和 cluster 的问答讲解 Node.js 内部机制。",
+      "name": "You Don't Know Node - ForwardJS San Francisco",
+      "sectionId": "up-videos"
+    },
+    "h:up-books": {
+      "kind": "heading",
+      "hash": "4a7fdd8c17425252",
+      "zh": "书籍",
+      "original": "Books"
+    },
+    "h:up-blogs": {
+      "kind": "heading",
+      "hash": "5ef4439786692eab",
+      "zh": "博客",
+      "original": "Blogs"
+    },
+    "e:up-blogs:webapplog-com": {
+      "kind": "entry",
+      "hash": "e76c9efdb09acbbd",
+      "zh": "来自《Practical Node.js》和《Pro Express.js》作者 Azat Mardan 的 Node.js 与 JavaScript 博客文章。",
+      "name": "webapplog.com",
+      "sectionId": "up-blogs"
+    },
+    "h:up-courses": {
+      "kind": "heading",
+      "hash": "a16536d78dc34897",
+      "zh": "课程",
+      "original": "Courses"
+    },
+    "e:up-courses:learn-to-build-apps-and-apis-with-node-js": {
+      "kind": "entry",
+      "hash": "a0412a112f304d60",
+      "zh": "Wes Bos 的视频课程。",
+      "name": "Learn to build apps and APIs with Node.js",
+      "sectionId": "up-courses"
+    },
+    "h:up-cheatsheets": {
+      "kind": "heading",
+      "hash": "681454598e219b17",
+      "zh": "速查表",
+      "original": "Cheatsheets"
+    },
+    "e:up-cheatsheets:stream-faqs": {
+      "kind": "entry",
+      "hash": "ed8b178954495ff2",
+      "zh": "解答关于流的常见问题，涵盖分页、事件等内容。",
+      "name": "Stream FAQs",
+      "sectionId": "up-cheatsheets"
+    },
+    "e:up-cheatsheets:strong-node-js": {
+      "kind": "entry",
+      "hash": "cb1fdb840743004f",
+      "zh": "Node.js Web 服务源码安全分析的检查清单。",
+      "name": "Strong Node.js",
+      "sectionId": "up-cheatsheets"
+    },
+    "h:up-tools": {
+      "kind": "heading",
+      "hash": "4fa8cc860c52b268",
+      "zh": "工具",
+      "original": "Tools"
+    },
+    "e:up-tools:octolinker": {
+      "kind": "entry",
+      "hash": "898d81f1468b67fb",
+      "zh": "Chrome 扩展，在 GitHub 上把 package.json、.js、.jsx、.coffee 和 .md 文件中的依赖变成链接。",
+      "name": "OctoLinker",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:npm-hub": {
+      "kind": "entry",
+      "hash": "ac173e5867819703",
+      "zh": "在仓库 readme 底部显示 npm 依赖的 Chrome 扩展。",
+      "name": "npm-hub",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:runkit": {
+      "kind": "entry",
+      "hash": "a6214c89deecfb94",
+      "zh": "在任意网站上嵌入 Node.js 环境。",
+      "name": "RunKit",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:github-npm-stats": {
+      "kind": "entry",
+      "hash": "b35327b6ac045558",
+      "zh": "在 GitHub 上显示 npm 下载统计的 Chrome 扩展。",
+      "name": "github-npm-stats",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:npm-semver-calculator": {
+      "kind": "entry",
+      "hash": "004135fd4b1e39ac",
+      "zh": "直观查看某个 semver 范围匹配包的哪些版本。",
+      "name": "npm semver calculator",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:codesandbox": {
+      "kind": "entry",
+      "hash": "a9a6b56f3d5190f8",
+      "zh": "在线 IDE 与原型设计。",
+      "name": "CodeSandbox",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:amplication": {
+      "kind": "entry",
+      "hash": "2bb9b3d8e5f98093",
+      "zh": "自动生成功能完整的应用。",
+      "name": "Amplication",
+      "sectionId": "up-tools"
+    },
+    "e:up-tools:runjs": {
+      "kind": "entry",
+      "hash": "98e8bc5d1d6de58e",
+      "zh": "桌面端 JavaScript 演练场。",
+      "name": "RunJS",
+      "sectionId": "up-tools"
+    },
+    "h:up-community": {
+      "kind": "heading",
+      "hash": "bfd58ee3a270f3a9",
+      "zh": "社区",
+      "original": "Community"
+    },
+    "h:up-miscellaneous-1": {
+      "kind": "heading",
+      "hash": "5f2cbd107037ed23",
+      "zh": "其他",
+      "original": "Miscellaneous"
+    },
+    "e:up-miscellaneous-1:nodebots": {
+      "kind": "entry",
+      "hash": "4be445826687e767",
+      "zh": "由 JavaScript 驱动的机器人。",
+      "name": "nodebots",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "e:up-miscellaneous-1:node-module-boilerplate": {
+      "kind": "entry",
+      "hash": "bc0f396d7bc831f7",
+      "zh": "用于快速开始创建 node 模块的样板。",
+      "name": "node-module-boilerplate",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "e:up-miscellaneous-1:modern-node": {
+      "kind": "entry",
+      "hash": "242898cf8963d9eb",
+      "zh": "使用 Jest、Prettier、ESLint 和 Standard 创建 node 模块的工具包。",
+      "name": "modern-node",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "e:up-miscellaneous-1:generator-nm": {
+      "kind": "entry",
+      "hash": "88fe843fa983f052",
+      "zh": "搭建 node 模块脚手架。",
+      "name": "generator-nm",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "e:up-miscellaneous-1:microsoft-node-js-guidelines": {
+      "kind": "entry",
+      "hash": "9991dbd79fd5a15b",
+      "zh": "在 Microsoft 平台上使用 Node.js 的技巧与资源。",
+      "name": "Microsoft Node.js Guidelines",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "e:up-miscellaneous-1:module-requests-ideas": {
+      "kind": "entry",
+      "hash": "3dd6d3f8598c9f70",
+      "zh": "请求你希望存在的 JavaScript 模块，或从中获取模块灵感。",
+      "name": "Module Requests & Ideas",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "e:up-miscellaneous-1:v8-perf": {
+      "kind": "entry",
+      "hash": "24000f74a25a9fc9",
+      "zh": "与 V8 及由此涉及的 Node.js 性能相关的笔记和资源。",
+      "name": "v8-perf",
+      "sectionId": "up-miscellaneous-1"
+    },
+    "h:up-related-lists": {
+      "kind": "heading",
+      "hash": "3008bb8ff15436b3",
+      "zh": "相关清单",
+      "original": "Related lists"
+    },
+    "e:up-related-lists:awesome-npm": {
+      "kind": "entry",
+      "hash": "7632e157f37a1572",
+      "zh": "使用 npm 的资源与技巧。",
+      "name": "awesome-npm",
+      "sectionId": "up-related-lists"
+    },
+    "e:up-related-lists:awesome-cross-platform-nodejs": {
+      "kind": "entry",
+      "hash": "7095574bbf7d46ca",
+      "zh": "编写和测试跨平台代码的资源。",
+      "name": "awesome-cross-platform-nodejs",
+      "sectionId": "up-related-lists"
+    }
+  }
+}

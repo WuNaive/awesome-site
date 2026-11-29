@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/tmcw/awesome-geojson",
+  "commit": "bf5b6cc01591a46be2ee8ce86f8cdfdd1b378c31",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "ef9e4f5d6b25694e81fb8d57903288f53d975f1c"
+  }
+}

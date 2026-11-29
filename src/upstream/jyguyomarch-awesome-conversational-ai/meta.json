@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/jyguyomarch/awesome-conversational-ai",
+  "commit": "929f529f38cef16c8e9e84a2c9044756fa576036",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "935e93eb9d5c50874c65f97d45f718b9a639f32b"
+  }
+}

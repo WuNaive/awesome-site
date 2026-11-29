@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/avajs/awesome-ava",
+  "commit": "854e6eee165a3edc2e9b1085e773e541d24c66eb",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "d22dceadbaaaa4c1950141e0f9eae9652b90a8f7"
+  }
+}

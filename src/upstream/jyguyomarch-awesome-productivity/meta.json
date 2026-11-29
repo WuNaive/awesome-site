@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/jyguyomarch/awesome-productivity",
+  "commit": "1d9833c2ac28c562e714ba38336a854be5cc3780",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "4706714f88f23dad75360e0b4b8ecd2eb88feeaa"
+  }
+}

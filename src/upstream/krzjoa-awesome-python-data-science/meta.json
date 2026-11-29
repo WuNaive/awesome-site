@@ -1,0 +1,47 @@
+{
+  "url": "https://github.com/krzjoa/awesome-python-data-science",
+  "commit": "6612257f3e38af232bd08eef25ffc53b92c1b72d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "img/R_big.png",
+    "img/alibi-detect.png",
+    "img/amd_big.png",
+    "img/echarts.png",
+    "img/gpu_big.png",
+    "img/keras_big.png",
+    "img/mxnet_big.png",
+    "img/pandas_big.png",
+    "img/py-datascience.png",
+    "img/pyecharts.png",
+    "img/pytorch_big2.png",
+    "img/sklearn_big.png",
+    "img/spark_big.png",
+    "img/tf_big2.png"
+  ],
+  "files": {
+    "LICENSE": "052a9c6a3de68ba5c30c0e9a7273328893600c2d",
+    "README.md": "14a91fcce912c2406bda61fb6b207e847e0f76ba",
+    "img/R_big.png": "55fff32876963ea4901d8d9befda230ad8f69111",
+    "img/alibi-detect.png": "175469e7f5875b56ed2a1a4824a404bca7619dc3",
+    "img/amd_big.png": "a1a2232db6bdf4b773a4d725c4905790b8a9df32",
+    "img/echarts.png": "a962da43aa52d28d99f5731c3cfb21a24c6c2b26",
+    "img/gpu_big.png": "0e52ce02a5315ce53a89895008e8bb56e3ec0b9e",
+    "img/keras_big.png": "7b9553d3e7addab54d48c9239e319946b819a671",
+    "img/mxnet_big.png": "b997e660f0e9b87a82bbaef44c31d64a353494fc",
+    "img/pandas_big.png": "033cf66e649df5045c86f8dfd4ea330b7d823c7f",
+    "img/py-datascience.png": "675d90af4e2639dffb7cf75ab8b1cc159f510f53",
+    "img/pyecharts.png": "0d18a977fe2684b4258f82a191ddf8b56da24d95",
+    "img/pytorch_big2.png": "94643aec0049c503efe59a8057f3bf5695132e78",
+    "img/sklearn_big.png": "a57abc23a1ecdb04774eeea2e2dfce75b10c871a",
+    "img/spark_big.png": "91ce8a0ef83b73bb1ccbe84793b283b2b87a69b2",
+    "img/tf_big2.png": "38c025b176bd072bd049a41e797c3b03744571e5"
+  }
+}

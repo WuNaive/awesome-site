@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/DavidLambauer/awesome-magento2",
+  "commit": "ad5f8f472683d8aa3a1c47c781ad782447aca44a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/logo-ua.svg"
+  ],
+  "files": {
+    "LICENSE": "98d7628cef2aeb115d5bc9b64cd7b4050119d509",
+    "README.md": "b20018b3559ae0ae73fbff76a5fe5c3f3800d23c",
+    "contributing.md": "7b74633a572bdc48a75ad79c422c64fcbfb3186e",
+    "media/logo-ua.svg": "a901fa4356527e2c62b8278d3b9a463813075d23"
+  }
+}

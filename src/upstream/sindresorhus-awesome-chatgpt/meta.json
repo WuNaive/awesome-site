@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/sindresorhus/awesome-chatgpt",
+  "commit": "ee8894c260a9d1501ad240462056be752cb89c50",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "media/logo.svg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "c3fb674ba32c677a8ff284d40a7c6afaaf6e6c97",
+    "media/logo.svg": "f0f4dbefef79bb3e1a640324a6e3d495d2b0099a"
+  }
+}

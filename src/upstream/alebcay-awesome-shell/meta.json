@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/alebcay/awesome-shell",
+  "commit": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+  "primary": "README.md",
+  "chinese": "README_ZH-CN.md",
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "README_ZH-CN.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "75f75693a1baa253840a2b721cc933fcf9468202",
+    "README_ZH-CN.md": "7f4db078077e54266067a7e6424640c1c15058b6"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "note": "R04 fixtures. Each page is built from a pinned upstream document and must still expose the element type named here.",
+  "fixtures": [
+    {
+      "kind": "list",
+      "path": "/l/sindresorhus-awesome-nodejs/",
+      "query": "Winston",
+      "element": "li",
+      "section": "up-logging"
+    },
+    {
+      "kind": "table",
+      "path": "/l/arslanbilal-git-cheat-sheet/",
+      "query": "Scope",
+      "element": "table"
+    },
+    {
+      "kind": "paragraph",
+      "path": "/l/karlhorky-learn-to-program/",
+      "query": "curated set",
+      "element": "p"
+    }
+  ]
+}

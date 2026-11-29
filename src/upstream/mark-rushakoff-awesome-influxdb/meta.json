@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/mark-rushakoff/awesome-influxdb",
+  "commit": "7e22981080cb08302ed3da861d6b12ec31aec88f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "92c9a139062f09184f5cf73d754af8827e53c5c6",
+    "CONTRIBUTING.md": "a3c251218b5ec26913b02d72327e0d5651c02102"
+  }
+}

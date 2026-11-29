@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/IAmCoder/awesome-lucid-dreams",
+  "commit": "a6b24deb2f87b5ace9d2d704c04a530c726ad0dd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "ec8eccc531cf3fc1ec1614c3b6b681bef383c634"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/Famolus/awesome-sass",
+  "commit": "8d518f1bc93f5b1b0c3a741e4dd753069e74d3e4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome-sass-logo-github.png"
+  ],
+  "files": {
+    "LICENSE.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "4cb2989686249b4667154e43f3263373a3878b1b",
+    "contributing.md": "41881d60146d7d60101675b18ead40a1c43fa126",
+    "awesome-sass-logo-github.png": "30ac35a3e35adf376d91dadc0b961dbb2936e4f4"
+  }
+}

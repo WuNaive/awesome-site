@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/seancoyne/awesome-coldfusion",
+  "commit": "55a2d47edd6fa8b4cc4ac224cf48a3c6a30a36ce",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "9e00fb2ad471c769a04aac272065a9a5c647a37d",
+    "README.md": "feea199e0e077653cffad88088d1c90b51394876"
+  }
+}

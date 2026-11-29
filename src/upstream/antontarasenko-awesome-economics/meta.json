@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/antontarasenko/awesome-economics",
+  "commit": "dbf48fe12bde278d23b0ad823b5fa94d00c2f96b",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "08638d4da4c89f2e830bdbfc90e6a6453c226aeb",
+    "contributing.md": "fa4d7f517fb1ce34256bf204668ac2046b823dfc"
+  }
+}

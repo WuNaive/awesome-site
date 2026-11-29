@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/h2oai/awesome-h2o",
+  "commit": "c48c6ffe46b202eec6b574672e26f4f022804148",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "04bcb1073338784733c1c00174277fff7ee8d8e1",
+    "contributing.md": "121b2c45ed1316d731a45de5660687082ab3c7c6"
+  }
+}

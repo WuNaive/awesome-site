@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/mohataher/awesome-tinkerpop",
+  "commit": "2eb47b34fbac875b922e2c66adf85d3fba34a7a6",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome-tinkerpop.jpg",
+    "tinkerpop-splash.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "e1f65f76550002c50676e55b28be70d847f11677",
+    "awesome-tinkerpop.jpg": "f09263c88c00b02aa0782671845933648754c7b2",
+    "contributing.md": "c6dd4b6a2dadc71bbb9d6f3c6fe937ee1bc8c2af",
+    "tinkerpop-splash.png": "870b080122bc53eff40e8e58a01e08fc3f3ad3b0"
+  }
+}

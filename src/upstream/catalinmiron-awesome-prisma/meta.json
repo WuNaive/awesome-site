@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/catalinmiron/awesome-prisma",
+  "commit": "5f22ba2cd0d56145fe4278b2d8b36f17d64a16c8",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "awesome-prisma1.md",
+    "contributing.md"
+  ],
+  "images": [
+    "logo.svg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "85ea0566b9bf5b45fb3e1b94c703cfb81ead52af",
+    "awesome-prisma1.md": "ec83f5aa74f8da9e46d6ea1c0e50e414ee9481c8",
+    "contributing.md": "0d05d8413419d87f8a28da79fa3ac6cbc4edfeeb",
+    "logo.svg": "25af4bf3a618be8e2c6c658b13b1c10e85c5055d"
+  }
+}

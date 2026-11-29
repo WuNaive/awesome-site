@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/sancarn/awesome-vba",
+  "commit": "a23069cc0a0f245e131633321e5fc595ed758a55",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CURATION.md"
+  ],
+  "images": [
+    "resources/VBALogo.png"
+  ],
+  "files": {
+    "LICENSE": "665f8c5c9c6623106c8fdc5387cba46a4ce8618f",
+    "README.md": "aae29d674496fa13214cbc3f5dd21d27c8d51787",
+    "resources/VBALogo.png": "569b8842cd06fbf2a351e43b5aeaf84624d378de",
+    "CURATION.md": "66133c447438818de22c0618a7df024a2ff1820b"
+  }
+}

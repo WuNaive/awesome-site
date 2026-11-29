@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/roaldnefs/awesome-prometheus",
+  "commit": "d21f6de346a8f01ee3ef8b23282139dcc805eb62",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/prometheus.png"
+  ],
+  "files": {
+    "LICENSE": "9ab28a0b42224629dba01af87b9333bb5ac63b2d",
+    "README.md": "be0d5c962b8916030259e21f435e3bda3ec28990",
+    "media/prometheus.png": "a9bd83cce4aebc70ae87892f2ce304a961404c41"
+  }
+}

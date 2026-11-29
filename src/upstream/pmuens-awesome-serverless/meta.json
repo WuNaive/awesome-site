@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/pmuens/awesome-serverless",
+  "commit": "87bea838dd3e65eaa7d0b580d960cfccbc9b1a4a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "e68603c9178e026a3587af751f9c7963f2eee101",
+    "README.md": "3cef2794ffcc303474dd3f43f3971e5a7c940442"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/DanailMinchev/awesome-payload",
+  "commit": "f13cfd0f05c4128bed0f572df6447770cd0ab286",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/payload-logo.jpg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "45da425c0c7866ec5441afb4ea1a7d10ec0d8750",
+    "media/payload-logo.jpg": "f9858b2b49499af0ec63f9661ea1b95d02b3f022",
+    "contributing.md": "4423cde55ec3ae63be2b15bf8784e4ca0b5c37c4"
+  }
+}

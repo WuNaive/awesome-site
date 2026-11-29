@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/likedan/Awesome-CoreML-Models",
+  "commit": "f65751092d0ba1e3a8e83c8351f46bfd54606a91",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "images/coreml.png"
+  ],
+  "files": {
+    "LICENSE.txt": "8ecfb21c45d9844bbf055bbe9fc6882dce2624a1",
+    "README.md": "42e9b21beaade6218f7b6811424d5b929d106253",
+    "images/coreml.png": "6c4989f694e423f30fec406c3de6d05eece239b0"
+  }
+}

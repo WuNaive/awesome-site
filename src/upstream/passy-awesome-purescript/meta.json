@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/passy/awesome-purescript",
+  "commit": "cc4d1d75861b5b0e6d2ec7dd7cce7701218bd5a2",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "1d642b720a4dd2bdd3e68b8e67c3a3273b9ee55d",
+    "contributing.md": "28c0a1277ca79e0c636a6a8aa6db3ec4fcb39643"
+  }
+}

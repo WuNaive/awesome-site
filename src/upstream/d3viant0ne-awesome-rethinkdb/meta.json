@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/d3viant0ne/awesome-rethinkdb",
+  "commit": "c98b27d16c237e46d997f5eee2c24e946ba40a38",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/rethinkdb.jpg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "4ac435c061882ae7dccafc35995140c7257ae9e5",
+    "media/rethinkdb.jpg": "9e58202014bca39c68561aaa9ea22aacd0ec713c"
+  }
+}

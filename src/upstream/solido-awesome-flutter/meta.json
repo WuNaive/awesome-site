@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/Solido/awesome-flutter",
+  "commit": "7d43415ee0f9e446ec20795daebf4b8f3926f1d3",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    ".github/stream-animation.gif",
+    "assets/images/stream-logo.png"
+  ],
+  "files": {
+    "README.md": "f0ecc0e318d591e00a65ea52d4ea7077d8cf9b24",
+    ".github/stream-animation.gif": "06f59ed67dee911cc1d9b334c67399be4ea8fb8d",
+    "assets/images/stream-logo.png": "671eea96dfff103fd29beb1f7618914607ce8e96"
+  }
+}

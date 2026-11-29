@@ -1,0 +1,26 @@
+{
+  "url": "https://github.com/koolamusic/awesome-imba",
+  "commit": "21b9372a44255dc5cb4b9aa4cec53ed521dc83b4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    ".github/CODE_OF_CONDUCT.md",
+    "LICENSE.md"
+  ],
+  "images": [
+    "logo/imba-awesome-logo.min.svg"
+  ],
+  "files": {
+    "LICENSE.md": "e6635f58d5103ca311e27277a0defae9a6424148",
+    "README.md": "111e1c19c4fc106e4f6704163af927b92eb5e658",
+    "CONTRIBUTING.md": "a921e295eb2bc7588cfdbfec292c3907f3aa68dc",
+    ".github/CODE_OF_CONDUCT.md": "813c3476450ccfc522d8bb4829eaac4eaacb778a",
+    "logo/imba-awesome-logo.min.svg": "c65a94d43318605be046168acf41411aa538e155"
+  }
+}

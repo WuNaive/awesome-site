@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/mojoaxel/awesome-regression-testing",
+  "commit": "851e8b97f4f8bd7b26bbbf25014a25c50a4c74b7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    ".github/CONTRIBUTING.md",
+    ".github/CODE-OF-CONDUCT.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "54dc84d444c1ea8b31662d14ec3e7cdcc1b0e86d",
+    "README.md": "cbc2617746ac629d327400bdd4f3fb648def6650",
+    ".github/CONTRIBUTING.md": "0c470a1e53660f1aea0f1c03a46c1569642bc297",
+    ".github/CODE-OF-CONDUCT.md": "35c4435d10a3b09065cf96237b9a5114398ea3fa"
+  }
+}

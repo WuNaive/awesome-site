@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/DevOpsHiveHQ/awesome-kustomize",
+  "commit": "9ffa6628725ac877ce54d1fd18715893c79c4a81",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "img/awesome-kustomize-badge.svg",
+    "img/awesome-kustomize.svg"
+  ],
+  "files": {
+    "LICENSE": "10fabd90118f7ce38bb2e4753e105e744442a429",
+    "README.md": "f65bd2b40ef75e42530d55478c809a232610efa7",
+    "img/awesome-kustomize-badge.svg": "0b186eb0ab68b57c1d39517053a499535e37e033",
+    "img/awesome-kustomize.svg": "835f51a1b4e89ffff7e5999774fcae8ab7d70687"
+  }
+}

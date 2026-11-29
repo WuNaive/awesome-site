@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/davisonio/awesome-gif",
+  "commit": "2cb34c182640b6c33fdc4b55c447f7a00f0eea27",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license.txt"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license.txt": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+    "readme.md": "8dbe93846a551d346be729748664575d73bb0112"
+  }
+}

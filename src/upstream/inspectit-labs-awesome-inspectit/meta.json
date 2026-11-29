@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/inspectit-labs/awesome-inspectit",
+  "commit": "24d03a4f15c0e1fac4eb922a000e4fc39d784e3c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/inspectit.png"
+  ],
+  "files": {
+    "README.md": "3511565bfef05abfb023a72b78743e81888e01c7",
+    "media/inspectit.png": "06ab5fabc5b09af3c2361a4306c62ff5465eaba7"
+  }
+}

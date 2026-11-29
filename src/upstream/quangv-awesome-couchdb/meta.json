@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/quangv/awesome-couchdb",
+  "commit": "01d2b5892b512bd317ed984c3b671c4a035a55f7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "6005476d69d9565c4ddfd98e42bebe5241a29eb4"
+  }
+}

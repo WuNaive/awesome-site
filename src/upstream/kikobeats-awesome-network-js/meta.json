@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Kikobeats/awesome-network-js",
+  "commit": "15fca3f1f527939740b8429bc758b0d78ffd90b8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "febb412d026175cbf3ca4425b3d435c5a863df82"
+  }
+}

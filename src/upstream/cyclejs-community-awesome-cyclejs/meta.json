@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/cyclejs-community/awesome-cyclejs",
+  "commit": "97d6547b46b738f74ce60500a66b881a49552a8b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "8179a9255e6b8cc55075b65c13192c89331e6e8d"
+  }
+}

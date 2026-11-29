@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/lukasz-madon/awesome-remote-job",
+  "commit": "d7c1d773841358f72212c4c1a123adff6af56c78",
+  "primary": "README.md",
+  "chinese": "README.zh.md",
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "README.zh.md",
+    "README.es.md",
+    "README.fr.md",
+    "README.ja.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "8c9c6dae92850de7e5d30a9c4ff7fe6f59780627",
+    "README.zh.md": "9fbb1484f840013afcd6ffa43c97540f08f01e90",
+    "README.es.md": "a114b75838f7fdbacc8479551e49a40ac2982ffe",
+    "README.fr.md": "3dda10cc1fe13a669d9e81c0a4aef304e5bb0fe7",
+    "README.ja.md": "20f5ed8b774ecc0b5e1a4bbed93d70faf7b09e73",
+    "CONTRIBUTING.md": "5a6394bc92415e44bebd2f7bfe3e55484dcd7861"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://github.com/ianstormtaylor/awesome-heroku",
+  "commit": "c9090a52f950af1965a28372f49fc2161bc7df5b",
+  "primary": "Readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "Readme.md"
+  ],
+  "images": [
+    "images/analytics.png",
+    "images/architecture.png",
+    "images/banner.png",
+    "images/blogs.png",
+    "images/deployment.png",
+    "images/development.png",
+    "images/domains.png",
+    "images/general.png",
+    "images/goodbye.png",
+    "images/license.png",
+    "images/meta.png",
+    "images/postgres.png",
+    "images/redis.png",
+    "images/scaling.png",
+    "images/security.png",
+    "images/toolbelt.png"
+  ],
+  "files": {
+    "Readme.md": "b4f255805011cae900992c4a7e8cdca23d292276",
+    "images/analytics.png": "91eddd3576c4f1396287ce0ee29f9bd5c85bebcc",
+    "images/architecture.png": "066d99963ddc2b31a8449a6158f1ea4a27cd8f5b",
+    "images/banner.png": "ef1f3232ca9e62f7e092a4f0c07d4caac759329b",
+    "images/blogs.png": "bcd342bc2517c5a75fd860cbba388024e1bdd944",
+    "images/deployment.png": "e6d372f7cd84bdd3e1a02a90ad52615d36e812d0",
+    "images/development.png": "fd2de5a26edbe067e8530f1022ff98791414d031",
+    "images/domains.png": "bcd342bc2517c5a75fd860cbba388024e1bdd944",
+    "images/general.png": "abed34d53f123c39ee8fd31bc63cc6377fb8a5dc",
+    "images/goodbye.png": "abed34d53f123c39ee8fd31bc63cc6377fb8a5dc",
+    "images/license.png": "04152e00935d7a7ed8112ea9cae50c5a811985db",
+    "images/meta.png": "abed34d53f123c39ee8fd31bc63cc6377fb8a5dc",
+    "images/postgres.png": "ef5e9045a3d92ce546ed57e03c1848b1aad1c518",
+    "images/redis.png": "0fa72330528dbf70042113c2f3202e375f35a505",
+    "images/scaling.png": "ed286b2ca47c3f3034ee2c345b9b53b9c7dbfff3",
+    "images/security.png": "04b99717e0720339127480a43637c91004bdecc2",
+    "images/toolbelt.png": "fd2de5a26edbe067e8530f1022ff98791414d031"
+  }
+}

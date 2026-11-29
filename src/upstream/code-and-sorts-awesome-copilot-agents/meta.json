@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Code-and-Sorts/awesome-copilot-agents",
+  "commit": "a26d912e4a42122e1f99cda61445fe5226aae541",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "28289e8791ef4399c5706334ff56262cd04e4292",
+    "README.md": "2cf28865b2dd6445306335cf9035d76c69eef11e"
+  }
+}

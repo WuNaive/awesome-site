@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/jetli/awesome-yew",
+  "commit": "33d03a7b3eaf0b8feed3066fbd5c82d4caca06e4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "d4dc26f86381cf1c424e6f9051d06fd7fef56267",
+    "CONTRIBUTING.md": "ba25d6bb13a25d18b987d23ca3c2c0c7aaf5d122"
+  }
+}

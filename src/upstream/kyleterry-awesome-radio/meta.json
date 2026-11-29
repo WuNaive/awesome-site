@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/kyleterry/awesome-radio",
+  "commit": "38c9110780e259c341de938538e1534f31709c1e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "8d4cf43fdb838ae9648c143c06658766de8dd7b2",
+    "README.md": "307595e9fa461a21fa1d75f9bc3f2022110831c1"
+  }
+}

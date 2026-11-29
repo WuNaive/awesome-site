@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/mhinz/vim-galore",
+  "commit": "604f1a6f39705a83c02dd94b7ff2db1d3ff136f7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md",
+    "PLUGINS.md"
+  ],
+  "images": [
+    "static/images/logo-vim-galore.png"
+  ],
+  "files": {
+    "LICENSE.txt": "fd662a7e6c628e351ccd072bf4a30710d36f4556",
+    "README.md": "7362e1d994471140bc33c12192af9b3149e712e5",
+    "PLUGINS.md": "6494149f28c80b9891d25084708da38b6e69e289",
+    "static/images/logo-vim-galore.png": "17be4f8cb7b70c1132719b696964265a7f37c3f7"
+  }
+}

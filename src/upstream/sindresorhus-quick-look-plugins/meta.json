@@ -1,0 +1,52 @@
+{
+  "url": "https://github.com/sindresorhus/quick-look-plugins",
+  "commit": "31c4396daf241cc5beef85e5a336ea86b99da010",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "screenshots/Apparency.png",
+    "screenshots/BetterZipQL.png",
+    "screenshots/Burrete.png",
+    "screenshots/EPSPreview.png",
+    "screenshots/FluxMarkdown.png",
+    "screenshots/FolderPreview.png",
+    "screenshots/FolderQuickLook.png",
+    "screenshots/MarkdownPreview.png",
+    "screenshots/Peek.png",
+    "screenshots/Preview3MF.png",
+    "screenshots/ProvisionQL.png",
+    "screenshots/QLMarkdown.png",
+    "screenshots/QLStephen.png",
+    "screenshots/QLVideo.png",
+    "screenshots/QuickLookJSON.png",
+    "screenshots/SourceCodePreview.png",
+    "screenshots/SuspiciousPackage.png",
+    "screenshots/WebP.png"
+  ],
+  "files": {
+    "readme.md": "0839ed69f15e982c51f817710f800f59678127e6",
+    "screenshots/Apparency.png": "36c32fc9656b3d255507cac5818036f4e0b9fa4d",
+    "screenshots/BetterZipQL.png": "d1282fa3fe883386c30e04e454e37c980b1e1d83",
+    "screenshots/Burrete.png": "ac5f9b21eeb173acb905b24e7f99d924fb6b5970",
+    "screenshots/EPSPreview.png": "7fd6ea42988ac24f4893a6254da95f98e710c9a0",
+    "screenshots/FluxMarkdown.png": "7f9c4cb9bdf9a445aaad3cecccee55239dfe7000",
+    "screenshots/FolderPreview.png": "9a24879a6dc276a23713154abd67ab7d226e1498",
+    "screenshots/FolderQuickLook.png": "b1a9b7dc8479cbf2154cd9f2be287091972e24f3",
+    "screenshots/MarkdownPreview.png": "8c5b87d0f76805f701147dd0fb7d8ad1867766ce",
+    "screenshots/Peek.png": "484421c0c4bb50edfa034a238b3a81aac33dfa94",
+    "screenshots/Preview3MF.png": "5e7223aed0dd195e58d30c11a9c8005fd18b54ca",
+    "screenshots/ProvisionQL.png": "9188bb54f6dbabb2d0bca7b93d3b29063248e169",
+    "screenshots/QLMarkdown.png": "0579527e44928eaec5a143c28622361b15b3bf62",
+    "screenshots/QLStephen.png": "9649713bf14fddefb1fc4789f735d9d11c35c303",
+    "screenshots/QLVideo.png": "3ccad12a5985cd17a722c12817d868ebc0539671",
+    "screenshots/QuickLookJSON.png": "33a725440a529ff9df1cf860efd33b1656b911ea",
+    "screenshots/SourceCodePreview.png": "df132085a86bad3af7af6d2921866bc8458e4570",
+    "screenshots/SuspiciousPackage.png": "40100df415b5590f6fb0592d3618799fe98173b4",
+    "screenshots/WebP.png": "c6a1b1709cb6b99b642fbcb22528e12001b05ebe"
+  }
+}

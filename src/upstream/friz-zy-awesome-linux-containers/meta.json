@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/Friz-zy/awesome-linux-containers",
+  "commit": "11e077a0e03327cecd6c1f2385d9e5318eb6b662",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Apache-2.0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "8f71f43fee3f78649d238238cbde51e6d7055c82",
+    "README.md": "0749049d65c82c1b36e705a5cd8c01f80a8c2cb6"
+  }
+}

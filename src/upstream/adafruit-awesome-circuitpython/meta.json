@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/adafruit/awesome-circuitpython",
+  "commit": "7d375c1ae35ccae33685883596c4167e46f746b7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/circuitpython-org.png",
+    "assets/awesome_circuitpython.png"
+  ],
+  "files": {
+    "README.md": "c64d304c141ad0a3ece4cb3175ce7e91c9bcebff",
+    "assets/circuitpython-org.png": "c4cccfd3b343df8f1fa5ba6b2ed88014358c328a",
+    "assets/awesome_circuitpython.png": "eb8c9090dcf38ce8edfda7b38e84c254c8061969"
+  }
+}

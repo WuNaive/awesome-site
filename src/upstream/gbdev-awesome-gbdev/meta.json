@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/gbdev/awesome-gbdev",
+  "commit": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "GPL",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "EMULATORS.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "a4cb5c4c58ae930fb2c851bdce1020c3c2ad7ced",
+    "README.md": "29de0c90a682ebb6bc48fb77f775b9b06cc882bc",
+    "CONTRIBUTING.md": "99b2e8a7efb2e1f341bade8064ba17184963cd94",
+    "EMULATORS.md": "ad816bec0bba69cb9f2260525585cf7025002f86"
+  }
+}

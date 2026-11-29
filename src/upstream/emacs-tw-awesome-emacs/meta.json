@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/emacs-tw/awesome-emacs",
+  "commit": "2c6bd80d099491bc259444e3c9eab3029ce0f0d6",
+  "primary": "README.org",
+  "chinese": null,
+  "license": "Unlicense",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.org"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "cf1ab25da0349f84a3fdd40032f0ce99db813b8b",
+    "README.org": "63eac0dd60eeb25ed8d6e60be1c53a8a5dfbcc86"
+  }
+}

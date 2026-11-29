@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/virtualroot/awesome-opentofu",
+  "commit": "ab1d05943127bbc1e369bd40856905a5490db66e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "3cb5b50638e4a90017f18cf85111d007a2ffab46"
+  }
+}

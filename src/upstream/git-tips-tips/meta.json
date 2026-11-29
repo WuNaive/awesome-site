@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/git-tips/tips",
+  "commit": "727551c5dab24c7b1d63814222a06f9d01546bc4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "be0215a5e54b054b20fb0fe2575aebccdd1ef725",
+    "README.md": "ec5c99a378063478f39ace7b14160f294f5d37fa",
+    "contributing.md": "f3bc85eca425df80bcf1db1d821b6257f51c8518"
+  }
+}

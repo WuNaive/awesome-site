@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/rafaskb/awesome-libgdx",
+  "commit": "93102878e1b59430845b85d1d8ea057a497d57cb",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "9d1c7827687ff0213032b247eafd48da28807f44",
+    "logo.png": "d3b0e8e2cfcc082d01e5023ad0cca28e924dcfa6",
+    "contributing.md": "7359850e29c6738c805688f133204fabfb635618"
+  }
+}

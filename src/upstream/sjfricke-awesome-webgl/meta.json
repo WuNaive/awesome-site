@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/sjfricke/awesome-webgl",
+  "commit": "2b1833c433e00c32f1f9619a188b4b8c0c6113e1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "webgl_logo.png"
+  ],
+  "files": {
+    "LICENSE": "20849ef7ffba4a070434914c382b9d82577de086",
+    "README.md": "f3a54a6ef765eb93e5e15b4bb7b2104e1b011527",
+    "webgl_logo.png": "c93f1e1a1ff49044f1f950b08774d9ba9ee1b7c0"
+  }
+}

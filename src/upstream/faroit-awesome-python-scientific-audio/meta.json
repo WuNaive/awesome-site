@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/faroit/awesome-python-scientific-audio",
+  "commit": "4eab607081faa4c9510b56d3c188f233435896cb",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "97ee828a7e1fad28b3dc43a2bfbc7cdfabbe1f90",
+    "CONTRIBUTING.md": "69c86bc2492e286a9be4515920acd257bc89e020"
+  }
+}

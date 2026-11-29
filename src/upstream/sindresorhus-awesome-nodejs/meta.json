@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/sindresorhus/awesome-nodejs",
+  "commit": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "media/logo.svg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "329009f8d6a94007c3aa05a92b79317073b95001",
+    "media/logo.svg": "5af21261310effee6817f835350dad8f4eda71ae"
+  }
+}

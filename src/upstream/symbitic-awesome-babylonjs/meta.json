@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/Symbitic/awesome-babylonjs",
+  "commit": "1dae9bf10cfa49e708212efb20f16222683acafd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "media/logo.svg"
+  ],
+  "files": {
+    "LICENSE": "755a24c33051bbcc75bae9ce995803b37fc3e423",
+    "README.md": "df85eb95527624f9afef3f1ebefece7a1407ef43",
+    "CONTRIBUTING.md": "6c49869c5971c967d1e1a9916265bd10f517e830",
+    "media/logo.svg": "63a5c864013e9de4e3b3051f1e7af18ef86b150b"
+  }
+}

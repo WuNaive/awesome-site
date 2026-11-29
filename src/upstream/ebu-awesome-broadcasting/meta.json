@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ebu/awesome-broadcasting",
+  "commit": "9d86ede16a127e898fde0edc7f14842ade5b970f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "b655a406b6ebe026ec2690e131c35a645b5305b9",
+    "README.md": "ccdebb2e22a6ad20685fc8c64290125d3f54a1b8"
+  }
+}

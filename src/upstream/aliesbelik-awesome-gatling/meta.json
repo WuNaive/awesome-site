@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/aliesbelik/awesome-gatling",
+  "commit": "acc5de78ca7f9e15d3dcb78cae359b3b11225ae7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/images/gatling-logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+    "README.md": "b3e45ff15ed60fa15cb8616ea5f68a6549e85758",
+    "assets/images/gatling-logo.svg": "6da675f84d05dbbca503769443fbbc8c03dabd4a"
+  }
+}

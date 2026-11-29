@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/aniftyco/awesome-tailwindcss",
+  "commit": "3759163f6a6f162f4d5a3dc1950636344ddd87c4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "7682507324cc119d52a65d792e5c696d70c4fa4f",
+    "README.md": "74400325ee2af311db6940c4f52c50fff859e853",
+    "CONTRIBUTING.md": "2b7eb60328c7aef125b9582fe2d24e166772e444",
+    "assets/logo.svg": "a6625063443e830f0606a29197a5983b69886182"
+  }
+}

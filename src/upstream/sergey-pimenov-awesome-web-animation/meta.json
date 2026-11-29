@@ -1,0 +1,39 @@
+{
+  "url": "https://github.com/sergey-pimenov/awesome-web-animation",
+  "commit": "c9522f97b32459f4f1cf0264ba51ae9fd8eca3b5",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "data/covers/47ffoQEACAAJ.png",
+    "data/covers/4Wo0BwAAQBAJ.jpg",
+    "data/covers/848sBQAAQBAJ.png",
+    "data/covers/92ZiDgAAQBAJ.jpg",
+    "data/covers/Ano3DwAAQBAJ.jpg",
+    "data/covers/NK9rDgAAQBAJ.jpg",
+    "data/covers/RmphScK8u-gC.jpg",
+    "data/covers/animation-at-work.jpg",
+    "data/covers/bx2OrgEACAAJ.png",
+    "readme_assets/header.png"
+  ],
+  "files": {
+    "license": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+    "readme.md": "47502589aae33ecb449a520f3a24bf27b9d8fc3c",
+    "data/covers/47ffoQEACAAJ.png": "c1e54ba3e425cde73c2a5cb107b0fa2da2318884",
+    "data/covers/4Wo0BwAAQBAJ.jpg": "6fcccf2726ed9abeaea7caee4618c62d5613b3a4",
+    "data/covers/848sBQAAQBAJ.png": "dc1b584a7298072a9c2ff99952e1b789e2f906a1",
+    "data/covers/92ZiDgAAQBAJ.jpg": "7e61d502566a0405a484d0257fd6847a4c5a4b83",
+    "data/covers/Ano3DwAAQBAJ.jpg": "0184ad8cb2722f908a57d274dcb807370391c2b0",
+    "data/covers/NK9rDgAAQBAJ.jpg": "78bcb74c151e291846991936ec56f39368b2178f",
+    "data/covers/RmphScK8u-gC.jpg": "90a5ba832acaa2a8ff31ba232c2f0270ae952646",
+    "data/covers/animation-at-work.jpg": "f1501a129fc837294fc7d74a082fc3060043d841",
+    "data/covers/bx2OrgEACAAJ.png": "e9174f18c47164315a9caaaaa3c52239dc2cac70",
+    "readme_assets/header.png": "bf6e6ecc518ea5c1e112a89057c94db8701fc0f5"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/hkirat/awesome-chess",
+  "commit": "712d13dc6174af6b276d88a12aa69d809490bf3f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENCE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENCE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "d60cb1d653b94663a6c47f5e22ca67a7d2f73432"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sturobson/BEM-resources",
+  "commit": "4f3a0079fbe052cdaf7a50d6e2a3a3588143c0d4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "200b26b4fc3bf5a7a0f9a9f3832bd8aa385ecc88",
+    "README.md": "09faa11cc83dc019262ac27edcf9c6a6f98d6a6a"
+  }
+}

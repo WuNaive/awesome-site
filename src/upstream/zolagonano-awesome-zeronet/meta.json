@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/zolagonano/awesome-zeronet",
+  "commit": "4406789e98ac751bab8d304fc5fa6d4557ef32cb",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "e086f8eb87c120d9d2bb8f1664521c48309540ee",
+    "assets/logo.png": "3fd216707a56ad1a3ab40bfc5e023b01d136435c"
+  }
+}

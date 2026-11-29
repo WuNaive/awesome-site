@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/mcauser/awesome-micropython",
+  "commit": "32cf5cdf15aa159d58dc60ca28ec6547af54858d",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [
+    "docs/img/logo.svg"
+  ],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "readme.md": "50fc37c97884688f2727f2d394e54fe9f325d702",
+    "docs/img/logo.svg": "d1c9a2994c6ae5cc8f1cdcd4b2ded523845966ae"
+  }
+}

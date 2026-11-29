@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/vlang/awesome-v",
+  "commit": "8c69e1258d8ff33c209fda2d732262ac321ac0ef",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/awesome-v-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "de8fda420114e542344824640db8ebcd508fbefe",
+    "media/awesome-v-logo.svg": "e934455e14295b5d85513aa8c07735831b951f66"
+  }
+}

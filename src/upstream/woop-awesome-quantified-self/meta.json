@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/woop/awesome-quantified-self",
+  "commit": "230393e33a61e05d494a18a3b598c218d8253224",
+  "primary": "README.MD",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.MD"
+  ],
+  "docs": [
+    "README.MD"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.MD": "6cf3efd39d2f5dc6dc316dee8809dc8c07a4ccba",
+    "README.MD": "615ac2cf5ea9328f6b5a38a12978a66b8e827e7d"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/szenergy/awesome-lidar",
+  "commit": "ddf11968586135be88d4b0311e904400144a4861",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "7c4f5203952c4c24f19931d0d152fbd34eb16fd6"
+  }
+}

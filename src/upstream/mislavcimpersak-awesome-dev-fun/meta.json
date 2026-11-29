@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/mislavcimpersak/awesome-dev-fun",
+  "commit": "092e86a5315af26fe27d771a1e60fdc10ada3bac",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "f8f2ba44480eea0230d11cb4de90d56893d7436c",
+    "CONTRIBUTING.md": "caf761c0f9f53b3a1df6864bc341207b39b815f2"
+  }
+}

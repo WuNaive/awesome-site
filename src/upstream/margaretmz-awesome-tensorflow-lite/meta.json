@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/margaretmz/awesome-tensorflow-lite",
+  "commit": "d20e763afa1912a82056a75f2a97fa1d97c10e79",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Apache-2.0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "images/awesome-tflite.png"
+  ],
+  "files": {
+    "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "README.md": "6ca401b10da32d17f1288721b27a591fb7497671",
+    "images/awesome-tflite.png": "0d20a69e8bad6bfb76cb6bb54d24a3d770072987",
+    "CONTRIBUTING.md": "99d915e76956a0a757848b3d817de6bf05c47282"
+  }
+}

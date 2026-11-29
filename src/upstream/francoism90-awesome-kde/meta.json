@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/francoism90/awesome-kde",
+  "commit": "baf0b3ded3ccea7e972099d94be86b8e4a2dd1ec",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/logo-kde-grey.svg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "f0f6ef30d2a7c1e8a8ce0e8825407fccb5f9bd0d",
+    "media/logo-kde-grey.svg": "52aa02f2a03c63fa03b17db96648226d6c951f2b"
+  }
+}

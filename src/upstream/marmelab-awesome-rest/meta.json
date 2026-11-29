@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/marmelab/awesome-rest",
+  "commit": "3757b63ecd7378427cca7c0a58126be9c68e55aa",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "0be40ba596b296fed85fe273903c0683131818c5"
+  }
+}

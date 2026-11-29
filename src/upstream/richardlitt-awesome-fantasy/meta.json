@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/RichardLitt/awesome-fantasy",
+  "commit": "435dc6099cd379737815b7cc011e43d785fedf1d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "48d41e56ed67cec77e6307cf29abfd24e856ec0c",
+    "contributing.md": "548b6f7ea20829931a09e897bf106447bc465574"
+  }
+}

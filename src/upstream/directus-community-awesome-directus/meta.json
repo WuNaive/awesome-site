@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/directus-community/awesome-directus",
+  "commit": "2052f4750c6940708ad518d1d2e4f31c64c0b7a7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "a74136dad7dbe0d597a167b8af10c497b1343336",
+    "contributing.md": "ab1c8a8c0b43b5738a5d0882df2f55b17bf5c248"
+  }
+}

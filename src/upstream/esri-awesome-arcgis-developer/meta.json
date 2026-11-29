@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/Esri/awesome-arcgis-developer",
+  "commit": "c215f75ae07307e26e0b41bda96c92e924e48561",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "esri-logo.png"
+  ],
+  "files": {
+    "LICENSE": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "5a7a894bb723e2038c0f6f73c144dce71de8410f",
+    "esri-logo.png": "c6a0babbf0ca730f6b25885a22f11031c31fa796",
+    "CONTRIBUTING.md": "695730475417fc0dc09e7b72e703cc47260d0a45"
+  }
+}

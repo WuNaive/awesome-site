@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/godotengine/awesome-godot",
+  "commit": "3e8526d9e676ba1cda7066142f631f9850d43578",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "godot-logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "e655c6889fb244caa0284723bfe4f667b0701e5d",
+    "README.md": "50c4ef53ecca4bed21f8cb8955e0ceb9a4414e2f",
+    "godot-logo.svg": "109088f88082ff6aa1c29a01050eb68059165450"
+  }
+}

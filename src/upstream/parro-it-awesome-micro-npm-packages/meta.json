@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/parro-it/awesome-micro-npm-packages",
+  "commit": "525470df33d1d315a6d8f0441f51c6d414dbf80b",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3af6b95022bdb76cb58d812c115af32bc24d48e3",
+    "readme.md": "9d879fcf743281bff62e1e14b994bd988c836258",
+    "contributing.md": "59a905b9c273d06a557ac20663ae32cf78124fc1"
+  }
+}

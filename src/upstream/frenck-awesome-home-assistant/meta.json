@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/frenck/awesome-home-assistant",
+  "commit": "c66a37a2174831c1371a6bc89ec803922964568e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "LICENSE.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "2623a32b2457ed36a337220568c8361254489ab7",
+    "README.md": "253946553b0527c8a7aa9aad83678be02f1798af"
+  }
+}

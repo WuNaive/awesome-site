@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/ravirupareliya/awesome-actions-on-google",
+  "commit": "a4c0c72c6d5b385cebc56c17b759165d00d2d045",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "0984b6f08043b3abc7c12d660db707b9a2a35984",
+    "contributing.md": "e97b36068c036fd67cb0b80b0ae0ca4c3f601a83"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/irazasyed/awesome-cloudflare",
+  "commit": "8e40024c2063cc87c35fcde453a7f119b1dd2613",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license.md"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "media/cf-logo.svg"
+  ],
+  "files": {
+    "license.md": "b2d985115c64a8e0034b03fb295a404c6983a5b0",
+    "readme.md": "6dfde7538974a0b330aea21a7e1b26ef2a5db8e6",
+    "contributing.md": "57beb23a34d9848355b4626665bf555d684561a2",
+    "media/cf-logo.svg": "35c7495a8a52fdd746994c9774760c3aaf402630"
+  }
+}

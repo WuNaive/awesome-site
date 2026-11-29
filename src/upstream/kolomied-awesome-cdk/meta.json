@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/kolomied/awesome-cdk",
+  "commit": "59c51d04074d7cd76019cadca01e05a306852879",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "d19104fd00d98c0e8b0b1b60815ad6d9cfb2f944",
+    "contributing.md": "d0f9b06308c383e094d54c15744e8a187891f989"
+  }
+}

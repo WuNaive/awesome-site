@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/strift/awesome-esports",
+  "commit": "d5f391a71e3743de5eaf53d9f22c55586697656d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "ARCHIVE.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "93f546acd6d9979191025616532308f41fb552e3",
+    "ARCHIVE.md": "6836502578f4dfe5b493b060b8d0721e022cdb8f",
+    "CONTRIBUTING.md": "8e855142def3ea771d90d45b5b1a92073ee22b4e"
+  }
+}

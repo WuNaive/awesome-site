@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/sdras/awesome-actions",
+  "commit": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome-actions.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "f38a630e1db1b3cfce6a28d15a62cc6c5c53b755",
+    "awesome-actions.png": "5d573527017039239794d1a937653329c9e3d8f8",
+    "contributing.md": "9cc8c9799a24d8cc348a9f865522f67db137f583"
+  }
+}

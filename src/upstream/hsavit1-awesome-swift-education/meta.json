@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/hsavit1/Awesome-Swift-Education",
+  "commit": "42b828beed4a3ec71f7ae5ceec6053ec64a9b71f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "b475994923051aa90ef32040cd53dd96056beb75",
+    "README.md": "60dcb2f53204968083c66467a49cdae310d4b8a2"
+  }
+}

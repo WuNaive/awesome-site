@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/hantuzun/awesome-clojurescript",
+  "commit": "7a0d49986a459d14065c7681903514fca58de221",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "abb908c822a5fcb162609d489316a97e0ecbae92",
+    "CONTRIBUTING.md": "c911b85a8028efc391e3cc1b7242ae3fc71b27a4"
+  }
+}

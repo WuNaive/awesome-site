@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/jtoy/awesome-tensorflow",
+  "commit": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "7ad410ed77c6faf64945084b149a227966fd138e"
+  }
+}

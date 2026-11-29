@@ -1,0 +1,32 @@
+{
+  "url": "https://github.com/mailtoharshit/awesome-salesforce",
+  "commit": "951c3c9b661e5f64a24ca941d41c9d9176bc0f26",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "src/ETL.jpg",
+    "src/JavaScript.png",
+    "src/Spring19Logo.gif",
+    "src/forceplug.png",
+    "src/gitignore.png",
+    "src/ideicon.png",
+    "src/package.png",
+    "src/utilities.png"
+  ],
+  "files": {
+    "README.md": "c7283088024ad28f971cf9f6a565edda4422206d",
+    "src/ETL.jpg": "14d79497fddda8a914b4a4f9c405edad0c5b7a6f",
+    "src/JavaScript.png": "80629cf438c3d4089689c381e4fae10518022095",
+    "src/Spring19Logo.gif": "1b436ff8dd8ae4f34c2d9ce40e5eb39a6188b71f",
+    "src/forceplug.png": "a9f5eec28991959b772819b63dd49c957db9e741",
+    "src/gitignore.png": "be00efad4132994a191fd6efcb1f03f7ff720273",
+    "src/ideicon.png": "523ccce773a932cdce373f6986e8001b8b781fb6",
+    "src/package.png": "c4a93a3bfda4ce6a698ff5eb0974efc25f2052f0",
+    "src/utilities.png": "f5f83aa0cc3e357e199dbec157940c0b3fdd79dd"
+  }
+}

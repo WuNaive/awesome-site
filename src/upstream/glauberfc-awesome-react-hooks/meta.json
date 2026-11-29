@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/glauberfc/awesome-react-hooks",
+  "commit": "c6a6b7b72c1d998edfd0cb9039feffb59f564d80",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "LICENSE.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "36e39481e58322129c786442601ff577b36d123c",
+    "README.md": "4032e58263eed32dec3c7f24f0f6f4ce23eb8cfc"
+  }
+}

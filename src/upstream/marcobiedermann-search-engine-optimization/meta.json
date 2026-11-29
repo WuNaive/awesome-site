@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/marcobiedermann/search-engine-optimization",
+  "commit": "a4681ed883e5850018b3ebe566e54e751b9aeacf",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3032522768e4caff862b8d4a119c918f5eb55be2",
+    "readme.md": "2ee124bdf06026032cd4d6af2c9f0bb7e43ca34a"
+  }
+}

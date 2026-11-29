@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sampart/awesome-tech-ethics",
+  "commit": "ea0222a2729dbb5527e9f246211fef326ca72b25",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "ba6e8c8d7ff2a0dc26de6e99666f6b3a03efec3c"
+  }
+}

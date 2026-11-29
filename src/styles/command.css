@@ -1,0 +1,299 @@
+/* ============================================================
+   Command console (⌘K search dialog)
+   ============================================================ */
+
+.command {
+	width: 100%;
+	max-width: none;
+	height: 100%;
+	max-height: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	overflow: hidden;
+}
+
+.command::backdrop {
+	background: rgba(1, 4, 9, .78);
+	-webkit-backdrop-filter: blur(12px);
+	backdrop-filter: blur(12px);
+}
+
+[data-theme="light"] .command::backdrop {
+	background: rgba(10, 23, 40, .32);
+}
+
+.command[open] {
+	display: block;
+}
+
+.command__shell {
+	position: relative;
+	width: min(820px, calc(100vw - 32px));
+	max-height: 86vh;
+	margin: 9vh auto 0;
+	overflow: auto;
+	overscroll-behavior: contain;
+	border: 1px solid var(--line-2);
+	background: linear-gradient(160deg, rgba(10, 21, 38, .98), rgba(3, 8, 16, .99));
+	box-shadow: 0 60px 160px -40px #000;
+}
+
+[data-theme="light"] .command__shell {
+	background: linear-gradient(160deg, #fbfdff, #eef4fb);
+	box-shadow: 0 60px 160px -50px rgba(20, 50, 90, .45);
+}
+
+.command[open] .command__shell {
+	animation: panel-in .25s var(--ease) both;
+}
+
+.command__bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	min-height: 40px;
+	padding: 0 14px;
+	border-bottom: 1px solid var(--line);
+	font-family: var(--mono);
+	font-size: 9px;
+	letter-spacing: .16em;
+	color: var(--muted);
+}
+
+.command__id {
+	color: var(--ink-2);
+}
+
+.command__system {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	margin-left: auto;
+}
+
+.command__system i {
+	width: 4px;
+	height: 4px;
+	border-radius: 50%;
+	background: var(--blue);
+	box-shadow: 0 0 8px var(--blue);
+}
+
+.command__close {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	height: 24px;
+	padding: 0 7px;
+	border: 1px solid var(--line);
+	background: none;
+	color: var(--muted);
+	font-family: var(--mono);
+	font-size: 8px;
+	letter-spacing: .1em;
+}
+
+.command__close:hover {
+	border-color: var(--line-hot);
+	color: var(--blue);
+}
+
+.command__close .icon {
+	width: 10px;
+	height: 10px;
+}
+
+.command__form {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 18px;
+	border-bottom: 1px solid var(--line);
+}
+
+.command__prompt {
+	font-family: var(--mono);
+	font-size: 20px;
+	line-height: 1;
+	color: var(--blue);
+	user-select: none;
+}
+
+.command__form input {
+	flex: 1;
+	min-width: 0;
+	height: 42px;
+	border: 0;
+	background: none;
+	outline: 0;
+	font-size: 17px;
+	letter-spacing: -.01em;
+}
+
+.command__form kbd {
+	height: 22px;
+	font-size: 8px;
+	letter-spacing: .08em;
+}
+
+.command__meta {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 8px 16px;
+	border-bottom: 1px solid var(--line);
+	font-family: var(--mono);
+	font-size: 9px;
+	letter-spacing: .05em;
+	color: var(--faint);
+}
+
+.command__status {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.command__all {
+	flex: none;
+	color: var(--blue);
+	letter-spacing: .08em;
+}
+
+.command__all:hover {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.command__options {
+	max-height: min(46vh, 440px);
+	overflow: auto;
+	overscroll-behavior: contain;
+	padding: 6px;
+}
+
+.command__option {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto auto minmax(0, 140px);
+	align-items: center;
+	gap: 16px;
+	padding: 10px 12px;
+	border-bottom: 1px solid var(--line);
+	color: var(--ink);
+}
+
+.command__option:last-child {
+	border-bottom: 0;
+}
+
+.command__option:hover,
+.command__option[aria-selected="true"] {
+	background: var(--blue-soft);
+	color: var(--blue);
+}
+
+.command__option span {
+	overflow: hidden;
+	font-size: 13px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.command__option small {
+	font-family: var(--mono);
+	font-size: 8px;
+	letter-spacing: .1em;
+	color: var(--muted);
+	white-space: nowrap;
+}
+
+.command__path {
+	overflow: hidden;
+	text-align: right;
+	text-overflow: ellipsis;
+	opacity: .55;
+}
+
+.command__reason {
+	color: var(--amber) !important;
+	opacity: .9;
+}
+
+.command__error,
+.command__notice {
+	padding: 16px 14px;
+	font-size: 12px;
+	line-height: 1.7;
+	color: var(--muted);
+}
+
+.command__error p {
+	margin: 0 0 8px;
+	color: var(--danger);
+}
+
+.command__error button,
+.command__notice button {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--ink);
+	font: inherit;
+	text-decoration: underline;
+	text-underline-offset: .2em;
+	cursor: pointer;
+}
+
+.command__empty {
+	margin: 0;
+	padding: 22px 14px;
+	font-size: 13px;
+	line-height: 1.7;
+	color: var(--muted);
+}
+
+.command__footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+	padding: 10px 16px;
+	border-top: 1px solid var(--line);
+	font-family: var(--mono);
+	font-size: 8px;
+	letter-spacing: .06em;
+	color: var(--faint);
+}
+
+.command__footer span {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+
+.command__footer kbd {
+	height: 17px;
+	min-width: 17px;
+	font-size: 8px;
+}
+
+@media (max-width: 640px) {
+	.command__shell {
+		margin-top: 4vh;
+		max-height: 90vh;
+	}
+
+	.command__system,
+	.command__credit {
+		display: none;
+	}
+
+	.command__form input {
+		font-size: 15px;
+	}
+}

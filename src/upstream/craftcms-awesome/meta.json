@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/craftcms/awesome",
+  "commit": "8d232c79ad3bd595efe79f3e04ed04f64ae3b41e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "cf66ba3471034d24daa3475a33f202e58e00395e",
+    "CONTRIBUTING.md": "5b7eb2f0e0187eb32b515bf9c0917933597ba3c4"
+  }
+}

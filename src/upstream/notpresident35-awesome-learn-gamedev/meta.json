@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/notpresident35/awesome-learn-gamedev",
+  "commit": "28e61535a7180f0174242ce0980d9337a7328a02",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "images/Asriel.png",
+    "images/KittyIcon.png",
+    "images/MainIcon.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "ea02900f953b417abd2e71286e7f51cf640baf02",
+    "images/Asriel.png": "112d3e75ef311fad1f71132411fddeb8de84a6cc",
+    "images/KittyIcon.png": "3ad1da0fc91b2293cd4b8dad851e8a23b51b7efd",
+    "images/MainIcon.png": "033106dcf51a3fb55393defd07feb03a1b73be80"
+  }
+}

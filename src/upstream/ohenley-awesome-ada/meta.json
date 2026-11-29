@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ohenley/awesome-ada",
+  "commit": "6e3cc2553ad4240cc90810b4b7f3bf7801ae2a81",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "565199e64e8095c7a88b096418525385602278f0"
+  }
+}

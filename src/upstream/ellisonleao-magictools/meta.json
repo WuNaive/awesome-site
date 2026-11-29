@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ellisonleao/magictools",
+  "commit": "c62f936e9a217d6c750f88bddc75e082a8316b32",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "a4cc16240b94db0026b11d30d4221f79f9e78dea",
+    "README.md": "6e347b062ab02e1475903a2af9e6fdd54e489418"
+  }
+}

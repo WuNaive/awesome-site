@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/onqtam/awesome-cmake",
+  "commit": "40dfb5e378c52cba5710e8041a70c7bca91d883e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "NonModernCMake.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "03cd2389ba232de74e8f007e8dce04aef3abee3a",
+    "README.md": "c046e592a1c44ccb9e78f4aede69b6d56b5092fd",
+    "CONTRIBUTING.md": "7d3125e81526f0a52106c2b18c4938eac0d58910",
+    "NonModernCMake.md": "183753fd005701f97265da6f9b754f06de68f5c5"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/dspinellis/awesome-msr",
+  "commit": "ac89acae0eb1ac1265903038305433ad0bf8b360",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "6e3d10d0160fd5d8fe220b200194aaad3b1f7f18",
+    "contributing.md": "5e055eff28152f7624ce71679fc877db9d1c91f3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/guillaume-chevalier/awesome-deep-learning-resources",
+  "commit": "8e9af452654ccc64155d153e7a24d8a0d7bec570",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "google_trends.png"
+  ],
+  "files": {
+    "LICENSE": "68c9ae77ec038eb0682ac8e7863c271e754911a0",
+    "README.md": "3f12d1174ca2dbf8c15ff918ce4f7d5593cb8c7a",
+    "google_trends.png": "2015f1eabcf8c44b907ce503c5ef969a5e2cbca5"
+  }
+}

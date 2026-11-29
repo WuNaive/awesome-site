@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/bs-community/awesome-minecraft",
+  "commit": "2d95490898d83bf9cf0e5f3bc083ae02a276995b",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "209d2286b521342c080e234ed4dbe654f23785fc"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "schemaVersion": 1,
+      "id": "nodejs-logging",
+      "kind": "guide",
+      "status": "published",
+      "locale": "zh-CN",
+      "title": "Node.js 日志库怎么选",
+      "titleEn": "Choosing a Node.js logger",
+      "summary": "从启动开销、输出结构和传输方式三个角度，比较 pino、winston 与 consola，并给出适用边界。",
+      "summaryEn": "Compare pino, winston and consola by startup overhead, output shape and transports, with clear limits.",
+      "aliases": [
+        "日志库怎么选",
+        "日志选型",
+        "nodejs logging",
+        "logging guide"
+      ],
+      "repositoryPath": "/l/sindresorhus-awesome-nodejs/",
+      "sourceFile": "readme.md",
+      "sourceCommit": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
+      "sourceBlob": "329009f8d6a94007c3aa05a92b79317073b95001",
+      "sectionId": "up-logging",
+      "sectionSlug": "platforms",
+      "sectionZh": "平台",
+      "sectionEn": "Platforms",
+      "rightsRef": "r-nodejs-awesome",
+      "sources": [
+        "https://github.com/sindresorhus/awesome-nodejs/blob/b8e1c0c3879544e32dca7d381d8275ceff267e46/readme.md#logging"
+      ],
+      "reviewedBy": "待具名复核（试运行样例）",
+      "reviewedAt": "2026-11-27",
+      "checkDate": "2026-11-27",
+      "revision": "readme.md @ b8e1c0c",
+      "problem": "服务要上线时，日志库的选择通常影响三件事：高频写入会不会拖慢请求、日志能否被采集系统直接读取、出错时能不能只改配置就换输出位置。Node.js 生态里常见的候选不少，但适用边界差别很大。",
+      "scenarios": [
+        "API 或后台任务需要长期运行，日志量大，采集端按 JSON 字段检索。",
+        "已有日志平台或文件轮转方案，需要把同一事件送往多个目的地。",
+        "本地脚本、CLI 或小工具，只想在终端里看到清楚的分级输出。"
+      ],
+      "options": [
+        {
+          "name": "pino",
+          "entry": "pino",
+          "anchor": "up-logging",
+          "bestFor": "高吞吐服务、结构化 JSON 日志",
+          "difference": "上游清单称其“受 Bunyan 启发、速度极快”。它以 JSON 为主要输出形态，适合把字段直接交给采集端；如果采集端要求固定结构，迁移成本较低。",
+          "limit": "默认输出偏机器可读，终端里直接阅读需要配合格式化工具；自定义传输链路的配置比 winston 更集中。"
+        },
+        {
+          "name": "winston",
+          "entry": "winston",
+          "anchor": "up-logging",
+          "bestFor": "需要多目的地、多格式输出的服务",
+          "difference": "上游清单把它概括为“支持多种输出方式的异步日志库”。当同一事件要同时写文件、控制台和远端服务，或需要按环境切换格式时，它的传输组合更直观。",
+          "limit": "灵活性带来更多配置项；高频写入下的开销取决于传输组合，需要按实际目的地压测，不能只看库本身的基准。"
+        },
+        {
+          "name": "consola",
+          "entry": "consola",
+          "anchor": "up-logging",
+          "bestFor": "CLI、脚本与需要清楚分级输出的工具",
+          "difference": "上游清单称其为“控制台日志记录器”。它优先服务终端阅读体验，适合把信息、警告和错误分层展示；在构建脚本和本地工具里接入成本低。",
+          "limit": "面向终端的设计不等于结构化采集方案；如果后续要接入集中式日志平台，需要另加适配或更换库。"
+        }
+      ],
+      "limitations": [
+        "本文只依据已固定的 Awesome Node.js 清单描述与各项目自身定位，没有做跨项目性能基准测试。",
+        "日志开销与运行时版本、序列化字段、传输目的地和采样策略有关；上线前应使用自己的日志样本压测。",
+        "清单条目会随上游更新；本文核对的是固定提交 b8e1c0c 中的 Logging 章节。"
+      ],
+      "decision": "先按日志去向选型：采集端按字段检索，优先 pino；需要在多个目的地之间组合输出，优先 winston；只服务终端读者，优先 consola。选定后再用真实日志量验证开销。",
+      "decisionEn": "Choose by destination first: pino for field-based collection, winston when one event fans out to several destinations, consola for terminal-first tools. Validate overhead with your own log volume."
+    }
+  ],
+  "rights": [
+    {
+      "schemaVersion": 1,
+      "id": "r-nodejs-awesome",
+      "subject": "sindresorhus/awesome-nodejs README",
+      "source": "https://github.com/sindresorhus/awesome-nodejs",
+      "license": "CC0-1.0",
+      "licenseFile": "license",
+      "attribution": "sindresorhus/awesome-nodejs contributors",
+      "allowed": [
+        "display",
+        "translate",
+        "download",
+        "commercial"
+      ],
+      "confirmedBy": "项目 LICENSE 文件自动核对",
+      "confirmedAt": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "r-awesome-mac",
+      "subject": "jaywcjlove/awesome-mac README",
+      "source": "https://github.com/jaywcjlove/awesome-mac",
+      "license": "CC0-1.0",
+      "licenseFile": "LICENSE",
+      "attribution": "jaywcjlove/awesome-mac contributors",
+      "allowed": [
+        "display",
+        "translate",
+        "download",
+        "commercial"
+      ],
+      "confirmedBy": "项目 LICENSE 文件自动核对",
+      "confirmedAt": "2026-11-27"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "r-css-protips",
+      "subject": "allthingssmitty/css-protips README",
+      "source": "https://github.com/AllThingsSmitty/css-protips",
+      "license": "CC0-1.0",
+      "licenseFile": "LICENSE",
+      "attribution": "AllThingsSmitty/css-protips contributors",
+      "allowed": [
+        "display",
+        "translate",
+        "download",
+        "commercial"
+      ],
+      "confirmedBy": "项目 LICENSE 文件自动核对",
+      "confirmedAt": "2026-11-27"
+    }
+  ]
+}

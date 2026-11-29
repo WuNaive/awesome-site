@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/mostafatouny/awesome-theoretical-computer-science",
+  "commit": "0a8c82b1444204e55060f94ecb0266c23dcd4665",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "TCS-banner.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "0b84776bc54d2ef81a4985965eab2a087fd2ba05",
+    "TCS-banner.png": "bd5f81279cfb52f77d27e5d97dd3aa8a287ce9ea"
+  }
+}

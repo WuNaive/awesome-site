@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/matiassingers/awesome-slack",
+  "commit": "2d3a4196a809df3f80638cb7fa3e1e18be28d193",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "awesome-slack-pink.png"
+  ],
+  "files": {
+    "README.md": "1c29dea1a1cbe178284c7aa8f83becc08458db3d",
+    "contributing.md": "c9c1f35e6e68b5664e0a19832e902ec8926a4408",
+    "awesome-slack-pink.png": "2e77f240db3e06c58f77f4182613b4548bddf9b1"
+  }
+}

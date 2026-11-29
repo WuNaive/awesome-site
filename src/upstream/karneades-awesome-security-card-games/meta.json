@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/Karneades/awesome-security-card-games",
+  "commit": "e18ec2f536d05503a54f43d4262028ffa86532e7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "a79968abdbd6c63e2bcd9ad2d9f2783d75b02ae8",
+    "CONTRIBUTING.md": "d08fb0b7eadb9319909b490d03846ebd76eabffd"
+  }
+}

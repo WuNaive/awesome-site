@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/sduff/awesome-splunk",
+  "commit": "397b607bc81690b525d6eb988c03db9dcace809f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "splunk.jpg"
+  ],
+  "files": {
+    "LICENSE.md": "2a06d240894526b4031399722e7662750a97ed9b",
+    "README.md": "6539d7cdab04db10f9c51f1a8bd5232f67069a92",
+    "contributing.md": "9dbba09108ff0a56930be09576b64d1e1e29a9f5",
+    "splunk.jpg": "f19a84ef9ac39818166d86fffa0cafc3949f6305"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/refinerycms-contrib/awesome-refinerycms",
+  "commit": "5ae4accf03a1f956a36010ec9fe7a879878f834d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "f8a06b27c7ebf2de3c3747c90a804b6eedfa1f63"
+  }
+}

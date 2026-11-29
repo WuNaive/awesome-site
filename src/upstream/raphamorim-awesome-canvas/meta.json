@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/raphamorim/awesome-canvas",
+  "commit": "28390e0f2f200bfef5d810d0b34df6fe175a261e",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "fcbe764f6f165b4561339fdd3e758124a5f29bab",
+    "README.md": "35ab446e49c7b17c6a999234b51b83473831e60e"
+  }
+}

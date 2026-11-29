@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/GustavBertram/awesome-common-lisp-learning",
+  "commit": "2bcbbc47a9bce0dfbf5dd81d97f94d1d8360ae11",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "LISP_logo_mid.png"
+  ],
+  "files": {
+    "LICENSE": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+    "README.md": "bff6e3fad8336ae00ee39ef1d97756ab79373502",
+    "LISP_logo_mid.png": "bda06bdcfeaac9bd94d17761f0d5fc06f9cdddd6",
+    "contributing.md": "cfe952ed24dfb66929e8172d8c33cb931832f956"
+  }
+}

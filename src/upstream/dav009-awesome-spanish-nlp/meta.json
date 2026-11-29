@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/dav009/awesome-spanish-nlp",
+  "commit": "3738970b2048e8e67901b6311e77670dcf223f35",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "fd31560030601a758bc057225b9f62a15e5c610d",
+    "contributing.md": "50a3a8e533f79a5a852d12fb38bd82b53833c80c"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/alferov/awesome-gulp",
+  "commit": "d88ab8cfd759bc3becd73b90996f08ac49f4d32a",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "ea6302b8b5697f3a940743e5f7f77a2856415d72",
+    "contributing.md": "ac1436fad554e454c245d48417ccd960170641aa"
+  }
+}

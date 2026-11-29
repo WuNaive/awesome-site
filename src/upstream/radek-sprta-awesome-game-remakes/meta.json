@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/radek-sprta/awesome-game-remakes",
+  "commit": "0126dcf46e4e19fce3a4083d3a859ce73f9008af",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+    "README.md": "fa916a9b030aa1f0008b923d6ae9856555d5cffa"
+  }
+}

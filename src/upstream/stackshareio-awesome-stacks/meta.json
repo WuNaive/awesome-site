@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/stackshareio/awesome-stacks",
+  "commit": "70c81c220f254b9ca37cc5692cb29bafac306768",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "src/images/awesome-stacks-logo-github.png"
+  ],
+  "files": {
+    "LICENSE": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "d3d67a5ebd30aaba61fa3aa5a397078b2d165644",
+    "src/images/awesome-stacks-logo-github.png": "6533c6ee3e4a81ac0226aee4f3479f6f7e11686d",
+    "CONTRIBUTING.md": "368c36453f618d7bb28a315602bc931acf41a42d"
+  }
+}

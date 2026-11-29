@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/TalAter/awesome-book-authoring",
+  "commit": "7bfb27037c798ae743242ad2aa54b776b87bc776",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "138568e96f1575504e7c533ffd944e2f7daa7408"
+  }
+}

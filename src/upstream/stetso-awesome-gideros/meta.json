@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/stetso/awesome-gideros",
+  "commit": "4fa4266feca39bdf4eb9c741f0948622e222b62a",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "gideros_logo.png"
+  ],
+  "files": {
+    "readme.md": "38727cd4177fbdc58aa0bf76bafa591d365f0f82",
+    "gideros_logo.png": "e8245ec628d7f9c5fb4df0fae171dfd5ccad0ee7",
+    "contributing.md": "3b168eb12b473bdabf8bc9075d25980e684b4572"
+  }
+}

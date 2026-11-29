@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/PatrickJS/awesome-angular",
+  "commit": "f0b9f79e702932e6df78e21d0283e2511c373253",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/new/awesome-angular.png"
+  ],
+  "files": {
+    "LICENSE": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+    "README.md": "50bf63f2d8e78ad718d33aaa498a1a784252682d",
+    "media/new/awesome-angular.png": "5995126f8b083335fc83bc75aa3f630b1b2ac224"
+  }
+}

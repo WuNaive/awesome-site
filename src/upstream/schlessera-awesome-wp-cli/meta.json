@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/schlessera/awesome-wp-cli",
+  "commit": "f39a7973045c5d916f2a92658bf7ec7c05b81973",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "assets/wp-cli-bw-trans-filled-tight@311x160.png"
+  ],
+  "files": {
+    "license": "0037cde32b55deaaf16acd7252de5d283e54c3d6",
+    "readme.md": "b0c05215e2c6dbc756ed8a2f7933b5d23fa9a603",
+    "assets/wp-cli-bw-trans-filled-tight@311x160.png": "3914ce57970abc70a6364263c95df5f151698987",
+    "contributing.md": "be1a47074bac57deb8e74420a20a4166a3d92db9"
+  }
+}

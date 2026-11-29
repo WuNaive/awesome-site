@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/shopify/awesome-hydrogen",
+  "commit": "bb3eec5064a8d93d2a0ae38e7c28eabc19411466",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/hydrogen-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "47f5f767747f3d598c9dae45b8525616387bef77",
+    "assets/hydrogen-logo.svg": "c0acdbbd8581fff0a41a3e6eab2a9b205a09236a"
+  }
+}

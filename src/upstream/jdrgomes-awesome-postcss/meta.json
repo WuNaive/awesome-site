@@ -1,0 +1,34 @@
+{
+  "url": "https://github.com/jdrgomes/awesome-postcss",
+  "commit": "7fbed6968a775a01a4a7468c510621dc9ef609bd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "topics/articles.md",
+    "topics/community.md",
+    "topics/guides.md",
+    "topics/official-resources.md",
+    "topics/podcast.md",
+    "topics/plugins.md",
+    "topics/presentations.md",
+    "topics/task-runner.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "bfa372be5354d7196249abe6cc676ecc8e6c8bca",
+    "README.md": "46f4649098dd028be84dc351b7525ec909d77e6d",
+    "topics/articles.md": "fa890f114c2339295654b09e0a3818c0264ce33b",
+    "topics/community.md": "67ff3ad1f68c02e0dcf4d133db23743345f3eeb2",
+    "topics/guides.md": "a14e703c18a948ea9d9b4913e435463eb9581815",
+    "topics/official-resources.md": "21cb7b4536329b2f9aab40ae95c5726bfaaf9ffe",
+    "topics/podcast.md": "b11b26cc158c264a49f9bedd3ae5ff16c8cbdbcf",
+    "topics/plugins.md": "f2c915573aa134ee2f76cf30c7291b1689e4bf42",
+    "topics/presentations.md": "5ef58a39ffdd1bd3143210f8879c529a417674ba",
+    "topics/task-runner.md": "8920f1371ef7f52b8d714c31c216589abb8e57cf"
+  }
+}

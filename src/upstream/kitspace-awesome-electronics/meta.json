@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/kitspace/awesome-electronics",
+  "commit": "c26fbef5b21b0c381d11292e50597333a1c75c79",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "519285e1f82ab094d0a163065a47a7ca6bb62daa",
+    "contributing.md": "58b7603072e7f4f3fc40811364b4ae77841b4fa5"
+  }
+}

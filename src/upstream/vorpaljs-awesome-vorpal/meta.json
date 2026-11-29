@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/vorpaljs/awesome-vorpal",
+  "commit": "0dfb5d7ae586b9ee6a0c58d9d987ecc31546218f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "45e015a9076b75943197fddde67df8e5d0756eb9",
+    "contributing.md": "b1ce5f5793aee1859751b97eb5b72b85e35510b7"
+  }
+}

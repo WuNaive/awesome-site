@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/sindresorhus/awesome-electron",
+  "commit": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "electron-logo.svg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "a16961f2067a5950570ea8ca2b0ed48ce4029c65",
+    "contributing.md": "d04726fe9f36b9dad9d77f280a6a52fa1a79984d",
+    "electron-logo.svg": "aa98db892f00915555242ea9930a79b4bb7c8ba0"
+  }
+}

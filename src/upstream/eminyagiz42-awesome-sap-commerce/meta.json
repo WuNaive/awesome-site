@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/eminyagiz42/awesome-sap-commerce",
+  "commit": "6248ecaa216285afa68fc5f2d06f4aabc032cf26",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "355231d7d277a902b799dd27aca67bd947588e20"
+  }
+}

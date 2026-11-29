@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/georgezouq/awesome-ai-in-finance",
+  "commit": "c9b56fb7cebe60d9757470c7fba71376d6b45755",
+  "primary": "README.md",
+  "chinese": "chinese.md",
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "chinese.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "0ef549bff1363400d6d2aec0cac4364c494e985d",
+    "chinese.md": "ad2b705ba4e9889ae88a6ffe124d23c10ccc8318"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/tindzk/awesome-scala-native",
+  "commit": "f123ecfbe20d83b7d7800bc84fe4b5a927d3e32f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "README.md": "c16a3dacd9272994c74b8ec1858ac8778c8f8a63",
+    "logo.png": "50ef8467d6c0e30347142c7d5859d600f1f7f4af"
+  }
+}

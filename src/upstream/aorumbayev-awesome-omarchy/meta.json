@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/aorumbayev/awesome-omarchy",
+  "commit": "12c94f64c3a74639173249db9decd03ef2f5895c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "c7a74f9fdf5ac6af19ef7d6654dc3ef52e4e0d83",
+    "README.md": "90282d5e0ce98db288f092ffed618c9e35d4ed02",
+    "CONTRIBUTING.md": "44e94b6eea26056a85272f7378b166f38e7ac2ff"
+  }
+}

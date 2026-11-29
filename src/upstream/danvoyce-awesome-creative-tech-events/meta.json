@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/danvoyce/awesome-creative-tech-events",
+  "commit": "9b47ef916df85fdb5e9a9df5aa9f5b8f49d67ac1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "c162891ac113215b45de9d6e4e9088d4f62e2f42"
+  }
+}

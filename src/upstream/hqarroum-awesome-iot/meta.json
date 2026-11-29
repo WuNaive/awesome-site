@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/HQarroum/awesome-iot",
+  "commit": "97df1085069fb6f1c175290d9a57e50e0b35c1d0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "iot-logo.png"
+  ],
+  "files": {
+    "LICENSE": "94c7a850901708c53f608830380a166d6c7111aa",
+    "README.md": "09a5e29f5e9c3dd145f56f30ca56d0f8f9424d8b",
+    "iot-logo.png": "0499136691c2d8bc4ef683c8a3a68506b896fb25"
+  }
+}

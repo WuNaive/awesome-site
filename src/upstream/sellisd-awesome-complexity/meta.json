@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sellisd/awesome-complexity",
+  "commit": "31f560f125dbb8930f3e754148872c7e5ee812ea",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "366f5e22fc821d371945677efc03d5a0f653fa71"
+  }
+}

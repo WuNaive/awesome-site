@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/rockerBOO/awesome-neovim",
+  "commit": "c04392ea33069efc21ad286cd01cdeb1ca5f99d4",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "c173e83ec54906a35bafceb2db88a63c4fc172a2"
+  }
+}

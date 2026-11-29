@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/JanVanRyswyck/awesome-talks",
+  "commit": "0d3545efeaa8326cccf74cd5263a292419d138ab",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "40f19ebb774f27a0fc8aeba069cf6c34e298d848"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/msub2/awesome-webxr",
+  "commit": "26412b6e15d9bf5f3a55256b3458892d4a187139",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "webxr-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "4321aa878c27b1b40f42d5790382026fd090b302",
+    "webxr-logo.svg": "75ec674a41b691c1f7a38f0a4214499a53363bc7"
+  }
+}

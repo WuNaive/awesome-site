@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mmccaff/PlacesToPostYourStartup",
+  "commit": "1941a95f344d90ea5ffe2e0b4c25ffa92dfd3d73",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "44f754b3f64dd5162d453e5d74ca4e6387018621"
+  }
+}

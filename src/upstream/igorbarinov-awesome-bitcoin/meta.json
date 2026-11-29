@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/igorbarinov/awesome-bitcoin",
+  "commit": "1357b0ee15cb36396cf46adf26b978a9e7f429e7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "38ba32889052cea4c27cb48a0daf22b238e0cadc"
+  }
+}

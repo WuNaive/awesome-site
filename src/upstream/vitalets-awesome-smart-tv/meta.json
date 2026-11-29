@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/vitalets/awesome-smart-tv",
+  "commit": "951430710eadbee3f7769a08eabd746fb3c80bc5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "327a54fc9f7a188c6dedd85cd86113228536526f",
+    "CONTRIBUTING.md": "df7b9e89bc9513295ea850c8fd4428c5044ab822"
+  }
+}

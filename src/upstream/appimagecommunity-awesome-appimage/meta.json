@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/AppImageCommunity/awesome-appimage",
+  "commit": "3634443657f8fb445a4c3f7266f46e431697fbdd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "616f74f42e69d0ad03ec3461ce74ce6e9a6a6ef4",
+    "media/logo.svg": "1cd92fa1917cd2b7f676e1d2663225e55a973e19"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/stingalleman/awesome-audiovisual",
+  "commit": "84cb175d4d7d54149fbc42932e6b243a603b47d3",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md",
+    "HARDWARE.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "7a2c91f802fee1cc31880bfa88cc90f4510fb674",
+    "contributing.md": "be75552c8c29d4afafbb9c52c264a41e843640d0",
+    "HARDWARE.md": "c3557d6389772cab05c5f3a38d2ad0666800a9b4"
+  }
+}

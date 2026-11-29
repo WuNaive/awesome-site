@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/brillout/awesome-redux",
+  "commit": "17361131085f3558a15f787a1c8ac4a20b9f8932",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "license": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "readme.md": "71dc82b4160bc4dfcb4fff0bda79b5aedb709acc"
+  }
+}

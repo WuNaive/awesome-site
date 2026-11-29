@@ -1,0 +1,29 @@
+{
+  "url": "https://github.com/seriousran/awesome-qa",
+  "commit": "b5d2f5f3030c35b772e2c0064cf896377b913724",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "mds/named-entity-recognition.md",
+    "mds/relation-extraction.md",
+    "contributing.md"
+  ],
+  "images": [
+    "images/img-001.png",
+    "images/img-002.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "f9c4de59f3bb6b7ff82f2faeedab28a0b439403d",
+    "mds/named-entity-recognition.md": "b577b5627e350ca9b83c4994b46f6ae0d406a3a9",
+    "mds/relation-extraction.md": "e3d05f7c51c141410994b8d6c7bddf92e32a53b4",
+    "contributing.md": "07e1806142567288e56f4a1e5c1ca3c7567085d6",
+    "images/img-001.png": "6e96c80a662e89a675b85c0c0bbf6c542641cc87",
+    "images/img-002.png": "977bc800cb53fdf77fcb57822f0dc77784284445"
+  }
+}

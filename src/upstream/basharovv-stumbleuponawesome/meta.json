@@ -1,0 +1,29 @@
+{
+  "url": "https://github.com/basharovV/StumbleUponAwesome",
+  "commit": "a7485e5f442afd1b324b524776e2571c8c5b924a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "images": [
+    "extension/images/icon_128.png",
+    "header.png",
+    "rabbit-hole-icon.gif",
+    "rabbit-hole.gif"
+  ],
+  "files": {
+    "LICENSE": "73e0ba3dba4b183cda89ea4473f7f347c839a914",
+    "README.md": "7eeee2623542a43891b088b1f72be1f040c3865a",
+    "extension/images/icon_128.png": "6b1a3d85d1986a3f63b50bbd37cf1a87e714a62f",
+    "header.png": "ebc8709656f450b2fb6d15a61a5a6ec6d0d41594",
+    "rabbit-hole-icon.gif": "cbe752bf9b2d5b8b6cc71635703df3657d734696",
+    "rabbit-hole.gif": "a999231cbc8816d3955ecbb695490d620612a6f0",
+    "CHANGELOG.md": "aafc51f1e67ad816aad265fa20cffcfe5007ace4"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/aliesbelik/awesome-jmeter",
+  "commit": "e017b86c2a0253ff508b3b643f21dbab2f06c5b9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTORS.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/images/jmeter-logo.svg"
+  ],
+  "files": {
+    "LICENSE.md": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+    "README.md": "1634777bbe2063d3d573f7962eca5d7da568aa75",
+    "CONTRIBUTORS.md": "b055d1cc2098290b6915156dcc6e763d67c3ace3",
+    "CONTRIBUTING.md": "0c18850575c45e783defab9c616c20aacc65ba54",
+    "assets/images/jmeter-logo.svg": "a5ab111a620f542c82a82c1c9c163198c04fb2f3"
+  }
+}

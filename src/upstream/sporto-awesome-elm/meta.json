@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/sporto/awesome-elm",
+  "commit": "4cbaafcc77d4cabe5a45d2ef4ed40e50c232d157",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/elm-logo.svg"
+  ],
+  "files": {
+    "README.md": "4f12e67ba9b9d7fa2b681e8527da0035c674ab24",
+    "assets/elm-logo.svg": "7d669f0ae638adc624a8b35a665dfc622ae2f79a"
+  }
+}

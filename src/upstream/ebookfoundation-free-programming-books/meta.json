@@ -1,0 +1,34 @@
+{
+  "url": "https://github.com/EbookFoundation/free-programming-books",
+  "commit": "53ea9c736e54178c7a4d64ea3a1c8fc51b185723",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "books/free-programming-books-subjects.md",
+    "books/free-programming-books-zh.md",
+    "courses/free-courses-zh.md",
+    "more/free-programming-interactive-tutorials-zh.md",
+    "more/free-programming-interactive-tutorials-en.md",
+    "casts/free-podcasts-screencasts-zh.md",
+    "casts/free-podcasts-screencasts-en.md",
+    "more/free-programming-playgrounds-zh.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "10fabd90118f7ce38bb2e4753e105e744442a429",
+    "README.md": "4381df60280381cac21503d7ad91ac0babf17936",
+    "books/free-programming-books-subjects.md": "481627ae5ed11fc8723bb7984aa6a01812b3aa78",
+    "books/free-programming-books-zh.md": "d65d5fd974cd6f912a20475d354113490065d726",
+    "courses/free-courses-zh.md": "631aa2dfcceaaaaa4933bf3ca871d4e330e0ee19",
+    "more/free-programming-interactive-tutorials-zh.md": "2b069cd493d58b877c710395d67b8c8460310839",
+    "more/free-programming-interactive-tutorials-en.md": "54bee5c46abeac4b907fb7bd36321362fe5cbe7d",
+    "casts/free-podcasts-screencasts-zh.md": "542f325d449cb4de572f769e275b55749787e372",
+    "casts/free-podcasts-screencasts-en.md": "b5983f62e6ccd53db0351a5b6a3f2c6829b474b6",
+    "more/free-programming-playgrounds-zh.md": "6b90e056b4bcd22f2e882db19284b071e522fddb"
+  }
+}

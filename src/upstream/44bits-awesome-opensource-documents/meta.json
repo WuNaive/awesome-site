@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/44bits/awesome-opensource-documents",
+  "commit": "0ba93942f271e4f89202320a40571a82835c401d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "362b6e2ba76482bea1358c28549a6d685e4ad4d5",
+    "README.md": "b16ac094fefc9626982d690d92508b04d476f807"
+  }
+}

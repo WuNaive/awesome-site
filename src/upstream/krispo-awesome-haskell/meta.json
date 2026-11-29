@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/krispo/awesome-haskell",
+  "commit": "acb1dca40bb9045d2d93d9649209ed9928aad2d8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "3d137798994f33b1d6b8cfe5d18ea7f97340d738"
+  }
+}

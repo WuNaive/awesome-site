@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/cicdops/awesome-ciandcd",
+  "commit": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "GPL",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "d6a93266f748d606b884f9434ff662fe80b9dc21",
+    "README.md": "6c8ec647ad83c1e5cd30ed773b31f31fe3478884"
+  }
+}

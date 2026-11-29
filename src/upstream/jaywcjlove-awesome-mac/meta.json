@@ -1,0 +1,34 @@
+{
+  "url": "https://github.com/jaywcjlove/awesome-mac",
+  "commit": "b4a7bba366d143fc7cc161b620ecaa059d3ce4a5",
+  "primary": "README.md",
+  "chinese": "README-zh.md",
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "README-zh.md",
+    "README-ja.md",
+    "README-ko.md",
+    "README-pt.md",
+    "feed/feed.md",
+    "command-line-apps.md",
+    "editor-plugin-zh.md",
+    "command-line-apps-zh.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "46c10b78cf12a7b13a2d26e702057c6197a48410",
+    "README-zh.md": "bb045ddb8f6b81fe11fca836f7931b0bf1b23970",
+    "README-ja.md": "33e7525794365a203e4429677772aacf3d4b1a15",
+    "README-ko.md": "128cb0db024f830f7b0fdcc7e7dff839eea92422",
+    "README-pt.md": "d710190051026255cde91680ebec02c8197cd486",
+    "feed/feed.md": "2fc3abbde1afee54ba496d3e51185bf01b613ef4",
+    "command-line-apps.md": "4ec2bce6665989a0d4384b81de6d08b6d37ba7ce",
+    "editor-plugin-zh.md": "3347f9c74a62cd5fa3e45d240def7acf63f34d6b",
+    "command-line-apps-zh.md": "983f9619b1a872f406d9a855225219c138522748"
+  }
+}

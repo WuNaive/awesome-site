@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/fuse-compound/awesome-fuse",
+  "commit": "02d2a50b7444a186bf91f9bdb6529817765c44bd",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "95274f3369b4278e1762567c62fcadb90ee2d15d",
+    "CONTRIBUTING.md": "c2d0d64b09869da86b14b4923c1c60a34ea6fa84"
+  }
+}

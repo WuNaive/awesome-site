@@ -1,0 +1,61 @@
+{
+  "url": "https://github.com/dend/awesome-product-management",
+  "commit": "1080c4e1921e17bcf5540f59ff1f400124f17b81",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/hellonext.png",
+    "media/logchimp.png",
+    "media/obsidian.png",
+    "media/pod-art-of-product.jpg",
+    "media/pod-design-details.jpg",
+    "media/pod-how-i-built.jpg",
+    "media/pod-lennys-podcast.webp",
+    "media/pod-masters-of-scale.jpg",
+    "media/pod-pitch.webp",
+    "media/pod-product-hunt-radio.webp",
+    "media/pod-product.jpg",
+    "media/pod-rework.png",
+    "media/pod-startup.webp",
+    "media/pod-the-work-item.png",
+    "media/screeb.png",
+    "media/tool-figma.gif",
+    "media/tool-notion.gif",
+    "media/tool-productboard.png",
+    "media/tool-taiga.gif",
+    "media/tool-taskade.gif",
+    "media/tool-tenzu.gif"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "657a6e77b5de321559707a9428ed74dd764d21df",
+    "media/hellonext.png": "f7cb24ef7dc484ef0aae55bc965e449a14f4ef2a",
+    "media/logchimp.png": "0df2ddb53d3e8e74bbab179076a5318d20c47d0c",
+    "media/obsidian.png": "06f7b7cbb1cad7efb11aa55a2793a8a0cc49f995",
+    "media/pod-art-of-product.jpg": "0012cf9b2e086773b68cb1d0e3bddece34260010",
+    "media/pod-design-details.jpg": "5d938c9df6bc4ff03900724eae2ac424b0f24bf3",
+    "media/pod-how-i-built.jpg": "2721b8c938637f5c8ab573120ca05a818699ec81",
+    "media/pod-lennys-podcast.webp": "5d5b15f883c6572d9ee00e31990183329f396dde",
+    "media/pod-masters-of-scale.jpg": "d554ad8d41ef6142acda5fce71f633c2fcec316c",
+    "media/pod-pitch.webp": "f9b9bed377e4718a92307259fa4b60960f03ffee",
+    "media/pod-product-hunt-radio.webp": "cb185d4d7bd8a48799f8efd281e2f583b18c6a36",
+    "media/pod-product.jpg": "1064f06ccddfc87ab93698644b9fb5deb0fe4de1",
+    "media/pod-rework.png": "9a44c7f338eb916d03d673ce1c467b991e8c6dab",
+    "media/pod-startup.webp": "8ff2cfe4e79334e66d6128caf2e1f4346878aac2",
+    "media/pod-the-work-item.png": "c528d2b65fcb4ad7f37cbf97fc449dd2440e0b28",
+    "media/screeb.png": "75bf2659e0d44b7db50b8ad73272728e1e9fd8a0",
+    "media/tool-figma.gif": "ebd2e44d72fb9cc2659f858a5a9bd1ce86ee6db7",
+    "media/tool-notion.gif": "4e3828d29639bf0a82595873a403d7e80e033059",
+    "media/tool-productboard.png": "ba7587fdf96a9663f2c9aa2a6e8d18e9ce0d6bb8",
+    "media/tool-taiga.gif": "a0701eaedaa328d8d2bd3baf9ae86d7f0a5df8e6",
+    "media/tool-taskade.gif": "72d51368eb1654847e842db579e57a6f3f6bbf76",
+    "media/tool-tenzu.gif": "fcf2023774be3d304afefa5a5350a1336173892a"
+  }
+}

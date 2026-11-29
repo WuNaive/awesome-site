@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/nirgn975/awesome-drupal",
+  "commit": "8327cca5c8a5016acdb5f934efa5b680d8e9f38f",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "icon-drupal.png"
+  ],
+  "files": {
+    "readme.md": "9f8cd4a0bd86e858fafa4dfda46cf6099987896b",
+    "contributing.md": "e4b9b08032b97c185859add52fb15145a98b2f40",
+    "icon-drupal.png": "5181b1d1ca93fda5138f36712986771700688823"
+  }
+}

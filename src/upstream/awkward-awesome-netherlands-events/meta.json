@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/awkward/awesome-netherlands-events",
+  "commit": "ff3d9ebbe94936a84d4d423b1f7a22529e3374a7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "6cf3efd39d2f5dc6dc316dee8809dc8c07a4ccba",
+    "README.md": "1726380e6e0cd88e63c1861de9805e044366e9bd",
+    "contributing.md": "2198e13cabbf5f1e7a18f626682dbdcaf8a983db"
+  }
+}

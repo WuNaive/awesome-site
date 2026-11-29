@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/phalcon/awesome-phalcon",
+  "commit": "38e4374d9ac38599438f1e79d686bdec781957ae",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "47b914b22ca4fab1ed9fa2a3f10bd3b9342154f5",
+    "README.md": "d850a9aa11365b1dc2f5d2d368b15a5fca7f7b6d",
+    "CONTRIBUTING.md": "3372d6f18f5c6d2e0e92bfbdefaa81f2bdd73b94"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/typeddjango/awesome-python-typing",
+  "commit": "bf4feee7fb2b44acbdbcdc3deb4f9e21f8bf7645",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+    "README.md": "60604490ff37e2013645ee83b7e1c688d6786fee"
+  }
+}

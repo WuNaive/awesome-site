@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/SrinivasanTarget/awesome-appium",
+  "commit": "e3f49ef31ed597be1d88b0813194e7d667e5abb0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "29036807f2648a0ae3b88901ab71cbb4d002f98c",
+    "contributing.md": "92016e77d98d57c844694c58ca6bff2d029a72b8"
+  }
+}

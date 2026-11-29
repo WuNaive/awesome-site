@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/expede/awesome-relay",
+  "commit": "c467b6d340ac901abfe8303e49e76c031ce3a647",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "4d6254297c10b50976b274010e484a0974f7f39f",
+    "README.md": "ad20d877c15afd7fb5a79a634f7d551fc104c146"
+  }
+}

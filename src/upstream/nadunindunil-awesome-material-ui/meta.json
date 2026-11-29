@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/nadunindunil/awesome-material-ui",
+  "commit": "1ad57193c1ea22ad0911108c5ccd7fe4095f2b36",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "material-ui-logo.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "c65c46399a4d2bd46f0350903ae9156d5d4c866f",
+    "material-ui-logo.svg": "9c2dba7ee0094aad4ab426a0d18679a507ce5697"
+  }
+}

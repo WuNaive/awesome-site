@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/shuaibiyy/awesome-terraform",
+  "commit": "1aeaedfa2198ad2c61b4184bfc2b6501199519b8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "terraform.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "a036d08ff23b9758d15952737b3f7cf70ec88d54",
+    "terraform.svg": "5f940e667862af7a73babd45c914415e489fb557"
+  }
+}

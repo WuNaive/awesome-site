@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/cerberauth/awesome-openid-connect",
+  "commit": "6f701e9f53f00bcb48ac8aee3b1abc1c8958b001",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "9e42ba0c53849a20832ae3f6a9e8a946e430017a"
+  }
+}

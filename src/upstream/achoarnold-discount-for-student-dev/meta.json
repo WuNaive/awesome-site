@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/AchoArnold/discount-for-student-dev",
+  "commit": "df933d477818744d8a1356441997c5778b748b81",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "d87673546637576cc88f92fb92e4b371501f904d",
+    "contributing.md": "0ca47bb38be01910e8c01cbbfcc3b5127115c74f"
+  }
+}

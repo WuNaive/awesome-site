@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/cosmos/awesome-cosmos",
+  "commit": "ec1d8616aa879ed04204cb07ea4ea98ac42f356f",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "e4be679b73025dc0c0d8bb94df68bec111faa146"
+  }
+}

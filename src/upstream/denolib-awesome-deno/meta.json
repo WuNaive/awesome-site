@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/denolib/awesome-deno",
+  "commit": "d10f70bd7ec838f3e88e3b7eb48f8c37839d7fb0",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "deno-logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "a99b1f5309cecfaeee8d29f3757920bb69d26a5d",
+    "deno-logo.png": "dcd89492033111844729410054f7c688ddaf7520"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/fsprojects/awesome-fsharp",
+  "commit": "ac804c4ab0148ac25c4e0c7e3083c27da53c58bf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.txt": "3bbbc1ee92562e6a2eebfc6a366f4309d06c7d54",
+    "README.md": "385cabae0732af4cafd55cbe5e30a23aa81dc7bb"
+  }
+}

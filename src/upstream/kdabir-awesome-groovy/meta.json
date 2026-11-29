@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/kdabir/awesome-groovy",
+  "commit": "f298f64d3b5b1915c61b8c31c7bada60db636e91",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "7ec448e98118fa22e04389ba0b8321aa17b30244",
+    "README.md": "a3dbb4ed723ca40129dce33b9ed6c8844f8a4c79"
+  }
+}

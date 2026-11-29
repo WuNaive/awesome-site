@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/ttt30ga/awesome-product-design",
+  "commit": "cbe26439af5c6331ac24ac32b842d597361b2796",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [
+    "images/apd-icon.png"
+  ],
+  "files": {
+    "license": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+    "README.md": "b85a3b4d7bfa33043a0fc22ad244450c6463189f",
+    "images/apd-icon.png": "890e59fa3c24d5994d9cb731a66eed817f4bf1ba",
+    "contributing.md": "fccc05c00d1c2fcbd0b3b659207cef450d439ab5"
+  }
+}

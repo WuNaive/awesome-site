@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/flame-engine/awesome-flame",
+  "commit": "2a55fddcef8bea720419e58128ed0da3624df4bf",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "media/logo.png"
+  ],
+  "files": {
+    "LICENSE": "307859907c39801e734d831cffe476358336c5ef",
+    "README.md": "b573a48927cba04039f62b5f9338fe17941cb7db",
+    "media/logo.png": "0eb1b6d1b00c1171eeaa54dd012973eca50d80d9"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/KotlinBy/awesome-kotlin",
+  "commit": "31201f424d72716041334392afa6fb40df8fbe7d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "Apache-2.0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "8dada3edaf50dbc082c9a125058f25def75e625a",
+    "README.md": "37559455ba4d0de495afbf68dcd8953cc721fd1e"
+  }
+}

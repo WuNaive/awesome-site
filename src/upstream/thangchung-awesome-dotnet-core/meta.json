@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/thangchung/awesome-dotnet-core",
+  "commit": "26204aa32be461a7a88c2c372050ffeaed6bcde9",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "3fb59904a45f039dec4be04e89cae9976198a79f"
+  }
+}

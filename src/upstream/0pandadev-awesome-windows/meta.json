@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/0pandadev/awesome-windows",
+  "commit": "7e10831b09c397b3214f6e8bd82ee2537242af42",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "assets/opensource.svg",
+    "assets/paid.svg"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "bede8bdca770f1ceea920cf25ade629400d6de87",
+    "assets/opensource.svg": "88e0d7307084a58e28e13c32c2cc617a81ea9833",
+    "assets/paid.svg": "05077f7e0b783dfa9d81bd433c2e7a3ab6389c68"
+  }
+}

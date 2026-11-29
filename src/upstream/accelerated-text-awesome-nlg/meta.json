@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/accelerated-text/awesome-nlg",
+  "commit": "80e5f2d96e983a8d9f9f547e720c61f4a59c563c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "logo.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "f03e7c0516d6869254a61d7e683a391cf1d2a902",
+    "logo.png": "316687ca2677f0ec9568ca69a7a92c04bbb72dd5"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/lucasviola/awesome-functional-programming",
+  "commit": "0eb0e24ac35c92d6dfde5d6d16d168317dba69d9",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md"
+  ],
+  "images": [],
+  "files": {
+    "readme.md": "fcd57b4003be3c182b362506bd8eb97d81272aec"
+  }
+}

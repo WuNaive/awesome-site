@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/altamiracorp/awesome-xai",
+  "commit": "e1cc800f781b3d5755f4e3f3eb07034b0ca6f61e",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "images/icon.svg"
+  ],
+  "files": {
+    "license": "61a6eeab23f294344f7d8fb44fcbd04cb3cc7848",
+    "readme.md": "6ee0f4ef7205f525e7dbd04facc5642d69accb49",
+    "contributing.md": "48aba9d79aefff2c1eddd171e34b65df27f8da6e",
+    "images/icon.svg": "5ec5923c5f88af8be8f81572c28480ad018dca7f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/ambster-public/awesome-qlik",
+  "commit": "8aa79aaf8bb83a762c780b85d65dd4c0a35f12df",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license.txt"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "license.txt": "d38a5ca3010bc10523cae7f677f9274d546bf35b",
+    "README.md": "18ae9f42e3fb89075c44ca9642a31b2e04b9e771"
+  }
+}

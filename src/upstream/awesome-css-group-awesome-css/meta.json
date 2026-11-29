@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/awesome-css-group/awesome-css",
+  "commit": "b60cb7eda8224ee1e086dfc68012b6466812515b",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+    "README.md": "9e9cb6ff065e3dfa0d89ece0ff47451ff24fff22"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/brycejohnston/awesome-agriculture",
+  "commit": "4134dd54c4617c437063acca27d6986efccab600",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "61a6eeab23f294344f7d8fb44fcbd04cb3cc7848",
+    "README.md": "7be6922b8b1a27530cc6ad73777c76cd203bc39c"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/robinrodricks/awesome-actionscript3",
+  "commit": "b56e5f021fa79f4c8567f49e81e231db37f3a7a5",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+    "README.md": "44230c8c52789c66bc8f5706bee00de70ea5abe8"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/johnjago/awesome-theravada",
+  "commit": "b117d96b78e121751614d7ee172730d8c763aa7d",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "c9e3fe5b62cf4956480caf518e1a57ec8584d2e9",
+    "README.md": "f2f7fd7c437458c99b58aa0f1da463e8a999c976"
+  }
+}

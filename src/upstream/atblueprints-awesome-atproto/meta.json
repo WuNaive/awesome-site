@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/atblueprints/awesome-atproto",
+  "commit": "bd349ee48e4900e613a68389088cf80db9dd1647",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "assets/logo.png"
+  ],
+  "files": {
+    "license": "9ab28a0b42224629dba01af87b9333bb5ac63b2d",
+    "readme.md": "f34c023f25cb8cc43cf59844070e7e4569ba8a70",
+    "contributing.md": "494aec727765b6c4d23988713be06f57f28a82a2",
+    "assets/logo.png": "8440030bdd5d3f5727c8854fdc16a95fc3849eb3"
+  }
+}

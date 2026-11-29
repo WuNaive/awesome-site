@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/browserify/awesome-browserify",
+  "commit": "185b31da0995d9fe9a20f56add08c22406ed5be9",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "browserify.png"
+  ],
+  "files": {
+    "readme.md": "11924cc71172fb885cfba07430605e6ac61e385f",
+    "browserify.png": "98d6bf5f6f5cb17d6fcca895f410102f9b2cd622",
+    "contributing.md": "10a8e610bbd98cbc073127e004397d35ee9cf972"
+  }
+}

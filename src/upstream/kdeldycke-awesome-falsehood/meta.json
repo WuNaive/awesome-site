@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/kdeldycke/awesome-falsehood",
+  "commit": "0b1aaba9cf2ce879b2188a93ea8ee46604a62304",
+  "primary": "readme.md",
+  "chinese": "readme.zh.md",
+  "license": "CC0",
+  "licenses": [
+    "license"
+  ],
+  "docs": [
+    "readme.md",
+    "readme.zh.md"
+  ],
+  "images": [
+    "assets/awesome-falsehood-header.jpg"
+  ],
+  "files": {
+    "license": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "9fb68d422616239b8a9c480756687fac69d10a3a",
+    "readme.zh.md": "ccefb22322467af5a70c2aa97c9677e340f1d499",
+    "assets/awesome-falsehood-header.jpg": "9063b8ab91396f704a64b5e228f4c443cb83fd51"
+  }
+}

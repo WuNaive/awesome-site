@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/markusschanta/awesome-jupyter",
+  "commit": "d5b7d1182260325f3382c68110d627b36b2f31b8",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC BY-SA",
+  "licenses": [
+    "LICENSE.txt"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [
+    "assets/deepnote.jpeg",
+    "assets/logo.png"
+  ],
+  "files": {
+    "LICENSE.txt": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+    "README.md": "3bfdb73d43c55e4c8362d4f3ce51fa5d5ebc0779",
+    "assets/deepnote.jpeg": "d5318b308916bc7235e1067f4c8df6873b93219e",
+    "assets/logo.png": "85daa296bd47decf80e7a1160f6c5a56a735602c",
+    "CONTRIBUTING.md": "c010b439f5439fcd986100c443e70055dc20ace5"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/TalAter/awesome-service-workers",
+  "commit": "e84fb0dfa784e2ec8f68c2e6d1cfb718d70f9a5c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "6258ccb4d4bb105fd355beade796dc83fe30bc87",
+    "contributing.md": "1f4bfb5cb9aa342c887776a2db7d72b5dd842b8e"
+  }
+}

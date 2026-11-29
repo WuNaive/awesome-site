@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/grafana/awesome-k6",
+  "commit": "e1c1f3cd394f58b62c71d4fe068d9bf34fbb7d28",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "license.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md",
+    "code_of_conduct.md"
+  ],
+  "images": [
+    "assets/bert.png"
+  ],
+  "files": {
+    "license.md": "fe60c2361cb0b33e5ec4b7be9aeb29b269e55763",
+    "README.md": "f6d5986fee17d8b4086edd4f08fcb09cf6591061",
+    "assets/bert.png": "879a2164f6771164391498c08a924edcb66f4432",
+    "contributing.md": "f1509ac55365bec6e3b957f7de96118c4bad05f4",
+    "code_of_conduct.md": "fff85f83726e913eb660dec23b29fc184ed576cb"
+  }
+}

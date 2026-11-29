@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/petk/awesome-dojo",
+  "commit": "466bea8b41a703bdef70c2ad8eb82c15bd9fb842",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "94fd77af25f980b422f6966bbfcd48eaea8446fe",
+    "CONTRIBUTING.md": "834b7772e4920298a0a200b6bffcd1471327e53c"
+  }
+}

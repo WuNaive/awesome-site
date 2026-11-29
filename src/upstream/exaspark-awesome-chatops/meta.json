@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/exAspArk/awesome-chatops",
+  "commit": "540083ff5535a985d95f94557b98db8a11e186ac",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "d69d42f78615bedd3bcc8b406bd0a247bdd8543d",
+    "CONTRIBUTING.md": "35b300f0ed417029b82b8fb88cc2261ac08eb332"
+  }
+}

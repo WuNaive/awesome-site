@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/adafruit/awesome-adafruitio",
+  "commit": "4f82a243d30de770ff8fd3273d3db543817a3818",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "awesome_io.png"
+  ],
+  "files": {
+    "README.md": "3b8ef02fa1d7333c48a258a4a0d2e6017ac7b66a",
+    "awesome_io.png": "3e2e83782626277067492e600510e3378e211045"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/mxschmitt/awesome-playwright",
+  "commit": "1307ee9969f67cce6fe5c621f12514a56c8c3bb7",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "45f8e425341eb1a57935aa24836e2589301ec370"
+  }
+}

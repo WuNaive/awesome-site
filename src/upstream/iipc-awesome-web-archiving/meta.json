@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/iipc/awesome-web-archiving",
+  "commit": "ae0d03351cb6627b857b95727dfdbc023d7ab0cb",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "e62f88256ec0a2a3a70bcf6d0efb024ac334fc0a",
+    "README.md": "844f9c8fc675070cb592a0caf0deb73f7608d329"
+  }
+}

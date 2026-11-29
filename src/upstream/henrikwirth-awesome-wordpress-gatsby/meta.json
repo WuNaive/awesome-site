@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/henrikwirth/awesome-wordpress-gatsby",
+  "commit": "f28012c3c4f9d363aaa36387d1f31fcb33bde384",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE.md"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE.md": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "66658ea9ed52855a6d690e4496c59e8fea45266b",
+    "contributing.md": "fd2910187723f07b834160ee2b06160ab66218d6"
+  }
+}

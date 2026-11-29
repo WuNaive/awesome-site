@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/aviaryan/awesome-no-login-web-apps",
+  "commit": "f19ded57d860fb86bedcd82d2d967fafb2246e83",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "README.md": "111f45d68de2210310335f3e23bff5a34a0694b2",
+    "CONTRIBUTING.md": "5d43d209b1dc25a9220b26b95065328234d34378"
+  }
+}

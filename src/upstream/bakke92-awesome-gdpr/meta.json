@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/bakke92/awesome-gdpr",
+  "commit": "df0612f4b77553737e0c74fe50ac3045c5df0450",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [
+    "GDPR.png"
+  ],
+  "files": {
+    "LICENSE": "9ebf0e77773156f91813e0cf2ddfb7b0a9121b54",
+    "README.md": "e8b22df19d9cb016777bc15f89bb131126f8c32d",
+    "GDPR.png": "3b32508c2a26d277e0479721e31f2fe12ea9fd36"
+  }
+}

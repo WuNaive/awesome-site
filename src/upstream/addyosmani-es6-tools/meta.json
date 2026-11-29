@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/addyosmani/es6-tools",
+  "commit": "0f2b035833ad9c7158e216f2ffc6bd3774e9689c",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "f6b866e53a698c4aeec71bd98813afc621e5d1a2",
+    "README.md": "46f73e7a38247705d4cd089a665435830d7fea51"
+  }
+}

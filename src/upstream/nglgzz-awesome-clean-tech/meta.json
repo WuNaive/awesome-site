@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/nglgzz/awesome-clean-tech",
+  "commit": "763f76ede222c7e9c652d57a3085a5e802e9ed31",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "fe60c2361cb0b33e5ec4b7be9aeb29b269e55763",
+    "README.md": "4081ad0212ad4b333d700e88fba8841ac9b50612",
+    "CONTRIBUTING.md": "6b12232495e60d687d50a808b453f82d111d0dbb"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/wernerkrauss/awesome-silverstripe-cms",
+  "commit": "8f378e0d9585d40573bc1d7ef65dcabadba265f1",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "ARCHIVE.md"
+  ],
+  "images": [
+    "images/logo-silverstripe-cms.png"
+  ],
+  "files": {
+    "LICENSE": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "README.md": "6339f29bac6cb147234ff285a00924ed1c7ffc90",
+    "images/logo-silverstripe-cms.png": "3429feb739422e695d3897d4412961fff22474d9",
+    "CONTRIBUTING.md": "3dd8c846a1fc18a7729926699fd9091c29a44311",
+    "ARCHIVE.md": "e8cf4aed35f227577d13453ba18daca3281865e0"
+  }
+}

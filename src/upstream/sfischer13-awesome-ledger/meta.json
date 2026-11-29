@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/sfischer13/awesome-ledger",
+  "commit": "0a35c4f474722fb0d86a3dc755417ffbd46c563a",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md",
+    "contributing.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "README.md": "568bed8f0731e60ebac62981a05e6c21ed78d5ad",
+    "contributing.md": "55c19ea7ee99f20e2df9def1d13925104534573e"
+  }
+}

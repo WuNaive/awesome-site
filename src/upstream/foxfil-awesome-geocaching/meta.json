@@ -1,0 +1,23 @@
+{
+  "url": "https://github.com/FoxFil/awesome-geocaching",
+  "commit": "81fca0108e668af88c5b8861e1e466e7ba7d00f6",
+  "primary": "readme.md",
+  "chinese": null,
+  "license": "CC0",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "readme.md",
+    "contributing.md"
+  ],
+  "images": [
+    "pics/logo.png"
+  ],
+  "files": {
+    "LICENSE": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "readme.md": "c1d31b1c9ce17a019701f63da7a94d99be45576c",
+    "pics/logo.png": "6e349d78704d4efaa9d090b50ca678c4675f08ec",
+    "contributing.md": "631bd6ea63b479d67141bf09b0e7485b052dee5a"
+  }
+}

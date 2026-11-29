@@ -1,0 +1,18 @@
+{
+  "url": "https://github.com/rabbiabram/awesome-fortran",
+  "commit": "e5d89392ca33c808a39a23ab230bfd2472331ea3",
+  "primary": "README.md",
+  "chinese": null,
+  "license": "MIT",
+  "licenses": [
+    "LICENSE"
+  ],
+  "docs": [
+    "README.md"
+  ],
+  "images": [],
+  "files": {
+    "LICENSE": "560a8664b00b73d19b4c90f6d4ff5e20abfca892",
+    "README.md": "7861e8999182accb44230395f1b7927e90ed54ae"
+  }
+}
