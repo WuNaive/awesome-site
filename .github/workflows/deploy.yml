@@ -29,11 +29,11 @@ jobs:
       - name: Install build dependencies
         run: npm ci
 
-      - name: Build
+      - name: Build and check
         env:
           SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io', github.repository_owner) }}
           BASE_PATH: ${{ vars.BASE_PATH || (github.repository.name != format('{0}.github.io', github.repository_owner) && format('/{0}', github.repository.name)) || '' }}
-        run: npm run build
+        run: npm run check
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

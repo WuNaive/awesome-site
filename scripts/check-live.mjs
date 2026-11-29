@@ -4,6 +4,7 @@
  * Usage: node scripts/check-live.mjs https://wunaive.github.io/awesome-site/
  */
 const base = (process.argv[2] || 'https://wunaive.github.io/awesome-site/').replace(/\/?$/, '/');
+const basePath = new URL(base).pathname.replace(/\/$/, '');
 const url = path => new URL(path.replace(/^\//, ''), base).href;
 const failures = [];
 
@@ -22,7 +23,7 @@ const expect = (condition, message) => {
 const home = await fetchText('');
 expect(home.body.includes('ORBIS'), 'home: missing ORBIS');
 expect(home.body.includes('og:title'), 'home: missing og:title');
-expect(home.body.includes(`${base}assets/`), 'home: asset paths do not include the deployment base');
+expect(home.body.includes(`${basePath}/assets/`), 'home: asset paths do not include the deployment base');
 expect(home.body.includes(`<link rel="canonical" href="${base}"`), 'home: canonical does not match the deployment base');
 
 const all = await fetchText('all/');

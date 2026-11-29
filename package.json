@@ -13,6 +13,7 @@
     "preview": "node scripts/serve.mjs",
     "update": "node scripts/update-master.mjs && node scripts/sync.mjs && node scripts/build.mjs",
     "check": "node scripts/build.mjs && node scripts/check.mjs && node scripts/check-search.mjs && node scripts/check-translations.mjs",
+    "check:live": "node scripts/check-live.mjs",
     "assets": "python3 scripts/make-assets.py",
     "restore": "node scripts/sync.mjs"
   },
